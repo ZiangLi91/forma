@@ -9,7 +9,7 @@ export default async function render(main, [query = ""], alive) {
       <li>${T("任何变化后的词形，不用写长音：", "any inflected form, without macrons: ")}<a href="#dict/laudabuntur">laudabuntur</a>、<a href="#dict/virumque">virumque</a></li>
       <li>${T("词的开头：", "the beginning of a word: ")}<a href="#dict/amic">amic</a></li>
       <li>${T("英文意思：", "an English meaning: ")}<a href="#dict/freedom">freedom</a></li>
-      <li>${T("中文意思（常用词）：", "a Chinese meaning (common words): ")}<a href="#dict/战争">战争</a></li></ul></div>`;
+      <li>${T("中文意思：", "a Chinese meaning: ")}<a href="#dict/战争">战争</a></li></ul></div>`;
     const { forms, starts, meanings } = dict.search(q);
     const list = (title, entries) => (entries.length ? html`<h2>${title}</h2><div class="results">${entries.map((e) => entryBlock(e, dict))}</div>` : "");
     return html`${forms?.groups.length ? html`<div class="card">${wordCard(q.trim(), dict)}</div>` : ""}

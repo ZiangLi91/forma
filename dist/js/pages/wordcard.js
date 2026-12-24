@@ -4,8 +4,9 @@ import { settings, toggleWord, words, wordKey } from "../store.js";
 import { lewisShort, etymology } from "../dictionary.js";
 import { POS, GENDER, parseLabels } from "../labels.js";
 import { ipa, syllables, syllabify, stressIndex } from "../pronounce.js";
+import { withLengths } from "../lengths.js";
 import { rootOf } from "../roots.js";
-import { say } from "./practice.js";
+import { say } from "./say.js";
 
 /** Chinese and English meaning. Without Chinese, the English stands for both. */
 export function meaning(entry, dict) {
@@ -38,7 +39,8 @@ export function pronunciation(word) {
   return html`<div class="sound">${parts.length > 1 ? html`<p class="syl" lang="la">${parts.map((s, i) => html`${i ? raw("·") : ""}${i === stress ? html`<b>${s}</b>` : s}`)}</p>` : ""}
     <p class="ipa"><span>${T("古典", "Classical")} <i>${ipa(word, "classical")}</i></span> <span>${T("教会", "Church")} <i>${ipa(word, "church")}</i></span></p></div>`;
 }
-export function wordCard(word, dict) {
+export function wordCard(printed, dict) {
+  const word = withLengths(printed);
   const { enclitic, groups } = dict.analyze(word);
   // Unlikely readings wait behind a fold.
   const likely = groups.filter((g, i) => i < 3 && (i === 0 || g.score <= groups[0].score + 3)), rest = groups.filter((g) => !likely.includes(g)).slice(0, 6);

@@ -1,4 +1,5 @@
 // Loads the dictionaries on demand and looks words up.
+import { openLengths } from "./speech.js";
 import { createAnalyzer, unpackDictionary, fold, etyChunk } from "./analyze.js";
 
 const url = (path) => new URL(`../data/${path}`, import.meta.url);
@@ -14,7 +15,7 @@ const once = (make) => {
 
 export const openDictionary = once(async () => {
   const [text, grammar, zhText] = await Promise.all([
-    load("dictionary.txt", "text"), load("grammar.json"), load("zh.tsv", "text").catch(() => ""),
+    load("dictionary.txt", "text"), load("grammar.json"), load("zh.tsv", "text").catch(() => ""), openLengths().catch(() => {}),
   ]);
   const zh = new Map(zhText.split("\n").slice(1).filter(Boolean).map((l) => {
     const [lemma, pos, gloss] = l.split("\t");

@@ -248,3 +248,9 @@ kbd { font: 13px var(--sans); color: var(--muted); border: 1px solid var(--line)
 }
 @media (max-width: 340px) { .langs button { padding: 0 7px; font-size: 13px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+#voice { border: 0; border-radius: 20px; padding: 24px; max-width: min(440px, calc(100vw - 32px)); color: var(--ink); background: var(--white); }
+#voice::backdrop { background: rgb(0 0 0 / .35); }
+#voice h2 { margin: 0 0 8px; }
+#voice progress { width: 100%; accent-color: var(--green); }
+#voice .row { display: flex; gap: 10px; margin-top: 16px; }
+#voice .row[hidden] { display: none; }

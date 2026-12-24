@@ -5,7 +5,7 @@ import { openDictionary, openLibrary, openText } from "../dictionary.js";
 import { tokenize } from "../analyze.js";
 import { sentences, pages } from "../text.js";
 import { wordCard, cardClick, cardToggle, meaning } from "./wordcard.js";
-import { say } from "./practice.js";
+import { say } from "./say.js";
 
 const LEVELS = { 1: ["入门", "Easier"], 2: ["进阶", "Middle"], 3: ["较难", "Harder"] };
 const ERAS = { classical: ["古典时期", "Classical"], imperial: ["帝国时期", "Imperial"], late: ["古代晚期与圣经", "Late antiquity and the Bible"], medieval: ["中世纪", "Medieval"], modern: ["近代科学与哲学", "Early modern science and philosophy"] };

@@ -1,7 +1,7 @@
 // Offline use: pages come from the network when there is one, and dictionary
 // and text files from the cache once they have been opened.
 // Raise VERSION whenever files in data/ change.
-const VERSION = "forma-2.0.1";
+const VERSION = "forma-2.1.0";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil((async () => {
   for (const key of await caches.keys()) if (key.startsWith("forma-") && key !== VERSION) await caches.delete(key);
@@ -10,6 +10,8 @@ self.addEventListener("activate", (e) => e.waitUntil((async () => {
 self.addEventListener("fetch", (e) => {
   const { request } = e, url = new URL(request.url);
   if (request.method !== "GET" || url.origin !== location.origin || !url.href.startsWith(self.registration.scope)) return;
+  // The voice engine keeps its large files itself.
+  if (/\/voice\/kokoro-/.test(url.pathname)) return;
   e.respondWith((async () => {
     const cache = await caches.open(VERSION);
     if (url.pathname.includes("/data/")) {

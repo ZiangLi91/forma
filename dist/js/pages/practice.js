@@ -3,19 +3,13 @@ import { recordAttempt, records, loadSession, saveSession, clearSession, persist
 import { TOPICS, QUESTION_MAP, chooseQuestion, present, explain, solution, grade } from "../exercises.js";
 import { togglePracticeSession, recordPracticeAttempt, practiceSessionEvents } from "../session.js";
 import { CASES, NUMBERS, NOUNS, VERBS, TENSES, MOODS, VOICES, PERSONS, PRONOUNS, PRONOUN_GENDERS } from "../morph.js";
-import { speak } from "../pronounce.js";
+import { say } from "./say.js";
 import { settings } from "../store.js";
 import { NOTES } from "../notes.js";
 
 // Choices last while the site is open.
 const state = { topic: "noun", scope: "all", kind: "all", mode: "mixed", turn: 0, q: null, done: null, hint: false };
 const touch = matchMedia("(pointer: coarse)");
-
-export function say(text) {
-  const r = speak(text, { style: settings.pron, rate: settings.rate });
-  if (r === "unsupported") toast("这个浏览器不能朗读。", "This browser cannot read aloud.");
-  if (r === "novoice") toast("设备没有拉丁语或意大利语语音，发音可能不准。可以在系统设置里添加意大利语语音。", "No Latin or Italian voice on this device, so it may sound wrong. You can add an Italian voice in the system settings.");
-}
 
 /** Full table of forms, with the asked form marked. */
 function paradigm(q) {

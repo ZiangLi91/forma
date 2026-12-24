@@ -33,8 +33,12 @@ export const openDictionary = once(async () => {
     search(query) {
       const q = query.trim();
       if (!q) return { forms: null, starts: [], meanings: [] };
-      if (/[\u3400-\u9fff]/.test(q))
-        return { forms: null, starts: [], meanings: best(analyzer.entries.filter((e) => zhOf(e).includes(q)), 40) };
+      if (/[\u3400-\u9fff]/.test(q)) {
+        // First the words that mean just this, then those that only mention it.
+        const near = (e) => { const at = zhOf(e).split(/[；，]/).indexOf(q); return at === 0 ? 0 : at > 0 ? 1 : 2; };
+        const found = analyzer.entries.filter((e) => zhOf(e).includes(q)), groups = [0, 1, 2].map((n) => found.filter((e) => near(e) === n));
+        return { forms: null, starts: [], meanings: groups.flatMap((g) => best(g, 40)).slice(0, 40) };
+      }
       const forms = /^[\p{L}\p{M}]+$/u.test(q) ? analyzer.analyze(q) : null;
       const shown = new Set(forms?.groups.map((g) => g.entry));
       const k = fold(q);

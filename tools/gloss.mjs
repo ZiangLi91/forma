@@ -4,6 +4,7 @@
 //   node tools/gloss.mjs apply <file.tsv>          rows: lemma, pos, Chinese
 //   node tools/gloss.mjs unknown [count] [skip]    forms without an entry, with a sentence each
 //   node tools/gloss.mjs learn <file.tsv>          rows: lemma, parts, pos, English, Chinese, forms (space between)
+//   node tools/gloss.mjs merge                     after build-dictionary.mjs: adds the Chinese of new words
 // `learn` collects rows in tools/extra-words.tsv, which build-dictionary.mjs reads.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { createAnalyzer, unpackDictionary, tokenize, fold } from "../dist/js/analyze.js";
@@ -15,6 +16,9 @@ const { analyze, entries } = createAnalyzer(unpackDictionary(read("dictionary.tx
 const rows = (text) => text.split("\n").slice(1).filter(Boolean).map((l) => l.split("\t"));
 const zh = new Map(rows(read("zh.tsv")).map(([l, p, g]) => [`${l}|${p}`, g]));
 const extra = existsSync(extraFile) ? rows(readFileSync(extraFile, "utf8")) : [];
+// Chinese of the extra words that are entries of their own.
+for (const [l, , p, , g] of extra) if (g && !zh.has(`${l}|${p}`) && entries.some((e) => e.lemma === l && e.pos === p)) zh.set(`${l}|${p}`, g);
+const store = () => { const known = new Set(entries.map((e) => `${e.lemma}|${e.pos}`)); writeFileSync(new URL("zh.tsv", data), `lemma\tpos\tzh\n${[...zh].filter(([k]) => known.has(k)).map(([k, g]) => `${k.replace("|", "\t")}\t${g}`).join("\n")}\n`); };
 const [command, a, b] = process.argv.slice(2);
 const cut = (list, count) => list.slice(Number(b) || 0, (Number(b) || 0) + (Number(a) || count));
 function count() {
@@ -59,7 +63,7 @@ if (command === "status") {
     zh.set(`${r[0]}|${r[1]}`, r[2]);
     n++;
   }
-  writeFileSync(new URL("zh.tsv", data), `lemma\tpos\tzh\n${[...zh].filter(([k]) => known.has(k)).map(([k, g]) => `${k.replace("|", "\t")}\t${g}`).join("\n")}\n`);
+  store();
   console.log(`${n} stored`);
 } else if (command === "learn") {
   const have = new Set(extra.map((r) => `${r[0]}|${r[2]}`));
@@ -72,4 +76,7 @@ if (command === "status") {
   }
   writeFileSync(extraFile, `lemma\tparts\tpos\ten\tzh\tforms\n${extra.map((r) => r.join("\t")).join("\n")}\n`);
   console.log(`${extra.length} extra words`);
-} else console.log("status | next | apply | unknown | learn");
+} else if (command === "merge") {
+  store();
+  console.log(`${zh.size} glosses`);
+} else console.log("status | next | apply | unknown | learn | merge");

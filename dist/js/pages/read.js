@@ -100,7 +100,7 @@ async function reader(main, alive, { blocks, verse, top, foot }) {
       const last = g.findLastIndex(([, , t]) => t.word) + 1;
       return html`<span class="chunk c${parts[i][1]}">${g.slice(0, last).map((x) => x[1])}</span>${g.slice(last).map((x) => x[1])}`;
     }) : all.map((x) => x[1]);
-    const source = { machine: ["机器翻译，可能有误", "Machine translation; it may contain mistakes"], bible: ["中文：和合本；英文：Douay-Rheims。和合本译自希伯来文和希腊文，个别地方与拉丁文不同。", "Chinese: Union Version, made from Hebrew and Greek, so it differs from the Latin in places. English: Douay-Rheims."] }[s.source];
+    const source = { draft: ["机器初译，没有经过审校，可能有错。请和原文对照着看。", "First machine draft, not reviewed; it may be wrong. Compare it with the Latin."], machine: ["机器翻译，可能有误", "Machine translation; it may contain mistakes"], bible: ["中文：和合本；英文：Douay-Rheims。和合本译自希伯来文和希腊文，个别地方与拉丁文不同。", "Chinese: Union Version, made from Hebrew and Greek, so it differs from the Latin in places. English: Douay-Rheims."] }[s.source];
     return html`<p class="sentence" lang="la">${latin}</p>
     <button class="plain" data-say="${s.la}">${icon("sound")}${T("听整句", "Listen to the sentence")}</button>
     ${s.zh || s.en ? html`${shown ? html`<h4>${T("整句意思", "The whole sentence")}</h4><div class="translation">${s.zh && s.en ? TB(s.zh, s.en) : s.en ? html`<span lang="en">${s.en}</span><small class="zh">${"（这一节没有中文译文）"}</small>` : html`<span lang="zh-Hans">${s.zh}</span>`}</div>
@@ -221,7 +221,7 @@ async function book(main, alive, work, part, page) {
       const from = body.indexOf(s, at), before = body.slice(at, from);
       at = from + s.length;
       const [zh, en, parts, note] = translations[sentenceId(s)] ?? [];
-      return { la: s, before, number: i ? "" : number?.[1], zh, en, parts, note, source: bible ? "bible" : "machine" };
+      return { la: s, before, number: i ? "" : number?.[1], zh, en, parts, note, source: bible ? "bible" : parts?.length || note?.length ? "machine" : "draft" };
     });
   });
   const link = (n) => `#read/w/${work.id}/${part}/${n}`;

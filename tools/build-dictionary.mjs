@@ -2,7 +2,7 @@
 // Usage: node tools/build-dictionary.mjs <path to a whitakers-words checkout>
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { fold } from "../dist/js/analyze.js";
+import { fold, createAnalyzer, unpackDictionary } from "../dist/js/analyze.js";
 
 const src = process.argv[2];
 if (!src) throw new Error("Pass the path to a whitakers-words checkout.");
@@ -200,22 +200,44 @@ for (const [lemma, parts, pos, gloss, forms] of EXTRA) {
   for (const f of forms.split(" ")) uniques.push([fold(f), entries.length - 1]);
 }
 
-const extraFile = new URL("extra-words.tsv", import.meta.url);
-if (existsSync(extraFile)) for (const line of readFileSync(extraFile, "utf8").split("\n").slice(1)) {
-  const [lemma, parts, pos, gloss, , forms] = line.split("\t");
-  if (!forms) continue;
-  entries.push({ lemma, parts, pos, which: 0, vari: 0, gender: "", kind: "UNIQUE", freq: "C", st: [null], gloss });
-  for (const f of forms.split(" ")) uniques.push([fold(f), entries.length - 1]);
-}
-
-const text = entries
+const pack = () => entries
   .map((e) =>
     [e.lemma, e.parts, e.pos, e.which, e.vari, e.gender, e.kind, e.freq,
       e.st.map((s) => s ?? "-").join(","), e.gloss]
       .map((x) => String(x).replace(/[\t\n]/g, " ")).join("\t"))
   .join("\n");
+/** Declension class of a noun from its genitive, or null when it is irregular. */
+function declension(lemma, genitive) {
+  const l = lemma.replace(/ .*/, ""), g = fold(genitive).replace(/[^a-z]/g, ""), f = fold(l);
+  if (/us$/.test(f) && /i$/.test(g)) return { which: 2, vari: /ius$/.test(f) ? 5 : 1, gender: "M", st: [l.slice(0, -2), l.slice(0, -2)] };
+  if (/um$/.test(f) && /i$/.test(g)) return { which: 2, vari: 2, gender: "N", st: [l.slice(0, -2), l.slice(0, -2)] };
+  if (/(a|as|es)$/.test(f) && /ae$/.test(g)) { const st = l.replace(/(a|as|es)$/, ""); return { which: 1, vari: 1, gender: "C", st: [st, st] }; }
+  if (/is$/.test(g) && g.length > 4) return { which: 3, vari: 1, gender: "C", st: [l, genitive.trim().slice(0, -2)] };
+  return null;
+}
+const extraFile = new URL("extra-words.tsv", import.meta.url);
+if (existsSync(extraFile)) {
+  const known = new Map(), added = [];
+  entries.forEach((e, i) => { const k = `${fold(e.lemma)}|${e.pos}`; if (!known.has(k)) known.set(k, i); });
+  for (const line of readFileSync(extraFile, "utf8").split("\n").slice(1)) {
+    const [lemma, parts, pos, gloss, , forms] = line.split("\t");
+    if (!forms) continue;
+    const key = `${fold(lemma)}|${pos}`;
+    // A form of a word that is here already belongs to that word.
+    if (!known.has(key)) {
+      known.set(key, entries.length);
+      const d = pos === "N" ? declension(lemma, parts) : null;
+      entries.push({ lemma, parts, pos, which: 0, vari: 0, gender: "", kind: d ? "N" : "UNIQUE", freq: "C", st: [null], ...d, gloss });
+    }
+    for (const f of new Set([lemma.includes(" ") ? "" : fold(lemma), ...forms.split(" ").map(fold)])) if (f) added.push([f, known.get(key)]);
+  }
+  // Only what the endings do not explain needs to be listed by itself.
+  const plain = createAnalyzer(unpackDictionary(pack(), { inflections, uniques }));
+  for (const [f, id] of added) if (!plain.analyze(f).groups.some((g) => plain.entries.indexOf(g.entry) === id)) uniques.push([f, id]);
+}
+
 const out = new URL("../dist/data/", import.meta.url);
 mkdirSync(out, { recursive: true });
-writeFileSync(new URL("dictionary.txt", out), text + "\n");
+writeFileSync(new URL("dictionary.txt", out), pack() + "\n");
 writeFileSync(new URL("grammar.json", out), JSON.stringify({ inflections, uniques }));
 console.log(`${entries.length} entries, ${inflections.length} endings, ${uniques.length} unique forms`);

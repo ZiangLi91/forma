@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta
+      name="description"
+      content="让拉丁语的词尾，慢慢成为直觉。五大变格、即时反馈、弱项复习与你的学习记录。"
+    />
+    <title>Forma · 拉丁语变格练习</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#practice" aria-label="Forma 首页"
+          ><span class="brand-symbol" aria-hidden="true">f.</span
+          ><span
+            >forma<span class="brand-sub"
+              >LATIN, ONE ENDING AT A TIME</span
+            ></span
+          ></a
+        >
+        <div class="nav-label">我的练习室</div>
+        <nav class="desktop-nav" aria-label="主导航">
+          <button data-page="practice" class="nav-item active">
+            <span data-icon="pen"></span>开始练习<span class="nav-arrow"
+              >↗</span
+            >
+          </button>
+          <button data-page="mistakes" class="nav-item">
+            <span data-icon="layers"></span>错题回顾<span
+              class="nav-count"
+              data-mistake-count
+              >0</span
+            >
+          </button>
+          <button data-page="progress" class="nav-item">
+            <span data-icon="chart"></span>学习进度
+          </button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-quote">
+            <span class="little-leaf" aria-hidden="true">✳</span>
+            <p>Repetītiō est<br />māter memoriae.</p>
+            <span>在重复中，让记忆生根。</span>
+          </div>
+          <button class="quiet-button" id="help-open">
+            <span data-icon="info"></span>练习说明
+          </button>
+          <div class="privacy-line">
+            <span data-icon="lock"></span>只属于你的练习空间
+          </div>
+        </div>
+      </aside>
+      <div class="main-shell">
+        <header class="topbar">
+          <span class="breadcrumb"
+            >我的练习室 <span>/</span> <b id="page-name">开始练习</b></span
+          ><span class="save-status" id="save-status"
+            ><i></i>进度已保存至此浏览器</span
+          ><span class="mobile-brand">forma.</span>
+        </header>
+        <main id="main-content">
+          <section id="practice-page" aria-labelledby="practice-title">
+            <div class="page-heading">
+              <div>
+                <div class="eyebrow">EXERCITĀTIŌ · 每一点进步，都算数</div>
+                <h1 id="practice-title">让词尾，成为直觉。</h1>
+                <p>先试着回忆，再看答案。今天也向拉丁语靠近一点。</p>
+              </div>
+              <div class="private-pill">
+                <span data-icon="lock"></span>私有练习室
+              </div>
+            </div>
+            <div class="practice-layout">
+              <div class="practice-main">
+                <section
+                  class="session-panel"
+                  id="practice-session"
+                  aria-labelledby="practice-session-title"
+                >
+                  <div
+                    class="session-summary"
+                    aria-live="polite"
+                    aria-atomic="true"
+                  >
+                    <div>
+                      <div class="session-title-row">
+                        <h2 id="practice-session-title">本次练习</h2>
+                        <span class="session-state" id="practice-session-state"
+                          >未开启</span
+                        >
+                      </div>
+                      <p id="practice-session-detail">
+                        答对 0 / 独立作答 0 · 辅助 0 题
+                      </p>
+                    </div>
+                    <div class="session-score">
+                      <strong id="practice-session-rate">—</strong
+                      ><span>独立正确率</span>
+                    </div>
+                  </div>
+                  <div class="session-actions">
+                    <button
+                      type="button"
+                      id="session-toggle"
+                      aria-pressed="false"
+                      aria-describedby="practice-session-hint"
+                    >
+                      开始统计</button
+                    ><button
+                      type="button"
+                      id="session-restart"
+                      aria-label="重新统计"
+                      title="清零本次并开启统计"
+                    >
+                      重新统计
+                    </button>
+                  </div>
+                  <p class="session-hint" id="practice-session-hint">
+                    点击开始统计，从下一次提交起单独计算正确率。
+                  </p>
+                </section>
+                <div class="mode-switch" role="group" aria-label="练习模式">
+                  <button data-mode="mixed" class="selected">
+                    <span data-icon="shuffle"></span>混合复习</button
+                  ><button data-mode="weak">
+                    <span data-icon="target"></span>弱项专练</button
+                  ><button data-mode="review">
+                    <span data-icon="repeat"></span>错题重练
+                  </button>
+                </div>
+                <div class="exercise-card">
+                  <div class="exercise-toolbar">
+                    <span class="question-type" id="question-type"></span
+                    ><span id="session-count">练习第 01 题</span>
+                  </div>
+                  <div id="question-area"></div>
+                  <form id="answer-form" novalidate>
+                    <div id="answer-area"></div>
+                    <p class="input-error" id="input-error" role="alert"></p>
+                    <div
+                      id="feedback"
+                      aria-live="polite"
+                      aria-atomic="true"
+                    ></div>
+                    <button
+                      class="primary-button"
+                      id="submit-answer"
+                      type="submit"
+                    >
+                      检查答案 <span>↵</span></button
+                    ><button
+                      class="primary-button"
+                      id="next-question"
+                      type="button"
+                      hidden
+                    >
+                      下一题 <span>→</span>
+                    </button>
+                  </form>
+                  <div class="exercise-bottom">
+                    <button id="show-table" class="text-button">
+                      <span data-icon="book"></span>需要时，再看变格表</button
+                    ><span id="keyboard-tip">Enter 检查答案</span>
+                  </div>
+                </div>
+                <div class="practice-settings">
+                  <label
+                    >题型<select id="question-style">
+                      <option value="both">产出 + 识别</option>
+                      <option value="produce">只练词形产出</option>
+                      <option value="recognize">只练格与数识别</option>
+                    </select></label
+                  ><label
+                    >名词范围<select id="noun-filter">
+                      <option value="all">全部五类名词</option>
+                      <option value="puella">puella · 第一变格</option>
+                      <option value="servus">servus · 第二变格</option>
+                      <option value="rex">rex · 第三变格</option>
+                      <option value="manus">manus · 第四变格</option>
+                      <option value="dies">dies · 第五变格</option>
+                    </select></label
+                  >
+                </div>
+                <p class="mode-note" id="mode-note"></p>
+                <div class="small-tip">
+                  <span data-icon="spark"></span>
+                  <p>
+                    <b>让记忆多走一步</b
+                    ><span>答错很有用。停一下，读出正确词形，再继续。</span>
+                  </p>
+                </div>
+              </div>
+              <aside class="practice-rail" aria-label="练习概览">
+                <section class="today-card">
+                  <div class="section-heading">
+                    <h2>今天的积累</h2>
+                    <span id="today-date"></span>
+                  </div>
+                  <div class="daily-ring" id="daily-ring">
+                    <div>
+                      <strong id="today-total">0</strong><span>/ 20 题</span>
+                    </div>
+                  </div>
+                  <p class="daily-caption" id="daily-caption">
+                    一点一滴，也在向前。
+                  </p>
+                  <div class="mini-stats">
+                    <div>
+                      <strong id="today-rate">—</strong><span>独立正确率</span>
+                    </div>
+                    <div>
+                      <strong id="current-streak">0</strong
+                      ><span>连续答对</span>
+                    </div>
+                  </div>
+                  <div class="daily-footer" id="today-footer">
+                    从一道题开始。
+                  </div>
+                </section>
+                <section class="word-garden">
+                  <div class="section-heading">
+                    <h2>熟悉的五个词</h2>
+                    <span>Ⅰ — Ⅴ</span>
+                  </div>
+                  <div id="noun-list"></div>
+                  <p>5 个名词 · 50 组格数形式</p>
+                </section>
+                <div class="gentle-note">
+                  <span class="note-star" aria-hidden="true">✧</span>
+                  <p>不用一次记住全部。<br />每次少查一次表，就是进步。</p>
+                </div>
+              </aside>
+            </div>
+          </section>
+          <section id="mistakes-page" hidden aria-labelledby="mistakes-title">
+            <div class="page-heading">
+              <div>
+                <div class="eyebrow">REPETĪTIŌ · 再遇见，就更熟悉</div>
+                <h1 id="mistakes-title">把卡住的地方，练顺。</h1>
+                <p>每道错题独立答对两次后，移入已巩固。查表作答不计入巩固。</p>
+              </div>
+            </div>
+            <div class="review-top">
+              <div class="pill-tabs" role="group" aria-label="错题筛选">
+                <button data-review-filter="open" class="selected">
+                  待巩固 <span id="open-count">0</span></button
+                ><button data-review-filter="resolved">
+                  已巩固 <span id="resolved-count">0</span>
+                </button>
+              </div>
+              <button class="primary-button compact" id="start-review">
+                开始错题重练 →
+              </button>
+            </div>
+            <div id="mistake-list"></div>
+          </section>
+          <section id="progress-page" hidden aria-labelledby="progress-title">
+            <div class="page-heading">
+              <div>
+                <div class="eyebrow">PRŌGRESSUS · 看见自己的变化</div>
+                <h1 id="progress-title">每一步，都有迹可循。</h1>
+                <p>独立作答进入正确率；看过变格表的作答单独记录。</p>
+              </div>
+            </div>
+            <div class="progress-metrics" id="progress-metrics"></div>
+            <div class="progress-grid">
+              <section class="stat-panel">
+                <div class="section-heading">
+                  <h2>按格统计</h2>
+                  <span>正确 / 作答</span>
+                </div>
+                <div id="case-stats"></div>
+              </section>
+              <section class="stat-panel">
+                <div class="section-heading">
+                  <h2>按变格统计</h2>
+                  <span>正确 / 作答</span>
+                </div>
+                <div id="decl-stats"></div>
+              </section>
+              <section class="stat-panel">
+                <div class="section-heading">
+                  <h2>按数统计</h2>
+                  <span>正确 / 作答</span>
+                </div>
+                <div id="number-stats"></div>
+              </section>
+              <section class="stat-panel">
+                <div class="section-heading">
+                  <h2>最近七天</h2>
+                  <span>作答次数</span>
+                </div>
+                <div id="activity-chart"></div>
+              </section>
+            </div>
+            <p class="stats-note">
+              同形多义的识别题会记入每个相关的格与数，因此分类次数相加可能大于总题数；总正确率按整题计算。
+            </p>
+            <section class="history-panel">
+              <div class="section-heading">
+                <h2>最近练习</h2>
+                <span>最近 20 次</span>
+              </div>
+              <div id="history-list"></div>
+            </section>
+            <section class="backup-panel">
+              <div>
+                <h2>把进步带在身边</h2>
+                <p>记录保存在当前浏览器。换设备前可导出备份，再导入继续。</p>
+              </div>
+              <div class="backup-actions">
+                <button id="export-data" class="secondary-button">
+                  <span data-icon="download"></span>导出进度</button
+                ><button id="import-data" class="secondary-button">
+                  导入进度</button
+                ><input
+                  type="file"
+                  id="import-file"
+                  accept="application/json,.json"
+                  hidden
+                />
+              </div>
+              <p id="backup-message" role="status"></p>
+            </section>
+          </section>
+        </main>
+        <footer class="page-footer">
+          <span>FORMA <i>·</i> 一次一个词尾</span
+          ><span>慢慢来，记忆正在生根。</span>
+        </footer>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="移动端导航">
+      <button data-page="practice" class="active">
+        <span data-icon="pen"></span>练习</button
+      ><button data-page="mistakes">
+        <span data-icon="layers"></span>错题<span
+          class="mobile-count"
+          data-mistake-count
+          >0</span
+        ></button
+      ><button data-page="progress"><span data-icon="chart"></span>进度</button
+      ><button id="mobile-help"><span data-icon="info"></span>说明</button>
+    </nav>
+    <dialog id="table-dialog" aria-labelledby="table-title">
+      <div class="dialog-header">
+        <div>
+          <div class="eyebrow">需要时，让它帮你一把</div>
+          <h2 id="table-title">变格参考表</h2>
+        </div>
+        <button
+          class="icon-button"
+          data-close="table-dialog"
+          aria-label="关闭变格表"
+        >
+          ×
+        </button>
+      </div>
+      <p class="table-assistance" id="table-assistance"></p>
+      <div
+        class="table-tabs"
+        role="group"
+        aria-label="选择名词"
+        id="table-tabs"
+      ></div>
+      <div id="table-content"></div>
+      <p class="dialog-footnote">
+        范围：主、宾、属、与、夺格的单复数。长音在答案中可省略；识别题按表中常用形式判断，不考少见变体。manus
+        的单数与格也接受变体 manū。
+      </p>
+    </dialog>
+    <dialog id="help-dialog" aria-labelledby="help-title">
+      <div class="dialog-header">
+        <div>
+          <div class="eyebrow">你的私人拉丁语练习室</div>
+          <h2 id="help-title">怎么练，更容易记住？</h2>
+        </div>
+        <button
+          class="icon-button"
+          data-close="help-dialog"
+          aria-label="关闭练习说明"
+        >
+          ×
+        </button>
+      </div>
+      <div class="help-content">
+        <h3>先回忆，再查看</h3>
+        <p>
+          产出题输入完整词形。忽略大小写、首尾空格与长音符号；不自动纠正拼写。空答案不计分，每道题只记第一次提交。
+        </p>
+        <h3>识别所有可能</h3>
+        <p>
+          识别题省略长音符号，选择所有可能的“格 +
+          数”组合。五格之外的呼格不在本次范围。只有全部选对且没有多选，整题才算正确。
+        </p>
+        <h3>按自己的节奏</h3>
+        <p>
+          混合复习优先覆盖未练形式；弱项专练提高错题、低正确率和需要查表题目的出现概率。还没有记录时，会从全范围开始。
+        </p>
+        <h3>看表也可以，但诚实记录</h3>
+        <p>
+          提交前打开参考表，本题记作辅助作答，不进入独立正确率和连续答对。错题需要两次连续独立答对才能巩固；同一题的辅助作答会中断巩固计数。
+        </p>
+        <h3>今天与本次，分别记录</h3>
+        <p>
+          “本次练习”由你手动开始、关闭或继续。关闭期间的作答仍计入今天和累计记录；“重新统计”只清零本次，并立即开启新的统计。刷新后保留开关与结果，切换题型、名词或模式不会重置本次。查表辅助单独记录，不进入独立正确率。
+        </p>
+        <h3>你的记录</h3>
+        <p>
+          作答自动保存在当前浏览器，刷新后可继续。清除浏览器数据会删除记录；备份导入会合并去重，不覆盖已有作答。没有自动跨设备同步。
+        </p>
+        <h3>资料与范围</h3>
+        <p>
+          训练使用这五个名词的教材常用形式。diēs
+          单数偶作阴性，不影响本练习的词形。
+        </p>
+        <p class="source-links">
+          <a
+            href="https://www.nationalarchives.gov.uk/latin/stage-1-latin/lessons/lesson-11-fourth-and-fifth-declension-nouns-days-of-the-week/"
+            target="_blank"
+            rel="noopener"
+            >英国国家档案馆 · 拉丁语课程 ↗</a
+          ><a
+            href="https://dcc.dickinson.edu/grammar/latin/index"
+            target="_blank"
+            rel="noopener"
+            >Allen & Greenough · 拉丁语语法 ↗</a
+          >
+        </p>
+      </div>
+    </dialog>
+    <noscript
+      ><p class="noscript">
+        请开启 JavaScript 以使用答题和进度记录功能。
+      </p></noscript
+    >
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

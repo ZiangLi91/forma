@@ -1,5 +1,5 @@
 lemma	pos	zh
-qui	PRON	谁；那个；哪一个
+qui	PRON	……的人；……的事物
 sum	V	是；存在；有
 et	CONJ	和；并且；也
 in	PREP	在……里；在……上；进入
@@ -148,7 +148,7 @@ dum	CONJ	当……时；只要；直到
 quaero	V	寻找；询问；追求
 populus	N	人民；民族；民众
 amo	V	爱；喜欢；热爱
-opus	N	需要；工作；作品
+opus	N	工作；作品；需要
 suum	N	他的财产；他的所有物
 armum	N	武器；装备；武装
 audio	V	听见；听从；倾听
@@ -200,7 +200,7 @@ inde	ADV	从那里；从此；因此
 consilium	N	计划；建议；商议
 refero	V	带回；报告；归还
 licet	V	允许；可以；合法
-civitas	N	城邦；公民；公民权
+civitas	N	城邦；全体公民；公民权
 vos	PRON	你们
 paro	V	准备；提供；获得
 ignis	N	火；火焰；热情
@@ -293,7 +293,7 @@ proficio	V	取得进展；完成；有益
 praesens	ADJ	在场的；目前的；现存的
 voluptas	N	快乐；愉悦；享受
 reddo	V	归还；恢复；交付
-redeo	V	返回；回去；恢复
+redeo	V	返回；恢复；回应
 caput	N	头；首领；章节
 convenio	V	适合；聚集；同意
 ager	N	田地；土地；乡村
@@ -353,7 +353,7 @@ singulus	ADJ	每个的；单一的；各自的
 existo	V	出现；存在；成为
 aio	V	说；肯定；断言
 postquam	CONJ	在……之后
-reliquum	N	剩余；其余；余额
+reliquum	N	剩余部分；余额；将来
 honestus	ADJ	光荣的；正直的；可敬的
 princeps	N	首领；领袖；元首
 denique	ADV	最后；终于；总之
@@ -400,7 +400,7 @@ demonstratio	N	证明；论证；描述
 ops	N	力量；帮助；财富
 scholium	N	注释；评注
 conor	V	尝试；努力；试图
-pervenio	V	到达；抵达；来到
+pervenio	V	到达；达到
 auxilium	N	帮助；援助；辅助
 potens	ADJ	强大的；有力的；能干的
 nego	V	否认；拒绝；说不
@@ -550,7 +550,7 @@ rapio	V	抢夺；抓走；掠夺
 philosophia	N	哲学；智慧之爱
 sanus	ADJ	健康的；健全的；明智的
 cognitio	N	认识；调查；认知
-sermo	N	谈话；会话；言语
+sermo	N	谈话；言语；传闻
 Hannibal	N	汉尼拔
 propono	V	提出；展示；陈述
 impetus	N	攻击；冲击；冲动
@@ -573,7 +573,7 @@ certo	V	竞争；争斗；争论
 Gallus	N	高卢人；高卢
 probo	V	证明；赞成；检验
 undique	ADV	从各处；四面八方；到处
-contemno	V	轻视；蔑视；鄙视
+contemno	V	轻视；不理会
 plenus	ADJ	充满的；满的；丰满的
 falsus	ADJ	假的；错误的；虚伪的
 disco	V	学习；学会；得知
@@ -630,7 +630,7 @@ censeo	V	认为；建议；评定
 definitio	N	定义；界定；规定
 tribuo	V	分配；给予；授予
 mirus	ADJ	奇妙的；惊人的
-laetus	ADJ	快乐的；高兴的；肥沃的
+laetus	ADJ	快乐的；吉利的；肥沃的
 luna	N	月亮；月份
 careo	V	缺少；没有；避免
 verso	V	转动；翻转；操纵
@@ -664,7 +664,7 @@ tempto	V	尝试；试探；诱惑
 evenio	V	发生；出现；结果是
 tristitia	N	悲伤；忧愁
 procedo	V	前进；进行；出现
-vivus	ADJ	活的；活着的；新鲜的
+vivus	ADJ	活着的；新鲜的
 magnitudo	N	大小；伟大；重要性
 statuo	V	建立；决定；认为
 quomodo	ADV	如何；怎样；正如
@@ -754,7 +754,7 @@ sidus	N	星星；星座
 Scipio	N	西庇阿
 juvo	V	帮助；援助；使高兴
 felix	ADJ	幸福的；幸运的；肥沃的
-negotium	N	烦恼；事务；工作
+negotium	N	事务；工作；麻烦
 caedo	V	砍；杀；打击
 tueor	V	看；保护；维护
 pecco	V	犯罪；犯错；失误
@@ -1009,7 +1009,7 @@ egregius	ADJ	杰出的；非凡的；卓越的
 admodum	ADV	非常；极其；完全
 terreo	V	使害怕；恐吓；威慑
 pedes	N	步兵；步行者
-ripa	N	河岸；岸边
+ripa	N	河岸；水岸
 queo	V	能够；可以
 nihilum	N	无；虚无；微不足道
 justitia	N	正义；公正；正直
@@ -1049,7 +1049,7 @@ conspectus	N	视野；景象；外观
 praeficio	V	任命；使负责
 collus	N	脖子；喉咙；山脊
 opera	N	工作；帮助；努力
-deligo	V	挑选；选择；征募
+deligo	V	挑选；征募
 filia	N	女儿
 prex	N	祈祷；请求
 involvo	V	包裹；覆盖；卷入
@@ -1081,7 +1081,7 @@ cupidus	ADJ	渴望的；贪求的；热切的
 Fabius	N	法比乌斯；费边
 sors	N	命运；抽签；神谕
 libero	V	解放；释放；免除
-intueor	V	注视；考虑；凝视
+intueor	V	注视；考虑
 descendo	V	下降；下来；下行
 laboro	V	工作；劳作；受苦
 aequalis	ADJ	相等的；同龄的；平坦的
@@ -1128,7 +1128,7 @@ ingredior	V	进入；前进；开始
 judex	N	法官；审判员；陪审员
 silentium	N	沉默；寂静
 umerus	N	上臂；肩
-nubo	V	结婚；嫁给
+nubo	V	嫁给；出嫁
 provideo	V	预见；提供；预防
 foedus	N	条约；联盟；协议
 insequor	V	跟随；追赶；追击
@@ -1186,7 +1186,7 @@ arvum	N	耕地；田地；原野
 ater	ADJ	黑色的；黑暗的；阴森的
 induco	V	引入；诱导；引进
 luctus	N	悲伤；哀悼；悲痛
-mulier	N	女人；妻子；妇人
+mulier	N	女人；妻子
 polliceor	V	承诺；许诺；答应
 humus	N	地面；土地；土壤
 equidem	ADV	确实；诚然；就我而言
@@ -1288,7 +1288,7 @@ fessus	ADJ	疲倦的；疲惫的；虚弱的
 vapor	N	蒸汽；热气；烟雾
 protinus	ADV	一直向前；立即；马上
 odor	N	气味；香气；暗示
-Plato	N	柏拉图；希腊哲学家
+Plato	N	柏拉图
 sinus	N	酒碗；大碗
 nubes	N	云；云雾；阴云
 funus	N	葬礼；丧事；死亡
@@ -1315,7 +1315,7 @@ studeo	V	渴望；致力于；努力
 admiror	V	钦佩；惊奇；赞叹
 leo	N	狮子
 obsto	V	反对；阻碍；阻挡
-celer	ADJ	迅速的；敏捷的；快速的
+celer	ADJ	迅速的；敏捷的；仓促的
 similitudo	N	相似；类似；比喻
 pareo	V	服从；听从；出现
 videlicet	ADV	显然；明白地；即
@@ -1385,7 +1385,7 @@ flos	N	花；花朵；青春
 quaestio	N	询问；调查；问题
 libra	N	天平；秤；磅
 quinam	PACK	谁；究竟谁
-impedimentum	N	障碍；阻碍；辎重
+impedimentum	N	障碍；辎重
 fodio	V	挖掘；挖出；刺
 inmortalis	ADJ	不朽的；永恒的；不灭的
 distinguo	V	区分；分开；装饰
@@ -1545,7 +1545,7 @@ pronuntio	V	宣布；宣告；朗诵
 impetro	V	获得；求得
 insuper	PREP	在……上面；此外
 tacitus	ADJ	沉默的；秘密的
-sagitta	N	箭；箭矢
+sagitta	N	箭矢
 triginta	NUM	三十
 revera	ADV	实际上；确实
 Sicilia	N	西西里
@@ -1790,7 +1790,7 @@ damnum	N	损失；损害；罚款
 injustus	ADJ	不公正的；不当的
 vetustas	N	古老；年老；悠久
 deleo	V	删除；毁灭；消灭
-paupertas	N	贫穷；贫困
+paupertas	N	贫穷；清寒
 imaginatio	N	想象；幻想
 piscis	N	鱼；鱼类
 perinde	ADV	同样地；照样
@@ -1972,7 +1972,7 @@ pontifex	N	大祭司；主教；教皇
 seditio	N	叛乱；骚乱；纷争
 Africanus	ADJ	非洲的；阿非利加的
 jaculum	N	标枪；投枪
-cognomen	N	姓氏；别名；绰号
+cognomen	N	家族名；绰号
 persona	N	面具；角色；人格
 praepono	V	置于前；任命；优先
 sempiternus	ADJ	永恒的；永久的
@@ -1982,7 +1982,7 @@ paeniteo	V	使后悔；懊悔；遗憾
 cinis	N	灰烬；骨灰；废墟
 formosus	ADJ	美丽的；英俊的；秀丽的
 incurro	V	冲入；攻击；遭遇
-pristinus	ADJ	以前的；原来的；从前的
+pristinus	ADJ	从前的；原来的
 utinam	ADV	但愿；要是……就好了
 medicina	N	医学；药物；治疗
 lustro	V	巡视；检查；照亮
@@ -2010,7 +2010,7 @@ luxuria	N	奢侈；挥霍；繁茂
 interpretor	V	解释；翻译；理解
 detrimentum	N	损失；损害；失败
 tero	V	摩擦；磨损；踩踏
-omen	N	预兆；征兆；凶兆
+omen	N	预兆
 pinguis	ADJ	肥的；肥沃的；迟钝的
 Manlius	ADJ	曼利乌斯的；曼利乌斯家族的
 sepulcrum	N	坟墓；墓穴
@@ -2059,7 +2059,7 @@ spolium	N	战利品；掠夺物；兽皮
 crus	N	腿；小腿；支柱
 exaudio	V	听清；听从；听见
 renovo	V	更新；恢复；复兴
-securitas	N	安全；无忧；安心
+securitas	N	无忧；安全；疏忽
 destituo	V	抛弃；遗弃；使缺乏
 lac	N	奶；乳汁；乳浆
 segnis	ADJ	迟缓的；懒惰的；迟钝的
@@ -2124,7 +2124,7 @@ delinquo	V	犯罪；犯错；失职
 insinuo	V	潜入；插入；暗示
 schola	N	学校；学派；课堂
 sacramentum	N	誓言；保证；圣事
-adulescentia	N	青年；青春；年轻人
+adulescentia	N	青年时期；青春活力；年轻人
 rite	ADV	依照仪式；正式地；恰当地
 liberalis	ADJ	慷慨的；有教养的；自由的
 redimo	V	赎回；买回；弥补
@@ -2154,17 +2154,17 @@ cunctor	V	拖延；犹豫；耽搁
 callidus	ADJ	狡猾的；精明的；熟练的
 functio	N	执行；履行；职能
 trabs	N	树干；梁木；船
-consuo	V	缝在一起；缝合；策划
+consuo	V	缝合；策划
 profugio	V	逃走；逃离；逃避
 maritimus	ADJ	海上的；沿海的；海事的
 libellus	N	小书；小册子；请愿书
 secus	ADV	否则；不同地；相反地
 volnus	N	伤口；创伤；伤害
 pavor	N	恐惧；惊慌；恐慌
-praecipito	V	抛下；投下；使坠落
+praecipito	V	使倒栽下去；使坠落
 sapor	N	味道；风味；味觉
 torreo	V	烤；烘；烧焦
-notitia	N	通知；认识；了解
+notitia	N	认识；知识；熟悉
 excellens	ADJ	卓越的；杰出的；优秀的
 invoco	V	呼唤；祈求；召唤
 vestio	V	给穿衣；覆盖；装饰

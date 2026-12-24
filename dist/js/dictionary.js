@@ -1,5 +1,5 @@
 // Loads the dictionaries on demand and looks words up.
-import { createAnalyzer, unpackDictionary, fold } from "./analyze.js";
+import { createAnalyzer, unpackDictionary, fold, etyChunk } from "./analyze.js";
 
 const url = (path) => new URL(`../data/${path}`, import.meta.url);
 async function load(path, type = "json") {
@@ -59,6 +59,14 @@ export async function lewisShort(lemma) {
   }
   if (!chunks.has(lo)) chunks.set(lo, load(`ls/${lo}.json`).catch((e) => { chunks.delete(lo); throw e; }));
   return (await chunks.get(lo)).filter((row) => fold(row[0]).replace(/[^a-z]/g, "") === key);
+}
+
+const origins = new Map();
+/** Origins from Wiktionary: [spelling, text, [[language, words], …], derived]. */
+export async function etymology(lemma, pos) {
+  const n = etyChunk(lemma);
+  if (!origins.has(n)) origins.set(n, load(`ety/${n}.json`).catch((e) => { origins.delete(n); throw e; }));
+  return (await origins.get(n))[`${lemma}|${pos}`] ?? [];
 }
 
 export const openLibrary = once(() => load("library.json"));

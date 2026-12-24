@@ -1,7 +1,7 @@
 import { html, T, P, la, icon, $ } from "../ui.js";
 import { records, words, wordKey, rateWord, toggleWord } from "../store.js";
 import { reviewState, present, solution, TOPICS } from "../exercises.js";
-import { say } from "./practice.js";
+import { say } from "./say.js";
 
 export default function render(main) {
   let shown = false, all = false;

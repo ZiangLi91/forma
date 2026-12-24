@@ -1,7 +1,6 @@
-// Pronunciation: IPA from spelling with vowel lengths, and speech through the
-// browser's own voices.
+// Pronunciation: IPA from spelling with vowel lengths, and the sound strings
+// that the voice reads.
 const MACRON = "\u0304";
-const plain = (s) => s.normalize("NFD").replace(/\u0304/g, "").normalize("NFC");
 const isVowel = (c) => /^[aeiouy]/.test(c);
 
 /** Break a word into sounds: { s: letters, long, vowel }. */
@@ -128,39 +127,41 @@ export function syllables(word) {
   });
 }
 
-/** Respell for an Italian voice so that it produces the chosen sounds. */
-export function respell(text, style) {
-  // Diphthongs are marked before the lengths go: poēta has none.
-  let t = text.normalize("NFC").toLowerCase().replace(/ae|æ/g, "æ").replace(/oe|œ/g, "œ");
-  t = plain(t).replace(/j/g, "i");
-  if (style === "church")
-    return t.replace(/[æœ]/g, "e").replace(/y/g, "i").replace(/ph/g, "f").replace(/th/g, "t")
-      .replace(/ch(?=[aou])/g, "c").replace(/(?<![stx])ti(?=[aeou])/g, "zi").replace(/x/g, "cs").replace(/\bh/g, "");
-  return t.replace(/æ/g, "ai").replace(/œ/g, "oi").replace(/y/g, "i").replace(/ph/g, "p").replace(/th/g, "t")
-    .replace(/ch/g, "c").replace(/v(?=[aeiou])/g, "u").replace(/gn/g, "ngn").replace(/sc(?=[ei])/g, "sch")
-    .replace(/c(?=[ei])/g, "ch").replace(/g(?=[ei])/g, "gh").replace(/x/g, "cs").replace(/\bh/g, "");
+/** Marks for a sound that the voice reads: the same sounds as ipa(), stress right before the vowel. */
+const voiced = (word, style) => ipa(word, style).slice(1, -1).replace(/[.\u032f]/g, "").replace(/ʷ/g, "w").replace(/ʏ/g, "y")
+  .replace(/ˈ([^aeiouyɛɪɔʊ]*)/, "$1ˈ").replace(/tʃ/g, "ʧ").replace(/dʒ/g, "ʤ");
+/** Sound string for a word or a sentence, with its punctuation. */
+export function phonemes(text, style = "classical") {
+  return (text.normalize("NFC").match(/[\p{L}\p{M}]+|[.,;:!?]/gu) ?? [])
+    .map((t) => (/[.,;:!?]/.test(t) ? t : ` ${voiced(t, style)}`)).join("").trim().replace(/^[.,;:!?\s]+/, "").replace(/([.,;:!?])[.,;:!?]+/g, "$1");
 }
-
-let voices = [];
-const synth = globalThis.speechSynthesis;
-const load = () => { voices = synth?.getVoices?.() ?? []; };
-load();
-synth?.addEventListener?.("voiceschanged", load);
-/** The best voice on this device: Latin, then Italian, then Spanish. */
-export function pickVoice() {
-  if (!voices.length) load();
-  const by = (re) => voices.find((v) => re.test(v.lang) && v.localService) ?? voices.find((v) => re.test(v.lang));
-  return by(/^la\b/i) ?? by(/^it\b/i) ?? by(/^es\b/i) ?? null;
+/** Cut a long sound string at pauses, so that speech can start early. */
+export function breaths(sound, least = 45, most = 180) {
+  const out = [];
+  for (const piece of sound.match(/[^,;:.!?]+[,;:.!?]*/g) ?? []) {
+    if (out.length && out.at(-1).length < least) out[out.length - 1] += piece;
+    else out.push(piece.trim());
+  }
+  return out.flatMap((s) => {
+    const parts = [];
+    while (s.length > most) {
+      const at = s.lastIndexOf(" ", most);
+      if (at <= 0) break;
+      parts.push(s.slice(0, at));
+      s = s.slice(at + 1);
+    }
+    return [...parts, s];
+  });
 }
-/** Speak Latin. Returns "ok", "novoice" (no close voice) or "unsupported". */
-export function speak(text, { style = "classical", rate = 0.8 } = {}) {
-  if (!synth || !globalThis.SpeechSynthesisUtterance) return "unsupported";
-  const voice = pickVoice();
-  synth.cancel();
-  const u = new SpeechSynthesisUtterance(respell(text, style));
-  if (voice) u.voice = voice;
-  u.lang = voice?.lang ?? "it-IT";
-  u.rate = rate;
-  synth.speak(u);
-  return voice ? "ok" : "novoice";
+/** Short key of a sound string, for finding its recording. */
+export function soundKey(text) {
+  let a = 0xdeadbeef, b = 0x41c6ce57;
+  for (const c of text) {
+    const n = c.codePointAt(0);
+    a = Math.imul(a ^ n, 2654435761);
+    b = Math.imul(b ^ n, 1597334677);
+  }
+  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909);
+  b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+  return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
 }

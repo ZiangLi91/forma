@@ -39,32 +39,50 @@ const tenseName = (key) => {
 export const FORMS = NOUNS.flatMap((n) => NUMBERS.flatMap((num) => CASES.map((c, i) => ({
   noun: n.id, decl: n.decl, case: c.id, number: num.id, form: n.forms[num.id][i], pair: `${c.id}-${num.id}`,
 }))));
+// Forms that are right but less common. i-stems: cīvīs beside cīvēs.
+const lessCommon = (f) => {
+  const n = byId(NOUNS, f.noun);
+  if (f.noun === "manus" && f.pair === "dat-sg") return ["manū"];
+  return n.type === "3i" && f.pair === "acc-pl" ? [f.form.replace(/ēs$/, "īs")] : [];
+};
 const nounQuestions = [
   ...FORMS.map((f) => ({
     id: `p:${f.noun}:${f.pair}`, topic: "noun", scope: `d${f.decl}`, kind: "write", noun: f.noun,
     form: f.form, targets: [f.pair], case: f.case, number: f.number,
-    accept: f.noun === "manus" && f.pair === "dat-sg" ? ["manū"] : [],
+    accept: lessCommon(f),
   })),
   ...NOUNS.flatMap((n) => {
     const own = FORMS.filter((f) => f.noun === n.id);
     return [...new Set(own.map((f) => normalize(f.form)))].map((form) => ({
       id: `r:${n.id}:${form}`, topic: "noun", scope: `d${n.decl}`, kind: "pairs", noun: n.id, form,
       targets: own.filter((f) => normalize(f.form) === form).map((f) => f.pair),
+      // Also right, but not asked for.
+      optional: own.filter((f) => normalize(f.form) !== form && lessCommon(f).some((x) => normalize(x) === form)).map((f) => f.pair),
     }));
   }),
 ];
 
 // ---- verbs
 const scopeOf = (key) => (key.includes(".subj.") ? "subj" : /^(perf|plup|futp)/.test(key) ? "perfect" : "present");
+function verbVariants(form, key, i) {
+  const out = [];
+  if (key === "perf.ind.act" && i === 5) out.push(form.replace(/ērunt$/, "ēre"));
+  if (/pass$/.test(key) && i === 1 && !form.includes(" ")) out.push(form.replace(/ris$/, "re"));
+  if (/^(perf|plup|futp).*act$/.test(key)) {
+    // amāvistī → amāstī, amāverat → amārat; audīvit → audiit, audīvistī → audīstī.
+    out.push(form.replace(/āvis/, "ās").replace(/āv[eē]r/, "ār"), form.replace(/īvis/, "īs"), form.replace(/īv(?=[^aeiouāēīōū]*[iīeē])/, "i"));
+  }
+  if (form.includes(" ")) {
+    // The participle may agree with a feminine or neuter subject, and may follow sum.
+    const all = [form, ...(i < 3 ? ["a ", "um "] : ["ae ", "a "]).map((e) => form.replace(i < 3 ? "us " : "ī ", e))];
+    out.push(...all, ...all.map((x) => x.split(" ").reverse().join(" ")));
+  }
+  return [...new Set(out)].filter((x) => x !== form);
+}
 const verbQuestions = VERBS.flatMap((v) => Object.entries(v.forms).flatMap(([key, forms]) => forms.map((form, i) => ({
   id: `v:${v.id}:${key}:${PERSONS[i].id}`, topic: "verb", scope: scopeOf(key), kind: "write",
   verb: v.id, key, person: PERSONS[i].id, form,
-  accept: [
-    ...(key === "perf.ind.act" && i === 5 ? [form.replace(/ērunt$/, "ēre")] : []),
-    ...(/pass$/.test(key) && i === 1 && !form.includes(" ") && key !== "pres.ind.pass" ? [form.replace(/ris$/, "re")] : []),
-    // The participle may agree with a feminine or neuter subject.
-    ...(form.includes(" ") ? (i < 3 ? ["a ", "um "] : ["ae ", "a "]).map((e) => form.replace(i < 3 ? "us " : "ī ", e)) : []),
-  ],
+  accept: verbVariants(form, key, i),
 }))));
 /** Every tense, mood and voice that a written form could be. */
 const readings = new Map();
@@ -202,8 +220,8 @@ export function explain(q) {
     if (q.kind === "pairs") {
       const names = q.targets.map(pairName);
       return [
-        `${q.form} 可以是${names.map((n) => n[0]).join("、")}。${names.length > 1 ? "单看词形不能确定，阅读时要结合句意。" : ""}`,
-        `${q.form} can be ${names.map((n) => n[1]).join(", ")}.${names.length > 1 ? " The form alone does not decide; the sentence does." : ""}`,
+        `${q.form} 可以是${names.map((n) => n[0]).join("、")}。${q.optional.length ? `较少见时也可以是${q.optional.map((x) => pairName(x)[0]).join("、")}。` : ""}${names.length > 1 ? "单看词形不能确定，阅读时要结合句意。" : ""}`,
+        `${q.form} can be ${names.map((n) => n[1]).join(", ")}.${q.optional.length ? ` Less often also ${q.optional.map((x) => pairName(x)[1]).join(", ")}.` : ""}${names.length > 1 ? " The form alone does not decide; the sentence does." : ""}`,
       ];
     }
     const n = byId(NOUNS, q.noun), i = CASES.findIndex((c) => c.id === q.case), c = CASES[i];
@@ -259,7 +277,7 @@ export function grade(q, answer) {
   }
   if (!Array.isArray(answer) || !answer.length) return no;
   const chosen = [...new Set(answer)];
-  return { valid: true, correct: chosen.length === q.targets.length && chosen.every((x) => q.targets.includes(x)) };
+  return { valid: true, correct: q.targets.every((x) => chosen.includes(x)) && chosen.every((x) => q.targets.includes(x) || q.optional?.includes(x)) };
 }
 
 export function addAttempt(events, attempt) {

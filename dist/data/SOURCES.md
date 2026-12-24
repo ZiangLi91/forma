@@ -10,6 +10,12 @@ The code of Forma, the exercises, the translations, the grammar notes and the wo
 | `texts/principia-*` | Newton, *Principia* (1687), transcribed for [Project Gutenberg](https://www.gutenberg.org/ebooks/28233); tables and figures left out | Public domain in the USA and wherever the author’s copyright has ended |
 | other `texts/` | [The Latin Library](https://www.thelatinlibrary.com/), in the [CLTK corpus](https://github.com/cltk/lat_text_latin_library) | Public domain works |
 | `texts/vulgata-*` | Clementine Vulgate, from [open-bibles](https://github.com/seven1m/open-bibles) | Public domain |
+| `tr/vulgata-*` | English: Douay-Rheims Bible; Chinese: Union Version (和合本), both from [open-bibles](https://github.com/seven1m/open-bibles), lined up with the Vulgate by `tools/build-bible-translations.mjs` | Public domain |
+| other `tr/` | Machine translations with sentence structure, drafted with DeepSeek and spot-checked with Codex for this project; marked as such on the page | MIT |
+| `lengths.txt` | Vowel lengths from the inflection tables of [English Wiktionary](https://en.wiktionary.org/), through [kaikki.org](https://kaikki.org/dictionary/Latin/), with additions of our own; `tools/build-lengths.mjs` | CC BY-SA 4.0 |
+| `audio/` | Recordings made for this project with the [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) voice from our own phonetic transcription; `tools/record.py` | MIT |
+| `../voice/kokoro-*`, `sara.bin`, `vocab.json` | Kokoro-82M by hexgrad, int8 version from [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx), split into three files | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| `../voice/ort*` | [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) 1.31.1, Microsoft | MIT |
 | `zh.tsv` | Chinese glosses for common words, drafted with DeepSeek and checked with Codex for this project | MIT |
 
 Whitaker's Words notice: “This is a free program, which means it is proper to copy it and pass it on to your friends. Consider it a developmental item for which there is no charge. However, just for form, it is Copyrighted (c). Permission is hereby freely given for any and all use of program and data. You can sell it as your own, but at least tell me.”

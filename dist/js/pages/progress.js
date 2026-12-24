@@ -51,7 +51,8 @@ export default function render(main) {
     if (!file) return;
     try {
       const n = importAll(await file.text());
-      toast(`已导入 ${n.events} 条记录、${n.words} 个生词。`, `Imported ${n.events} records and ${n.words} words.`);
+      if (!n.saved) toast("已读入备份，但浏览器没能保存，关掉网页后会消失。", "The backup was read, but the browser could not save it; it will be gone when you close the page.");
+      else toast(`已导入 ${n.events} 条记录、${n.words} 个生词。`, `Imported ${n.events} records and ${n.words} words.`);
       document.dispatchEvent(new CustomEvent("forma:records"));
       draw();
     } catch { toast("这不是 Forma 的备份文件，没有改动任何记录。", "This is not a Forma backup. Nothing was changed."); }

@@ -2,6 +2,8 @@
 //   node tools/translate.mjs status
 //   node tools/translate.mjs next [count] [skip]   prints { file, items: [{ id, la }] }
 //   node tools/translate.mjs apply <result.json>   checks results and stores them
+//   node tools/translate.mjs reviewed <text file> <ids.txt>   marks stored sentences as reviewed
+// "reviewed": true in a result, or on an item, marks it as checked sentence by sentence.
 // Result: { file, by, items: [{ id, zh, en, parts: [[latin words, role, zh, en]], noteZh, noteEn }] }
 // Parts cut the whole sentence, in its own word order, into groups of words.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
@@ -23,6 +25,10 @@ const list = (file) => {
   return pages(json(`texts/${file}.json`)).flat().flatMap(bodySentences).map((la) => ({ id: sentenceId(la), la })).filter((x) => !seen.has(x.id) && seen.add(x.id));
 };
 const done = (file) => (existsSync(new URL(`tr/${file}.json`, data)) ? json(`tr/${file}.json`) : {});
+const save = (file, d) => {
+  mkdirSync(new URL("tr/", data), { recursive: true });
+  writeFileSync(new URL(`tr/${file}.json`, data), JSON.stringify(d).replace(/\],"/g, '],\n"'));
+};
 const [command, a, b] = process.argv.slice(2);
 if (command === "status") {
   let all = 0, ready = 0;
@@ -60,11 +66,15 @@ if (command === "status") {
     });
     const whole = parts.length && !parts.includes(null) && at === words.length;
     if (!whole) refused.push(`${x.id}: parts do not match the sentence (translation kept)`);
-    d[x.id] = [x.zh.trim(), x.en.trim(), whole ? parts : [], good(x.noteZh) && good(x.noteEn) ? [x.noteZh.trim(), x.noteEn.trim()] : []];
+    d[x.id] = [x.zh.trim(), x.en.trim(), whole ? parts : [], good(x.noteZh) && good(x.noteEn) ? [x.noteZh.trim(), x.noteEn.trim()] : [], ...(x.reviewed || result.reviewed ? [1] : [])];
     ok++;
   }
-  mkdirSync(new URL("tr/", data), { recursive: true });
-  writeFileSync(new URL(`tr/${result.file}.json`, data), JSON.stringify(d).replace(/\],"/g, '],\n"'));
+  save(result.file, d);
   console.log(`${result.file}: stored ${ok} of ${result.items.length}`);
   if (refused.length) console.log(refused.join("\n"));
-} else console.log("status | next [count] [skip] | apply <result.json>");
+} else if (command === "reviewed") {
+  const d = done(a), ids = readFileSync(b, "utf8").split(/\s+/).filter((id) => d[id]);
+  for (const id of ids) d[id] = [...d[id].slice(0, 4), 1];
+  save(a, d);
+  console.log(`${ids.length} marked`);
+} else console.log("reviewed | status | next [count] [skip] | apply <result.json>");

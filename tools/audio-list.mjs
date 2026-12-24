@@ -13,13 +13,13 @@ setLengths(read("lengths.txt"));
 const { entries } = createAnalyzer(unpackDictionary(read("dictionary.txt"), JSON.parse(read("grammar.json"))));
 const spoken = [...QUESTION_MAP.values()].map((q) => q.sentence ?? q.form).filter(Boolean);
 const lines = [...READINGS.flatMap((r) => r.s.map((s) => s[0])), ...spoken];
-const seen = new Set();
+const seen = new Set(), found = { classical: [], church: [] };
 function add(text, kind) {
   for (const style of ["classical", "church"]) {
     const sound = phonemes(textWithLengths(text), style), id = `${style} ${soundKey(sound)}`;
     if (!sound || seen.has(id)) continue;
     seen.add(id);
-    console.log(JSON.stringify({ style, key: soundKey(sound), sound, kind, text }));
+    found[style].push(JSON.stringify({ style, key: soundKey(sound), sound, kind, text }));
   }
 }
 for (const x of lines) add(x, /\s/.test(x) ? "sentence" : "word");
@@ -32,3 +32,5 @@ const common = forms.slice(0, Number(process.argv[3]));
 for (const x of common.slice(0, 1500)) add(x, "word");
 for (const x of heads) add(x, "word");
 for (const x of common) add(x, "word");
+// Classical pronunciation is the site's default, so it is recorded first.
+console.log([...found.classical, ...found.church].join("\n"));

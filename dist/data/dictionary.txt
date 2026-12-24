@@ -38749,7 +38749,7 @@ Sesac	indecl.	N	0	0		UNIQUE	C	-	Shishak, king of Egypt
 Michæas	Michææ	N	1	1	C	N	C	Michæ,Michæ	Micaiah, son of Imlah, a prophet	
 Reblatha	Reblathæ	N	1	1	C	N	C	Reblath,Reblath	Riblah, a city in Syria	
 Ozi	indecl.	N	0	0		UNIQUE	C	-	Uzzi, a descendant of Benjamin	
-Barachias	Barachiæ	N	1	1	C	N	C	Barachi,Barachi	Berechiah, father of Asaph	
+Barachias	Barachiae	N	1	1	C	N	C	Barachi,Barachi	Berechiah, a gatekeeper of the ark	
 Phassur	indecl.	N	0	0		UNIQUE	C	-	Pashhur, a priestly family	
 Emmer	indecl.	N	0	0		UNIQUE	C	-	Immer, a priestly family	
 Ornan	indecl.	N	0	0		UNIQUE	C	-	Ornan the Jebusite, owner of the threshing floor	
@@ -39035,7 +39035,7 @@ undiquaque	undiquaque	ADV	0	0		UNIQUE	C	-	from every side
 Gilbertus	Gilberti	N	2	1	M	N	C	Gilbert,Gilbert	Gilbert, English scientist	
 semi	semi	ADV	0	0		UNIQUE	C	-	half	sēmi
 progressivus	progressiva, progressivum	ADJ	0	0		UNIQUE	C	-	progressive	
-exacte	indecl.	ADV	0	0		UNIQUE	C	-	exactly	
+exacte	indecl.	ADV	0	0		UNIQUE	C	-	exactly; precisely	
 excitatio	excitationis	N	3	1	C	N	C	excitatio,excitation	excitation	excitātiō
 ovalis	ovalis, ovale	ADJ	0	0		UNIQUE	C	-	oval	ovālis
 rhombicus	rhombica, rhombicum	ADJ	0	0		UNIQUE	C	-	rhombic	
@@ -39396,7 +39396,7 @@ Darius	Dari	N	2	5	M	N	C	Dari,Dari	Darius, Persian king
 Delos	Deli	N	0	0		UNIQUE	C	-	Delos (island)	Dēlos
 Damon	Damonis	N	3	1	C	N	C	Damon,Damon	Damon (Athenian musician)	Dāmon
 Mutina	Mutinae	N	1	1	C	N	C	Mutin,Mutin	Mutina (Modena)	
-Philippensis	Philippensis, Philippense	ADJ	0	0		UNIQUE	C	-	Philippian, of Philippi	Philippēnsis
+Philippensis	Philippensis Philippense	ADJ	0	0		UNIQUE	C	-	Philippian, of Philippi	Philippēnsis
 Aborigines	Aboriginum	N	0	0		UNIQUE	C	-	Aborigines (early inhabitants of Latium)	Aborīgines
 Porcius	Porcii	N	2	5	M	N	C	Porci,Porci	Porcius (Roman name)	
 Fulvia	Fulviae	N	1	1	C	N	C	Fulvi,Fulvi	Fulvia (Roman woman)	
@@ -39504,7 +39504,7 @@ lusus	lusus	N	0	0		UNIQUE	C	-	play, sport, game	lūsus
 Glycera	Glycerae	N	1	1	C	N	C	Glycer,Glycer	Glycera, beloved of Horace	
 Bosphorus	Bosphori	N	2	1	M	N	C	Bosphor,Bosphor	Bosporus; the Cimmerian Bosporus	
 Pierius	Pieria, Pierium	ADJ	0	0		UNIQUE	C	-	Pierian; of Pieria (Muses' haunt)	
-Egnatius	Egnati	N	2	5	M	N	C	Egnati,Egnati	Egnatius; Roman name	Egnātius
+Egnatius	Egnati	N	2	5	M	N	C	Egnati,Egnati	Egnatius, a man mocked by Catullus	Egnātius
 LXII	indecl.	NUM	0	0		UNIQUE	C	-	sixty-two; poem number	
 LXIII	indecl.	NUM	0	0		UNIQUE	C	-	sixty-three; poem number	
 LXVII	indecl.	NUM	0	0		UNIQUE	C	-	sixty-seven; poem number	
@@ -40010,7 +40010,6 @@ Frisii	Frisiorum	N	0	0		UNIQUE	C	-	the Frisians	Frīsii
 Chatti	Chattorum	N	0	0		UNIQUE	C	-	the Chatti, Germanic tribe	
 Quadi	Quadorum	N	0	0		UNIQUE	C	-	the Quadi, Germanic tribe	Quādi
 Suetonius	Suetoni	N	2	5	M	N	C	Suetoni,Suetoni	Suetonius, Roman biographer	Suētōnius
-Tranquillus	Tranquilli	N	2	1	M	N	C	Tranquill,Tranquill	Tranquillus, cognomen of Suetonius	
 Nicomedes	Nicomedis	N	3	1	C	N	C	Nicomedes,Nicomed	Nicomedes, king of Bithynia	Nīcomēdēs
 ioculariter	indecl.	ADV	0	0		UNIQUE	C	-	jokingly; jestingly	
 Oppius	Oppi	N	2	5	M	N	C	Oppi,Oppi	Oppius, friend of Caesar	
@@ -40038,7 +40037,7 @@ Adeodatus	Adeodati	N	2	1	M	N	C	Adeodat,Adeodat	Adeodatus, son of Augustine
 persisto	persistere, perstiti	V	0	0		UNIQUE	C	-	to persist, continue	persistō
 scriptio	scriptionis	N	3	1	C	N	C	scriptio,scription	writing, composition	scriptiō
 Welatabi	Welataborum	N	0	0		UNIQUE	C	-	the Welatabi, a Slavic tribe	
-Huni	Hunorum	N	0	0		UNIQUE	C	-	the Huns	
+Huni	Hunorum	N	0	0		UNIQUE	C	-	Huns	
 Scottus	Scotti	N	2	1	M	N	C	Scott,Scott	a Scot	
 eleimosina	eleimosinae	N	1	1	C	N	C	eleimosin,eleimosin	alms	
 Cantuariensis	Cantuariensis, Cantuariense	ADJ	0	0		UNIQUE	C	-	of Canterbury	Cantuariēnsis
@@ -40063,7 +40062,7 @@ precula	preculae	N	1	1	C	N	C	precul,precul	little prayer
 Chymicus	Chymici	N	2	1	M	N	C	Chymic,Chymic	alchemist	
 palpatio	palpatiōnis	N	3	1	C	N	C	palpatio,palpatiōn	fumbling; groping	palpātiō
 indefinitus	indefinita, indefinitum	ADJ	0	0		UNIQUE	C	-	indefinite; vague	indēfīnītus
-tormentarius	tormentaria, tormentarium	ADJ	0	0		UNIQUE	C	-	of artillery; pertaining to engines of war	
+tormentarius	tormentaria, tormentarium	ADJ	0	0		UNIQUE	C	-	of artillery; pertaining to siege engines	
 redargutio	redargutionis	N	3	1	C	N	C	redargutio,redargution	refutation; confutation	redargūtiō
 fundamentalis	fundamentale	ADJ	0	0		UNIQUE	C	-	fundamental	
 similaris	similaris, similare	ADJ	0	0		UNIQUE	C	-	similar; like	
@@ -40451,100 +40450,1366 @@ Semela	Semelae	N	1	1	C	N	C	Semel,Semel	Semele, mother of Dionysus
 Leukothea	Leukotheae	N	1	1	C	N	C	Leukothe,Leukothe	Leucothea, sea goddess	
 procreatio	procreationis	N	3	1	C	N	C	procreatio,procreation	procreation	prōcreātiō
 Phidias	Phidiae	N	1	1	C	N	C	Phidi,Phidi	Phidias, Athenian sculptor	Phīdias
+Cineas	Cineae	N	1	1	C	N	C	Cine,Cine	Cineas, envoy of Pyrrhus	Cīneas
+Lucanus	Lucana, Lucanum	ADJ	0	0		UNIQUE	C	-	Lucanian	
 Caria	Cariae	N	1	1	C	N	C	Cari,Cari	Caria, region of Asia Minor	Cāria
 Callimachus	Callimachi	N	2	1	M	N	C	Callimach,Callimach	Callimachus, Greek poet	
+Leonidas	Leonidae	N	1	1	C	N	C	Leonid,Leonid	Leonidas, king of Sparta	Leōnidas
+Leuctra	Leuctrorum	N	0	0		UNIQUE	C	-	Leuctra, town in Boeotia	
+Alcidamas	Alcidamantis	N	3	1	C	N	C	Alcidamas,Alcidamant	Alcidamas, Greek rhetorician	
+exquisite	indecl.	ADV	0	0		UNIQUE	C	-	carefully, elaborately	
+Iphigenia	Iphigeniae	N	1	1	C	N	C	Iphigeni,Iphigeni	Iphigenia, daughter of Agamemnon	Īphigenīa
 Ariston	Aristonis	N	3	1	C	N	C	Ariston,Ariston	Ariston of Chios, Stoic philosopher	
+Philoctetes	Philoctetae	N	1	1	C	N	C	Philoctet,Philoctet	Philoctetes, Greek hero	
+inbutus	inbuta, inbutum	ADJ	0	0		UNIQUE	C	-	imbued, soaked	
+extabesco	extabescere, extabui	V	0	0		UNIQUE	C	-	waste away, decay	extābescō
+Nemeaeus	Nemeaea, Nemeaeum	ADJ	0	0		UNIQUE	C	-	Nemean	
+vulcanius	vulcania, vulcanium	ADJ	0	0		UNIQUE	C	-	of Vulcan	
+Heracleotes	Heracleotae	N	1	1	C	N	C	Heracleot,Heracleot	a native of Heraclea	Hēraclēōtes
+Celtiberi	Celtiberorum	N	0	0		UNIQUE	C	-	the Celtiberians, people of Spain	Celtibēri
+Alcmaeon	Alcmaeonis	N	3	1	C	N	C	Alcmaeon,Alcmaeon	Alcmaeon, legendary seer and matricide	
+escō	escere	V	0	0		UNIQUE	C	-	to be, come to be	
+Callisthenes	Callisthenis	N	3	1	C	N	C	Callisthenes,Callisthen	Callisthenes of Olynthus, historian and companion of Alexander	Callisthenēs
+Oenomaus	Oenomai	N	2	1	M	N	C	Oenoma,Oenoma	Oenomaus, king of Pisa, father of Hippodamia	
+praemeditatio	praemeditationis	N	3	1	C	N	C	praemeditatio,praemeditation	premeditation, anticipation	praemeditātiō
+productus	producta, productum	ADJ	0	0		UNIQUE	C	-	prolonged, extended	prōductus
+Agamemno	Agamemnonis	N	3	1	C	N	C	Agamemno,Agamemnon	Agamemnon, king of Mycenae	Agamemnō
+Homericus	Homerica, Homericum	ADJ	0	0		UNIQUE	C	-	Homeric	
+Aeschines	Aeschinis	N	3	1	C	N	C	Aeschines,Aeschin	Aeschines, Athenian orator	Aeschinēs
+Bellerophon	Bellerophontis	N	3	1	C	N	C	Bellerophon,Bellerophont	Bellerophon, hero who slew the Chimera	Bellerophōn
+Hecuba	Hecubae	N	1	1	C	N	C	Hecub,Hecub	Hecuba, wife of Priam	
 opinatio	opinationis	N	3	1	C	N	C	opinatio,opination	opinion, supposition	opīnātiō
+placatio	placationis	N	3	1	C	N	C	placatio,placation	appeasement, calming	plācātiō
+Argonauta	Argonautae	N	1	1	C	N	C	Argonaut,Argonaut	an Argonaut	
 opinabilis	opinabile	ADJ	0	0		UNIQUE	C	-	opinable, based on opinion	opīnābilis
+Heraclides	Heraclidae	N	1	1	C	N	C	Heraclid,Heraclid	Heraclides Ponticus, philosopher and pupil of Plato	Hēraclīdes
+Leon	Leontis	N	3	1	C	N	C	Leon,Leont	Leon, prince of Phlius	
+laudabiliter	indecl.	ADV	0	0		UNIQUE	C	-	praiseworthily	laudābiliter
+Antisthenes	Antisthenis	N	3	1	C	N	C	Antisthenes,Antisthen	Antisthenes, Cynic philosopher	Antisthenēs
+praedicabilis	praedicabilis, praedicabile	ADJ	0	0		UNIQUE	C	-	praiseworthy, to be boasted of	praedicābilis
+duodequadraginta	indecl.	NUM	0	0		UNIQUE	C	-	thirty-eight	duodēquādrāginta
+Damocles	Damoclis	N	3	1	C	N	C	Damocles,Damocl	Damocles, courtier of Dionysius	Dāmōclēs
+nostras	nostratis	N	3	1	C	N	C	nostras,nostrat	a fellow countryman	nostrās
+Scythicus	Scythica, Scythicum	ADJ	0	0		UNIQUE	C	-	Scythian	
 Arcesilas	Arcesilae	N	1	1	C	N	C	Arcesil,Arcesil	Arcesilaus, founder of the New Academy	
+Diodotus	Diodoti	N	2	1	M	N	C	Diodot,Diodot	Diodotus, blind Stoic philosopher	
+Tiresias	Tiresiae	N	1	1	C	N	C	Tiresi,Tiresi	Tiresias, blind Theban seer	Tīresias
+Thales	Thaletis	N	3	1	C	N	C	Thales,Thalet	Thales, pre-Socratic philosopher	Thalēs
+Milesius	Milesia, Milesium	ADJ	0	0		UNIQUE	C	-	Milesian, of Miletus	Mīlēsius
+Anaximenes	Anaximenis	N	3	1	C	N	C	Anaximenes,Anaximen	Anaximenes; pre-Socratic philosopher	Anaximenēs
+Xenophanes	Xenophanis	N	3	1	C	N	C	Xenophanes,Xenophan	Xenophanes; pre-Socratic philosopher	Xenophanēs
+Parmenides	Parmenidis	N	3	1	C	N	C	Parmenides,Parmenid	Parmenides; pre-Socratic philosopher	Parmenidēs
+prolempsis	prolempsis	N	3	1	C	N	C	prolempsis,prolemps	preconception, anticipation	
+isonomia	isonomiae	N	1	1	C	N	C	isonomi,isonomi	equal distribution; equality	
+Lycium	Lyciī	N	2	2	N	N	C	Lyci,Lyci	Lyceum; gymnasium of Aristotle	Lycīum
+Neocles	Neoclis	N	3	1	C	N	C	Neocles,Neocl	Neocles; father of Epicurus	Neoclēs
+Hammon	Hammonis	N	3	1	C	N	C	Hammon,Hammon	Ammon; Egyptian god	Hammōn
+Seriphus	Seriphī	N	2	1	M	N	C	Seriph,Seriph	Seriphus; Aegean island	Serīphus
+Euhemerus	Euhemerī	N	2	1	M	N	C	Euhemer,Euhemer	Euhemerus; mythographer	Euhēmerus
+Locri	Locrorum	N	0	0		UNIQUE	C	-	Locri; people of Locris	Lōcri
+reprendo	reprendere, reprendi, reprensum	V	0	0		UNIQUE	C	-	to blame, censure	reprendō
+pyramis	pyramidis	N	3	1	C	N	C	pyramis,pyramid	pyramid	
+Portunus	Portunī	N	2	1	M	N	C	Portun,Portun	Portunus; god of harbours	Portūnus
+Olympias	Olympiadis	N	3	1	C	N	C	Olympias,Olympiad	Olympiad; four-year period	
+Bootes	Bootae	N	1	1	C	N	C	Boot,Boot	Boötes; constellation	Boōtes
+Procyon	Procyonis	N	3	1	C	N	C	Procyon,Procyon	Procyon; star	
+pina	pinae	N	1	1	C	N	C	pin,pin	pen shell; mussel	pīna
+Tyndarides	Tyndaridae	N	1	1	C	N	C	Tyndarid,Tyndarid	Tyndarid; son of Tyndareus	
 Siciliensis	Siciliense	ADJ	0	0		UNIQUE	C	-	Sicilian	Siciliēnsis
+Brittannicus	Brittannica, Brittannicum	ADJ	0	0		UNIQUE	C	-	British	
+quartana	quartanae	N	1	1	C	N	C	quartan,quartan	quartan fever	
+sancte	indecl.	ADV	0	0		UNIQUE	C	-	holily, reverently	sanctē
 Serapis	Serapis	N	3	1	C	N	C	Serapis,Serap	Serapis; Egyptian god	Serāpis
+Mnemosyne	Mnemosynēs	N	0	0		UNIQUE	C	-	Mnemosyne; goddess of memory	Mnēmosynē
+Anteros	Anterotis	N	3	1	C	N	C	Anteros,Anterot	Anteros, god of requited love	
+Aquillius	Aquilli	N	2	5	M	N	C	Aquilli,Aquilli	Aquillius, Roman name	
+Pisistratus	Pisistrati	N	2	1	M	N	C	Pisistrat,Pisistrat	Pisistratus, tyrant of Athens	Pīsistratus
+Ganges	Gangis	N	3	1	C	N	C	Ganges,Gang	Ganges, river in India	Gangēs
+Thraeces	Thraecum	N	0	0		UNIQUE	C	-	Thracians	
 Scythae	Scytharum	N	0	0		UNIQUE	C	-	Scythians	
+Marathonius	Marathonia, Marathonium	ADJ	0	0		UNIQUE	C	-	Marathonian, of Marathon	
+Thucydides	Thucydidis	N	3	1	C	N	C	Thucydides,Thucydid	Thucydides, Athenian historian	Thūcȳdidēs
+Mardonius	Mardoni	N	2	5	M	N	C	Mardoni,Mardoni	Mardonius, Persian general	
+Andocides	Andocidis	N	3	1	C	N	C	Andocides,Andocid	Andocides, Athenian	Andocidēs
+Ionia	Ioniae	N	1	1	C	N	C	Ioni,Ioni	Ionia, region of Asia Minor	Iōnia
+Thrasybulus	Thrasybuli	N	2	1	M	N	C	Thrasybul,Thrasybul	Thrasybulus, Athenian general	Thrasybūlus
+Cyme	Cymes	N	0	0		UNIQUE	C	-	Cyme, a city in Aeolis	Cȳmē
+Philocles	Philoclis	N	3	1	C	N	C	Philocles,Philocl	Philocles, Athenian admiral	Philoclēs
+Pharnabazus	Pharnabazi	N	2	1	M	N	C	Pharnabaz,Pharnabaz	Pharnabazus, Persian satrap	Pharnabāzus
+Boeotii	Boeotiorum	N	0	0		UNIQUE	C	-	Boeotians	
+musice	musices	N	0	0		UNIQUE	C	-	music	mūsicē
+Thebani	Thebanorum	N	0	0		UNIQUE	C	-	Thebans	
+Meneclides	Meneclidis	N	3	1	C	N	C	Meneclides,Meneclid	Meneclides, Theban	Meneclidēs
+Pelopidas	Pelopidae	N	1	1	C	N	C	Pelopid,Pelopid	Pelopidas, Theban general	
+Tamphilus	Tamphili	N	2	1	M	N	C	Tamphil,Tamphil	Tamphilus, Roman cognomen	
+Sullanus	Sullana, Sullanum	ADJ	0	0		UNIQUE	C	-	Sullan, of Sulla	
+Volumnius	Volumni	N	2	5	M	N	C	Volumni,Volumni	Volumnius, Roman name	
+Servilia	Serviliae	N	1	1	C	N	C	Servili,Servili	Servilia, mother of Brutus	
+Drusilla	Drusillae	N	1	1	C	N	C	Drusill,Drusill	Drusilla, Roman woman	
+Appius	Appia, Appium	ADJ	0	0		UNIQUE	C	-	Appian, of Appius	
+Orestilla	Orestillae	N	1	1	C	N	C	Orestill,Orestill	Orestilla, Roman woman	
 Vargunteius	Varguntei	N	2	5	M	N	C	Varguntei,Varguntei	Vargunteius; Roman conspirator	Varguntēius
+suusmet	suamet, suummet	PRON	0	0		UNIQUE	C	-	one's very own	
+Camers	Camertis	N	3	1	C	N	C	Camers,Camert	a native of Camerinum	
+Creticus	Cretica, Creticum	ADJ	0	0		UNIQUE	C	-	Cretan	Crēticus
 Faesulanus	Faesulana, Faesulanum	ADJ	0	0		UNIQUE	C	-	of Faesulae	
+Cornificius	Cornificii	N	2	5	M	N	C	Cornifici,Cornifici	Cornificius; Roman name	
+Porcius	Porcia, Porcium	ADJ	0	0		UNIQUE	C	-	Porcian; of Porcius	
+Mastanabal	Mastanabalis	N	3	1	C	N	C	Mastanabal,Mastanabal	Mastanabal; Numidian prince	
+Syphax	Syphacis	N	3	1	C	N	C	Syphax,Syphac	Syphax; Numidian king	
+Catabathmos	Catabathmi	N	0	0		UNIQUE	C	-	Catabathmos; region of Africa	
+Muluccha	Mulucchae	N	1	1	C	N	C	Mulucch,Mulucch	Muluccha; African river	
 Massiva	Massivae	N	1	1	C	N	C	Massiv,Massiv	Massiva; Numidian prince	
+Turpilius	Turpilii	N	2	5	M	N	C	Turpili,Turpili	Turpilius; Roman prefect	
+Leptis	Leptis	N	3	1	C	N	C	Leptis,Lept	Leptis; African city	
+Philaenus	Philaeni	N	2	1	M	N	C	Philaen,Philaen	Philaenus; Carthaginian brother	
+Capsensis	Capsensis, Capsense	ADJ	0	0		UNIQUE	C	-	of Capsa	Capsēnsis
+Pylaemenes	Pylaemenis	N	3	1	C	N	C	Pylaemenes,Pylaemen	Pylaemenes; Paphlagonian leader	Pylaemenēs
+Hadriaticus	Hadriatica, Hadriaticum	ADJ	0	0		UNIQUE	C	-	Adriatic	
+Faustulus	Faustuli	N	2	1	M	N	C	Faustul,Faustul	Faustulus; shepherd of Romulus	
 Geryon	Geryonis	N	3	1	C	N	C	Geryon,Geryon	Geryon; mythical giant	Gēryon
+Potitius	Potitii	N	2	5	M	N	C	Potiti,Potiti	Potitius; Roman family	Potītius
+Hostius	Hostii	N	2	5	M	N	C	Hosti,Hosti	Hostius; Roman leader	
+Titienses	Titiensium	N	0	0		UNIQUE	C	-	Titienses, a Roman tribe of Sabine origin	Titiēnses
+Proculus	Proculi	N	2	1	M	N	C	Procul,Procul	Proculus; Roman senator	
+Gradiuus	Gradiui	N	2	1	M	N	C	Gradiu,Gradiu	Gradiuus; epithet of Mars	Grādīvus
 Cluilius	Cluilii	N	2	5	M	N	C	Cluili,Cluili	Cluilius; king of Alba	
+Horatius	Horatia, Horatium	ADJ	0	0		UNIQUE	C	-	Horatian; of Horatius	Horātius
+Feronia	Feroniae	N	1	1	C	N	C	Feroni,Feroni	Feronia, an Italic goddess	Fērōnia
+Politorium	Politori	N	2	2	N	N	C	Politori,Politori	Politorium, a Latin town	
+Quirinalis	Quirinalis, Quirinale	ADJ	0	0		UNIQUE	C	-	Quirinal, of the Quirinal hill	Quirīnālis
+Viminalis	Viminalis, Viminale	ADJ	0	0		UNIQUE	C	-	Viminal, of the Viminal hill	vīminālis
+Gabini	Gabinorum	N	0	0		UNIQUE	C	-	the inhabitants of Gabii	
+Tarquinia	Tarquiniae	N	1	1	C	N	C	Tarquini,Tarquini	Tarquinia, sister of Tarquinius Superbus	
+Naevia	Naeviae	N	1	1	C	N	C	Naevi,Naevi	Naevia, a gate of Rome	
+Cloelia	Cloeliae	N	1	1	C	N	C	Cloeli,Cloeli	Cloelia, a Roman maiden hostage	
+Opiter	Opiteris	N	3	1	C	N	C	Opiter,Opiter	Opiter, a Roman praenomen	
+mediusfidius	indecl.	INTERJ	0	0		UNIQUE	C	-	by the god of good faith, indeed	
+Antias	Antias, Antias	ADJ	0	0		UNIQUE	C	-	of Antium	
+Polusca	Poluscae	N	1	1	C	N	C	Polusc,Polusc	Polusca, a Volscian town	
+Circeii	Circeiorum	N	0	0		UNIQUE	C	-	Circeii, a Latin town	Circēii
+Nautius	Nauti	N	2	5	M	N	C	Nauti,Nauti	Nautius, a Roman name	
+Veturia	Veturiae	N	1	1	C	N	C	Veturi,Veturi	Veturia, mother of Coriolanus	
+Volumnia	Volumniae	N	1	1	C	N	C	Volumni,Volumni	Volumnia, wife of Coriolanus	
+Cremera	Cremerae	N	1	1	C	N	C	Cremer,Cremer	Cremera, a stream near Veii	
 Genucius	Genuci	N	2	5	M	N	C	Genuci,Genuci	Genucius, a Roman name	
 Duillius	Duilli	N	2	5	M	N	C	Duilli,Duilli	Duillius, a Roman name	
+Hermandica	Hermandicae	N	1	1	C	N	C	Hermandic,Hermandic	Hermandica, a Spanish town	
+Arbocala	Arbocalae	N	1	1	C	N	C	Arbocal,Arbocal	Arbocala, a Spanish town	
+Tagus	Tagi	N	2	1	M	N	C	Tag,Tag	Tagus, a river in Spain	
+Turdetani	Turdetanorum	N	0	0		UNIQUE	C	-	Turdetani, a Spanish people	Turdētāni
 Ausetani	Ausetanorum	N	0	0		UNIQUE	C	-	Ausetani, a Spanish people	
+Insubres	Insubrium	N	0	0		UNIQUE	C	-	Insubres, a Gallic people	
+Herennius	Herenni	N	2	5	M	N	C	Herenni,Herenni	Herennius, a Roman name	Hērennius
+Tannetum	Tanneti	N	2	2	N	N	C	Tannet,Tannet	Tannetum, a village near the Po	
+Ticinus	Ticini	N	2	1	M	N	C	Ticin,Ticin	the Ticinus river	Tīcīnus
+escensio	escensionis	N	3	1	C	N	C	escensio,escension	landing, disembarkation	ēscēnsiō
+Vibonensis	Vibonensis, Vibonense	ADJ	0	0		UNIQUE	C	-	of Vibo	Vibonēnsis
+Emporiae	Emporiarum	N	0	0		UNIQUE	C	-	Emporiae, town in Spain	
 Lanuvium	Lanuvii	N	2	2	N	N	C	Lanuvi,Lanuvi	Lanuvium, town in Latium	Lānuvium
+Caeretes	Caeretum	N	0	0		UNIQUE	C	-	Caeretes, people of Caere	Caerētes
+Appia	Appiae	N	1	1	C	N	C	Appi,Appi	the Appian Way	
+Umbria	Umbriae	N	1	1	C	N	C	Umbri,Umbri	Umbria, region of Italy	
+Erycinus	Erycina, Erycinum	ADJ	0	0		UNIQUE	C	-	of Eryx	Erycīnus
+Ocriculum	Ocriculi	N	2	2	N	N	C	Ocricul,Ocricul	Ocriculum, town in Umbria	
+Sempronius	Semproni	N	2	5	M	N	C	Semproni,Semproni	Sempronius, Roman name	Semprōnius
 Casinum	Casini	N	2	2	N	N	C	Casin,Casin	Casinum, town in Latium	Casīnum
+Stellas	Stellatis, Stellate	ADJ	0	0		UNIQUE	C	-	of the Stellate district	
+Volturnus	Volturni	N	2	1	M	N	C	Volturn,Volturn	the Volturnus river	
+Carthalo	Carthalonis	N	3	1	C	N	C	Carthalo,Carthalon	Carthalo, Carthaginian officer	Carthalō
+Sinuessa	Sinuessae	N	1	1	C	N	C	Sinuess,Sinuess	Sinuessa, town in Campania	
+Formianus	Formiana, Formianum	ADJ	0	0		UNIQUE	C	-	of Formiae	
+Liternum	Literni	N	2	2	N	N	C	Litern,Litern	Liternum, town in Campania	Līternum
+Abelux	Abelucis	N	3	1	C	N	C	Abelux,Abeluc	Abelux, Spanish nobleman	
+Bostar	Bostaris	N	3	1	C	N	C	Bostar,Bostar	Bostar, Carthaginian name	
+Floronia	Floroniae	N	1	1	C	N	C	Floroni,Floroni	Floronia, Roman woman	
+Heraclea	Heracleae	N	1	1	C	N	C	Heracle,Heracle	Heraclea, city in Italy	Hēraclēa
+Samos	Sami	N	0	0		UNIQUE	C	-	Samos, island	
+Ganymedes	Ganymedis	N	3	1	C	N	C	Ganymedes,Ganymed	Ganymedes, Trojan youth	Ganymēdēs
+Aeolia	Aeoliae	N	1	1	C	N	C	Aeoli,Aeoli	Aeolia, home of the winds	
+Orontes	Orontis	N	3	1	C	N	C	Orontes,Oront	Orontes, Lycian leader	Orontēs
 Antheus	Anthei	N	2	1	M	N	C	Anthe,Anthe	Antheus, Trojan	
+Amycus	Amyci	N	2	1	M	N	C	Amyc,Amyc	Amycus, Trojan	
+Illyricus	Illyrica, Illyricum	ADJ	0	0		UNIQUE	C	-	Illyrian	
+Timavus	Timavi	N	2	1	M	N	C	Timav,Timav	the Timavus river	Timāvus
+Ilus	Ili	N	2	1	M	N	C	Il,Il	Ilus, Trojan king	Īlus
+magalia	magalium	N	0	0		UNIQUE	C	-	huts, cottages	
+Penthesilea	Penthesileae	N	1	1	C	N	C	Penthesile,Penthesile	Penthesilea, queen of the Amazons	Penthesilēa
+Eurotas	Eurotae	N	1	1	C	N	C	Eurot,Eurot	Eurotas, river of Sparta	Eurōtas
 Oenotri	Oenotrorum	N	0	0		UNIQUE	C	-	Oenotrians, ancient people of Italy	
+Idalius	Idalia Idalium	ADJ	0	0		UNIQUE	C	-	of Idalium (in Cyprus)	
+Dolopes	Dolopum	N	0	0		UNIQUE	C	-	Dolopes, Thessalian people	
+Tenedos	Tenedi	N	0	0		UNIQUE	C	-	Tenedos, island near Troy	
+Thymoetes	Thymoetae	N	1	1	C	N	C	Thymoet,Thymoet	Thymoetes, Trojan elder	
+Laocoon	Laocoontis	N	3	1	C	N	C	Laocoon,Laocoont	Laocoon, Trojan priest	Lāocoon
+Pelasgus	Pelasga Pelasgum	ADJ	0	0		UNIQUE	C	-	Pelasgian, Greek	
+Palladium	Palladii	N	2	2	N	N	C	Palladi,Palladi	Palladium, sacred image of Athena	
+Larisaeus	Larisaea Larisaeum	ADJ	0	0		UNIQUE	C	-	Larisaean, of Larisa	
+Sigeus	Sigea Sigeum	ADJ	0	0		UNIQUE	C	-	Sigean, of Sigeum	
+Achivus	Achiva Achivum	ADJ	0	0		UNIQUE	C	-	Achaean, Greek	Achīvus
+Epytus	Epyti	N	2	1	M	N	C	Epyt,Epyt	Epytus, Trojan companion of Aeneas	Ēpytus
+Hypanis	Hypanis	N	3	1	C	N	C	Hypanis,Hypan	Hypanis, Trojan companion of Aeneas	
+Dymas	Dymantis	N	3	1	C	N	C	Dymas,Dymant	Dymas, Trojan companion of Aeneas	
+Iphitus	Iphiti	N	2	1	M	N	C	Iphit,Iphit	Iphitus, Trojan companion of Aeneas	Īphitus
+Tyndaris	Tyndaridis	N	3	1	C	N	C	Tyndaris,Tyndarid	daughter of Tyndareus (Helen)	
 Antandros	Antandri	N	0	0		UNIQUE	C	-	Antandros, city near Troy	
+Polydorus	Polydori	N	2	1	M	N	C	Polydor,Polydor	Polydorus, son of Priam	Polydōrus
+Gyaros	Gyari	N	0	0		UNIQUE	C	-	Gyaros, island in the Aegean	
+Pergameus	Pergamea Pergameum	ADJ	0	0		UNIQUE	C	-	Pergamene, Trojan	
+Naxos	Naxi	N	0	0		UNIQUE	C	-	Naxos, Aegean island	
+Harpyia	Harpyiae	N	1	1	C	N	C	Harpyi,Harpyi	Harpy	
+Phaeaces	Phaeacum	N	0	0		UNIQUE	C	-	Phaeacians	Phaeāces
+Pachynus	Pachyni	N	2	1	M	N	C	Pachyn,Pachyn	Pachynus, cape of Sicily	
+Iarbas	Iarbae	N	1	1	C	N	C	Iarb,Iarb	Iarbas, African king	
+Cresius	Cresia Cresium	ADJ	0	0		UNIQUE	C	-	Cretan	Crēsius
+Dictaeus	Dictaea Dictaeum	ADJ	0	0		UNIQUE	C	-	Dictaean, Cretan	
+Agamemnonius	Agamemonia Agamemnonium	ADJ	0	0		UNIQUE	C	-	of Agamemnon, Agamemnonian	
+Libystis	-idis	ADJ	0	0		UNIQUE	C	-	Libyan	
+Phorcus	-ī	N	2	1	M	N	C	Phorc,Phorc	Phorcus (sea god)	
+Panopea	-ae	N	1	1	C	N	C	Panope,Panope	Panopea (sea nymph)	
+Phegeus	-ī	N	2	1	M	N	C	Phege,Phege	Phegeus (attendant of Aeneas)	Phēgeus
+Panopes	-ae	N	1	1	C	N	C	Panop,Panop	Panopes (companion of Aeneas)	
 Threicius	Threicia, Threicium	ADJ	0	0		UNIQUE	C	-	Thracian	Thrēicius
+Erymanthus	-ī	N	2	1	M	N	C	Erymanth,Erymanth	Erymanthus (mountain in Arcadia)	
+Doryclus	-ī	N	2	1	M	N	C	Dorycl,Dorycl	Doryclus (husband of Beroe)	Dorȳclus
+Nautes	-ae	N	1	1	C	N	C	Naut,Naut	Nautes (Trojan seer)	
+Siren	Sirenis	N	3	1	C	N	C	Siren,Siren	Siren, a mythical sea enchantress	Sīrēn
+Cecropides	-ae	N	1	1	C	N	C	Cecropid,Cecropid	descendant of Cecrops, Athenian	
+Deiphobe	-ēs	N	0	0		UNIQUE	C	-	Deiphobe (the Sibyl)	Dēiphobē
+Euboicus	Euboica Euboicum	ADJ	0	0		UNIQUE	C	-	Euboean	
+Corynaeus	-ī	N	2	1	M	N	C	Corynae,Corynae	Corynaeus (Trojan priest)	
 succipio	succipere, succepi, succeptum	V	0	0		UNIQUE	C	-	to catch, receive	succipiō
+Phlegethon	-ontis	N	3	1	C	N	C	Phlegethon,-ont	Phlegethon (river of fire in Hades)	
+Laodamia	-ae	N	1	1	C	N	C	Laodami,Laodami	Laodamia (wife of Protesilaus)	Lāodamīa
+Marpesius	Marpesia Marpesium	ADJ	0	0		UNIQUE	C	-	of Marpessus (Parian)	
+Thersilochus	-ī	N	2	1	M	N	C	Thersiloch,Thersiloch	Thersilochus (Trojan warrior)	
+Deiphobus	-ī	N	2	1	M	N	C	Deiphob,Deiphob	Deiphobus (son of Priam)	Dēiphobus
+Rhoeteus	Rhoetea Rhoeteum	ADJ	0	0		UNIQUE	C	-	of Rhoeteum	Rhoetēus
 Aloidae	-ārum	N	0	0		UNIQUE	C	-	the Aloadae, sons of Aloeus	Alōīdae
 Tityos	-ī	N	0	0		UNIQUE	C	-	Tityos (giant punished in Hades)	
+Scipiades	-ae	N	1	1	C	N	C	Scipiad,Scipiad	descendant of Scipio	Scīpiades
+Cisseis	-idis	N	0	0		UNIQUE	C	-	daughter of Cisseus (Hecuba)	Cissēis
+Gorgoneus	Gorgonea Gorgoneum	ADJ	0	0		UNIQUE	C	-	Gorgonian, of the Gorgons	
+Tyrrhides	-ae	N	1	1	C	N	C	Tyrrhid,Tyrrhid	son of Tyrrhus	
+Velinus	-ī	N	2	1	M	N	C	Velin,Velin	Velinus (lake)	Velīnus
+Galaesus	-ī	N	2	1	M	N	C	Galaes,Galaes	Galaesus (Italian)	
+Tiburtus	-ī	N	2	1	M	N	C	Tiburt,Tiburt	Tiburtus (founder of Tibur)	Tīburtus
+Caeculus	-ī	N	2	1	M	N	C	Caecul,Caecul	Caeculus (founder of Praeneste)	
+Soracte	Soractis	N	3	1	C	N	C	Soracte,Soract	Soracte (mountain)	Sōracte
+Pallanteum	Pallantei	N	2	2	N	N	C	Pallante,Pallante	Pallanteum, city founded by Evander	Pallantēum
+Amphitryoniades	Amphitryoniadae	N	1	1	C	N	C	Amphitryoniad,Amphitryoniad	son of Amphitryon, i.e. Hercules	
+Atlantis	Atlantidis	N	3	1	C	N	C	Atlantis,Atlantid	daughter of Atlas	
+Laomedontiades	Laomedontiadae	N	1	1	C	N	C	Laomedontiad,Laomedontiad	son of Laomedon, i.e. Priam	
 Pholus	Pholi	N	2	1	M	N	C	Phol,Phol	Pholus, a centaur	
+Carmentis	Carmentis	N	3	1	C	N	C	Carmentis,Carment	Carmentis, prophetic nymph	
+Bactra	Bactrorum	N	0	0		UNIQUE	C	-	Bactra, city of Bactria	
+Anubis	Anubis	N	3	1	C	N	C	Anubis,Anub	Anubis, Egyptian god	Anūbis
+Leleges	Lelegum	N	0	0		UNIQUE	C	-	Leleges, a people	
 Thaumantias	Thaumantiadis	N	3	1	C	N	C	Thaumantias,Thaumantiad	daughter of Thaumas, i.e. Iris	
+Opheltes	Opheltae	N	1	1	C	N	C	Ophelt,Ophelt	Opheltes, father of Euryalus	
+Remulus	Remuli	N	2	1	M	N	C	Remul,Remul	Remulus, a Rutulian	rēmulus
+Caedicus	Caedici	N	2	1	M	N	C	Caedic,Caedic	Caedicus, a Latin	
 Helenor	Helenoris	N	3	1	C	N	C	Helenor,Helenor	Helenor, a Trojan	
+Numānus	Numāni	N	2	1	M	N	C	Numān,Numān	Numānus, a Rutulian	
+Dindyma	Dindymorum	N	0	0		UNIQUE	C	-	Dindyma, mountain of Cybele	
+Bitias	Bitiae	N	1	1	C	N	C	Biti,Biti	Bitias, a Trojan	
+Alcandrus	Alcandri	N	2	1	M	N	C	Alcandr,Alcandr	Alcandrus, a Trojan	
+Halius	Hali	N	2	5	M	N	C	Hali,Hali	Halius, a Trojan	
+Noemon	Noemonis	N	3	1	C	N	C	Noemon,Noemon	Noemon, a Trojan	
+Clytius	Clyti	N	2	5	M	N	C	Clyti,Clyti	Clytius, a Trojan	
+Cretheus	Crethei	N	2	1	M	N	C	Crethe,Crethe	Cretheus, a companion of the Muses	
+Paphus	Paphi	N	2	1	M	N	C	Paph,Paph	Paphos, city of Cyprus	
+Venilia	Veniliae	N	1	1	C	N	C	Venili,Venili	Venilia, mother of Turnus	Venīlia
+Pisae	Pisarum	N	0	0		UNIQUE	C	-	Pisae, Etruscan city	Pīsae
+Astyr	Astyris	N	3	1	C	N	C	Astyr,Astyr	Astyr, an Etruscan warrior	
+Mincius	Mincii	N	2	5	M	N	C	Minci,Minci	Mincius, river of Mantua	
+Cydon	Cydonis	N	3	1	C	N	C	Cydon,Cydon	Cydon, a warrior fighting against Aeneas	
+Maeon	Maeonis	N	3	1	C	N	C	Maeon,Maeon	Maeon, a Trojan	
+Ismara	Ismarorum	N	0	0		UNIQUE	C	-	Ismara, mountains in Thrace	
+Larides	Laridae	N	1	1	C	N	C	Larid,Larid	Larides, a son of Daucus	
+Thoas	Thoantis	N	3	1	C	N	C	Thoas,Thoant	Thoas, a Trojan warrior	
+Dardanides	Dardanidae	N	1	1	C	N	C	Dardanid,Dardanid	Dardanides, descendant of Dardanus	
+Amyclae	Amyclarum	N	0	0		UNIQUE	C	-	Amyclae, a town in Laconia	Amȳclae
 Latagus	Latagi	N	2	1	M	N	C	Latag,Latag	Latagus, a Trojan warrior	
+Mimas	Mimantis	N	3	1	C	N	C	Mimas,Mimant	Mimas, a Trojan warrior	
+Orodes	Orodis	N	3	1	C	N	C	Orodes,Orod	Orodes, a warrior fighting on Aeneas' side	Orōdēs
+Antores	Antoris	N	3	1	C	N	C	Antores,Antor	Antores, companion of Hercules	Antorēs
 Garganus	Gargani	N	2	1	M	N	C	Gargan,Gargan	Garganus, a mountain in Apulia	Gargānus
+Caphereus	Capherei	N	2	1	M	N	C	Caphere,Caphere	Caphereus, a promontory in Euboea	
+Tarpeia	Tarpeiae	N	1	1	C	N	C	Tarpei,Tarpei	Tarpeia, a Roman maiden	
+Hippolyte	Hippolytes	N	0	0		UNIQUE	C	-	Hippolyte, queen of the Amazons	Hippolytē
 Liris	Liris	N	3	1	C	N	C	Liris,Lir	Liris, a river in Italy	Līris
+Hippotades	Hippotadae	N	1	1	C	N	C	Hippotad,Hippotad	Hippotades, son of Hippotas	
+Orsilochus	Orsilochi	N	2	1	M	N	C	Orsiloch,Orsiloch	Orsilochus, a Trojan warrior	
+Gortynius	Gortynia Gortynium	ADJ	0	0		UNIQUE	C	-	Gortynian, of Gortyn	
+Atinas	Atinatis	N	3	1	C	N	C	Atinas,Atinat	Atinas, a Rutulian warrior	Atinās
+Idmon	Idmonis	N	3	1	C	N	C	Idmon,Idmon	Idmon, a messenger	
+Laurentum	Laurenti	N	2	2	N	N	C	Laurent,Laurent	Laurentum, a city of Latium	
+Murranus	Murrani	N	2	1	M	N	C	Murran,Murran	Murranus, a Latin warrior	Murrānus
+Athos	Atho	N	0	0		UNIQUE	C	-	Athos, a mountain in Greece	Athōs
+Umber	Umbra Umbrum	ADJ	0	0		UNIQUE	C	-	Umbrian	
+Thestylis	Thestylidis	N	3	1	C	N	C	Thestylis,Thestylid	Thestylis, a shepherdess	
+Aegon	Aegonis	N	3	1	C	N	C	Aegon,Aegon	Aegon, a shepherd	
+Conon	Cononis	N	3	1	C	N	C	Conon,Conon	Conon, an astronomer	Conōn
+Alcimedon	Alcimedontis	N	3	1	C	N	C	Alcimedon,Alcimedont	Alcimedon, a craftsman	
+Iollas	Iollae	N	1	1	C	N	C	Ioll,Ioll	Iollas, a shepherd	
 Alphesiboeus	Alphesiboei	N	2	1	M	N	C	Alphesiboe,Alphesiboe	Alphesiboeus, a shepherd	
+Aegle	Aegles	N	0	0		UNIQUE	C	-	Aegle, a nymph	Aeglē
+Pyrrha	Pyrrhae	N	1	1	C	N	C	Pyrrh,Pyrrh	Pyrrha, wife of Deucalion	
+Hylas	Hylae	N	1	1	C	N	C	Hyl,Hyl	Hylas, companion of Hercules	
 Maenalus	Maenali	N	2	1	M	N	C	Maenal,Maenal	Maenalus, mountain in Arcadia	
+Lycoris	is	N	0	0		UNIQUE	C	-	Lycoris, a beloved woman; Lycoris	Lycōris
+Maenala	ōrum	N	0	0		UNIQUE	C	-	Maenalus, mountain in Arcadia; Maenala	
 Cyllene	ēs	N	0	0		UNIQUE	C	-	Cyllene, mountain in Arcadia; Cyllene	Cyllēnē
+Oetaeus	a um	ADJ	0	0		UNIQUE	C	-	Oetaean, of Mount Oeta	
+Deucalion	is	N	0	0		UNIQUE	C	-	Deucalion, survivor of the flood; Deucalion	
+Peneius	a um	ADJ	0	0		UNIQUE	C	-	Peneian, of the river Peneus	Pēnēius
+Peneos	ī	N	0	0		UNIQUE	C	-	Peneus, river in Thessaly; Peneus	
+Inachides	ae	N	1	1	C	N	C	Inachid,Inachid	Inachides, descendant of Inachus; Inachides	
+Oete	ēs	N	0	0		UNIQUE	C	-	Oeta, mountain in Greece; Oeta	
+Othrys	is	N	0	0		UNIQUE	C	-	Othrys, mountain in Thessaly; Othrys	
+Mycale	ēs	N	0	0		UNIQUE	C	-	Mycale, mountain in Asia Minor; Mycale	Mycalē
+Hister	Histri	N	0	0		UNIQUE	C	-	Hister, the Danube	
+Alpheos	ī	N	0	0		UNIQUE	C	-	Alpheus, river in Greece; Alpheus	
+Spercheis	Spercheidis	ADJ	0	0		UNIQUE	C	-	of the Spercheus	
+inpleo	inplēre, inplēvī, inplētum	V	0	0		UNIQUE	C	-	fill; complete	inpleō
+Maenalon	ī	N	0	0		UNIQUE	C	-	Maenalus, mountain in Arcadia; Maenalon	
+Cecrops	opis	N	0	0		UNIQUE	C	-	Cecrops, first king of Athens; Cecrops	Cēcrops
+Elis	idis	N	0	0		UNIQUE	C	-	Elis, region in Greece; Elis	Ēlis
+Neleus	ī	N	2	1	M	N	C	Nele,Nele	Neleus, father of Nestor; Neleus	Nēleus
+Balearicus	a um	ADJ	0	0		UNIQUE	C	-	Balearic, of the Balearic Islands	
+Aello	ūs	N	0	0		UNIQUE	C	-	Aello, a hound; Aello	Aellō
+Actaeon	onis	N	0	0		UNIQUE	C	-	Actaeon, hunter turned into a stag; Actaeon	Actaeōn
+Semele	ēs	N	0	0		UNIQUE	C	-	Semele, mother of Bacchus; Semele	Semelē
+Rhamnusia	ae	N	1	1	C	N	C	Rhamnusi,Rhamnusi	Rhamnusia, epithet of Nemesis; Rhamnusia	
+Echionides	ae	N	1	1	C	N	C	Echionid,Echionid	Echionides, son of Echion; Echionides	
+Athamas	antis	N	3	1	C	N	C	Athamas,ant	Athamas, king of Orchomenus; Athamas	
+Medon	Medontis	N	3	1	C	N	C	Medon,Medont	Medon, a Tyrrhenian sailor	
+Alcithoe	ēs	N	0	0		UNIQUE	C	-	Alcithoe, daughter of Minyas; Alcithoe	Alcithoē
+Thyoneus	ī	N	2	1	M	N	C	Thyone,Thyone	Thyoneus, epithet of Bacchus; Thyoneus	
+baccha	ae	N	1	1	C	N	C	bacch,bacch	bacchante, female worshipper of Bacchus	
+Leuconoe	ēs	N	0	0		UNIQUE	C	-	Leuconoe, daughter of Minyas; Leuconoe	
+Cythereia	ae	N	1	1	C	N	C	Cytherei,Cytherei	Cythereia, epithet of Venus; Cythereia	
+Leucothoe	ēs	N	0	0		UNIQUE	C	-	Leucothoe, beloved of Apollo; Leucothoe	Leucothoē
+Clytie	ēs	N	0	0		UNIQUE	C	-	Clytie, a nymph in love with the Sun god	Clytiē
+Cytoriacus	Cytoriaca Cytoriacum	ADJ	0	0		UNIQUE	C	-	of Cytorus	
+Belis	Belidis	N	3	1	C	N	C	Belis,Belid	female descendant of Belus, a Danaid	
+Acrisius	Acrisii	N	2	5	M	N	C	Acrisi,Acrisi	Acrisius, king of Argos, father of Danae	Ācrisius
+Lyncides	Lyncidae	N	1	1	C	N	C	Lyncid,Lyncid	Lyncides, descendant of Lynceus (Perseus)	
+Hodites	Hoditae	N	1	1	C	N	C	Hodit,Hodit	Hodites, a Cephenian warrior	
+Pelates	Pelatae	N	1	1	C	N	C	Pelat,Pelat	Pelates, a Cinyphian warrior	
+Clanis	Clanis	N	3	1	C	N	C	Clanis,Clan	Clanis, son of a nymph	
+Ethemon	Ethemonis	N	3	1	C	N	C	Ethemon,Ethemon	Ethemon, a Nabataean warrior	
+Proetus	Proeti	N	2	1	M	N	C	Proet,Proet	Proetus, king of Argos	
+Medusaeus	Medusaea Medusaeum	ADJ	0	0		UNIQUE	C	-	of Medusa	
+Pyreneus	Pyrenei	N	2	1	M	N	C	Pyrene,Pyrene	Pyreneus, a Thracian king	Pyrēneus
+Phlegethontis	Phlegethontidis	ADJ	0	0		UNIQUE	C	-	Phlegethontian, of Phlegethon	
+Europe	Europes	N	0	0		UNIQUE	C	-	Europa, daughter of Agenor	
+Hypaepa	Hypaeporum	N	0	0		UNIQUE	C	-	Hypaepa, a Lydian town	
+Timolus	Timoli	N	2	1	M	N	C	Timol,Timol	Timolus, a mountain in Lydia	Timōlus
+Haemus	Haemi	N	2	1	M	N	C	Haem,Haem	Haemus, a mountain range	
+Pleias	Pleiadis	N	3	1	C	N	C	Pleias,Pleiad	Pleiad, one of the Pleiades	Plēias
+Odrysius	Odrysia Odrysium	ADJ	0	0		UNIQUE	C	-	Odrysian, Thracian	
+Cicones	Ciconum	N	0	0		UNIQUE	C	-	Cicones, a Thracian people	
+Pagasaeus	Pagasaea Pagasaeum	ADJ	0	0		UNIQUE	C	-	of Pagasae	
+Phasis	Phasidos	N	0	0		UNIQUE	C	-	Phasis, a river in Colchis	Phāsis
+Aeetias	Aeetiadis	N	3	1	C	N	C	Aeetias,Aeetiad	Aeetias, daughter of Aeetes (Medea)	
+Colchus	Colchi	N	2	1	M	N	C	Colch,Colch	Colchian, of Colchis	
+Rhodos	Rhodi	N	0	0		UNIQUE	C	-	Rhodes, an island in the Aegean	
+Palladius	Palladia Palladium	ADJ	0	0		UNIQUE	C	-	of Pallas, Palladian	
+Lelegeius	Lelegeia Lelegeium	ADJ	0	0		UNIQUE	C	-	Lelegian, of the Leleges	
 Anaphe	Anaphes	N	0	0		UNIQUE	C	-	Anaphe, an island near Crete	Anaphē
+Astypalaea	Astypalaeae	N	1	1	C	N	C	Astypalae,Astypalae	Astypalaea, an island in the Aegean	
+Oenopia	Oenopiae	N	1	1	C	N	C	Oenopi,Oenopi	Oenopia, old name of Aegina	
+Icarus	Icarī	N	2	1	M	N	C	Icar,Icar	Icarus, son of Daedalus	Īcarus
+Thestiades	Thestiadae	N	1	1	C	N	C	Thestiad,Thestiad	son of Thestius	
+Ancaeus	Ancaei	N	2	1	M	N	C	Ancae,Ancae	Ancaeus, an Arcadian hero	
+Ampycides	Ampycidae	N	1	1	C	N	C	Ampycid,Ampycid	Ampycides, son of Ampycus (Mopsus)	
+Thestias	Thestiadis	N	3	1	C	N	C	Thestias,Thestiad	Thestias, daughter of Thestius (Althaea)	
+Erysichthon	Erysichthonis	N	3	1	C	N	C	Erysichthon,Erysichthon	Erysichthon, punished by Ceres	Erysichthōn
+Nessus	Nessi	N	2	1	M	N	C	Ness,Ness	Nessus, the centaur	
+Argolis	Argolidis	N	3	1	C	N	C	Argolis,Argolid	Argolis, region of Argos	
+Andraemon	Andraemonis	N	3	1	C	N	C	Andraemon,Andraemon	Andraemon, husband of Dryope	Andraemōn
+Eurytus	Euryti	N	2	1	M	N	C	Euryt,Euryt	Eurytus, grandfather of Amphissus	
+Iolaus	Iolai	N	2	1	M	N	C	Iola,Iola	Iolaus, nephew of Hercules	Iolāus
+Callirhoe	Callirhoes	N	0	0		UNIQUE	C	-	Callirhoe, daughter of Achelous and wife of Alcmaeon	
+Pallantias	Pallantiadis	N	3	1	C	N	C	Pallantias,Pallantiad	Pallantias, daughter of Pallas (Aurora)	
+Minoe	Minoes	N	0	0		UNIQUE	C	-	Minoe, daughter of Minos	
+Minoa	Minoae	N	1	1	C	N	C	Mino,Mino	Minoa, daughter of Minos	
+Miletus	Mileti	N	2	1	M	N	C	Milet,Milet	Miletus, son of Apollo	Mīlētus
+Caunus	Cauni	N	2	1	M	N	C	Caun,Caun	Caunus, brother of Byblis	
+Eurydice	Eurydices	N	0	0		UNIQUE	C	-	Eurydice, wife of Orpheus	
+Heliades	Heliadum	N	0	0		UNIQUE	C	-	Heliades, daughters of the Sun	Hēliades
+Delphi	Delphorum	N	0	0		UNIQUE	C	-	Delphi, oracle of Apollo	
+Cnidos	Cnidi	N	0	0		UNIQUE	C	-	Cnidos, city of Caria	
+Atalanta	Atalantae	N	1	1	C	N	C	Atalant,Atalant	Atalanta, swift-footed huntress	
+Midas	Midae	N	1	1	C	N	C	Mid,Mid	Midas, king of Phrygia	
+Eumolpus	Eumolpi	N	2	1	M	N	C	Eumolp,Eumolp	Eumolpus, Thracian singer	
+Lydus	Lydi	N	2	1	M	N	C	Lyd,Lyd	Lydian; a Lydian	
+Lenaeus	Lenaei	N	2	1	M	N	C	Lenae,Lenae	Lenaean; epithet of Bacchus	Lēnaeus
+Sardes	Sardium	N	0	0		UNIQUE	C	-	Sardis, city of Lydia	
+Trachinius	Trachinia, Trachinium	ADJ	0	0		UNIQUE	C	-	Trachinian	
+qualiscumque	qualiscumque, qualecumque	PRON	0	0		UNIQUE	C	-	of whatever kind	quāliscumque
+Daedalion	Daedalionis	N	3	1	C	N	C	Daedalion,Daedalion	Daedalion, son of Lucifer	Daedaliōn
+Morpheus	Morphei	N	2	1	M	N	C	Morphe,Morphe	Morpheus, god of dreams	
+Aesacus	Aesaci	N	2	1	M	N	C	Aesac,Aesac	Aesacus, son of Priam	
+Thestorides	Thestoridae	N	1	1	C	N	C	Thestorid,Thestorid	Thestorides, son of Thestor	
+Lyrnesius	Lyrnesia, Lyrnesium	ADJ	0	0		UNIQUE	C	-	of Lyrnesus; Lyrnesian	
+Perrhaebus	Perrhaebi	N	2	1	M	N	C	Perrhaeb,Perrhaeb	Perrhaebian	
+Hippodame	Hippodames	N	0	0		UNIQUE	C	-	Hippodamia, wife of Pirithous	Hippodamē
+Cyllarus	Cyllari	N	2	1	M	N	C	Cyllar,Cyllar	Cyllarus, a Centaur	
+Hylonome	Hylonomes	N	0	0		UNIQUE	C	-	Hylonome, a female Centaur	Hȳlonomē
+Lapitheius	Lapitheia, Lapitheium	ADJ	0	0		UNIQUE	C	-	Lapithian	
+Messenia	Messeniae	N	1	1	C	N	C	Messeni,Messeni	Messenia, region of Greece	
+Colchus	Colcha, Colchum	ADJ	0	0		UNIQUE	C	-	Colchian	
+Naupliades	Naupliadae	N	1	1	C	N	C	Naupliad,Naupliad	Naupliades, son of Nauplius	
+Dolon	Dolonis	N	3	1	C	N	C	Dolon,Dolon	Dolon, Trojan spy	
+Thersites	Thersitae	N	1	1	C	N	C	Thersit,Thersit	Thersites, Greek warrior	Thersītes
+Cythereius	Cythereia, Cythereium	ADJ	0	0		UNIQUE	C	-	Cytherean	
+Telemus	Telemi	N	2	1	M	N	C	Telem,Telem	Telemus, a seer	Tēlemus
+Laestrygon	Laestrygonis	N	3	1	C	N	C	Laestrygon,Laestrygon	Laestrygonian	Laestrȳgon
+Antiphates	Antiphatae	N	1	1	C	N	C	Antiphat,Antiphat	Antiphates, king of Laestrygonians	
+Ilios	Ilii	N	0	0		UNIQUE	C	-	Ilium, Troy	
+Acrota	Acrotae	N	1	1	C	N	C	Acrot,Acrot	Acrota, king of Alba	
+Helene	Helenes	N	0	0		UNIQUE	C	-	Helen, wife of Menelaus	
+Noricus	Norica, Noricum	ADJ	0	0		UNIQUE	C	-	Norican	
+Hersilie	Hersilies	N	0	0		UNIQUE	C	-	Hersilia, wife of Romulus	
+Sybaris	Sybaris	N	3	1	C	N	C	Sybaris,Sybar	Sybaris, city	
+Pittheus	Pitthea, Pittheum	ADJ	0	0		UNIQUE	C	-	of Pittheus; Pitthean	
+Pharsalia	Pharsaliae	N	1	1	C	N	C	Pharsali,Pharsali	Pharsalia; battle site in Thessaly	
+Marsus	Marsa, Marsum	ADJ	0	0		UNIQUE	C	-	Marsian	
+Ilia	Iliae	N	1	1	C	N	C	Ili,Ili	Ilia; mother of Romulus and Remus	Īlia
+Meriones	Merionae	N	1	1	C	N	C	Merion,Merion	Meriones, Cretan warrior on the Greek side	Mēriones
+Medus	Meda, Medum	ADJ	0	0		UNIQUE	C	-	Median; Persian	Mēdus
+Damalis	Damalidis	N	3	1	C	N	C	Damalis,Damalid	Damalis; woman's name	
+Delmaticus	Delmatica, Delmaticum	ADJ	0	0		UNIQUE	C	-	Dalmatian	
+Daunius	Daunia, Daunium	ADJ	0	0		UNIQUE	C	-	Daunian; Apulian	
+Dellius	Delli	N	2	5	M	N	C	Delli,Delli	Dellius; addressee of Horace	
+Licymnia	Licymniae	N	1	1	C	N	C	Licymni,Licymni	Licymnia; woman's name	
+Thyias	Thyiadis	N	3	1	C	N	C	Thyias,Thyiad	Bacchante; female worshipper of Bacchus	Thȳias
+Pacorus	Pacori	N	2	1	M	N	C	Pacor,Pacor	Pacorus; Parthian prince	
+Calaber	Calabra, Calabrum	ADJ	0	0		UNIQUE	C	-	Calabrian	
+Rhode	Rhodes	N	0	0		UNIQUE	C	-	Rhode; woman's name	
+Nireus	Nirei	N	2	1	M	N	C	Nire,Nire	Nireus; Greek hero	Nīreus
+Getae	Getarum	N	0	0		UNIQUE	C	-	Getae; Thracian tribe	
+Vindelici	Vindelicorum	N	0	0		UNIQUE	C	-	Vindelici; Alpine tribe	
+Aeolius	Aeolia, Aeolium	ADJ	0	0		UNIQUE	C	-	Aeolian	
+ineptiae	ineptiarum	N	0	0		UNIQUE	C	-	nonsense; frivolities	
+Suffenus	Suffeni	N	2	1	M	N	C	Suffen,Suffen	Suffenus; bad poet	Suffēnus
+Sirmium	Sirmii	N	2	2	N	N	C	Sirmi,Sirmi	Sirmium; city in Pannonia	
+Sirmio	Sirmionis	N	3	1	C	N	C	Sirmio,Sirmion	Sirmio; peninsula on Lake Garda	Sirmiō
+Dindymus	Dindymi	N	2	1	M	N	C	Dindym,Dindym	Dindymus; mountain in Phrygia	
+Golgi	Golgorum	N	0	0		UNIQUE	C	-	Golgi; town in Cyprus	
+puriter	indecl.	ADV	0	0		UNIQUE	C	-	cleanly; purely	pūriter
 Ameana	Ameanae	N	1	1	C	N	C	Amean,Amean	Ameana; woman's name	
+Nonius	Nonii	N	2	5	M	N	C	Noni,Noni	Nonius; Roman name	Nōnius
 Attis	Attidis	N	3	1	C	N	C	Attis,Attid	Attis; consort of Cybele	
+Ariadna	Ariadnae	N	1	1	C	N	C	Ariadn,Ariadn	Ariadne; daughter of Minos	
+Chiron	Chironis	N	3	1	C	N	C	Chiron,Chiron	Chiron; centaur	Chīron
+Ortalus	Ortali	N	2	1	M	N	C	Ortal,Ortal	Ortalus; friend of Catullus	
+Battiades	Battiadae	N	1	1	C	N	C	Battiad,Battiad	Battiades; Callimachus	
+Ramnusia	Ramnusiae	N	1	1	C	N	C	Ramnusi,Ramnusi	Nemesis; goddess of Rhamnus	
+Brixia	Brixiae	N	1	1	C	N	C	Brixi,Brixi	Brixia; city in Cisalpine Gaul	
+Allius	Alli	N	2	5	M	N	C	Alli,Alli	Allius, Roman name	
 Laudamia	Laudamiae	N	1	1	C	N	C	Laudami,Laudami	Laodamia, wife of Protesilaus	
+Harpocrates	Harpocratis	N	3	1	C	N	C	Harpocrates,Harpocrat	Harpocrates, Egyptian god of silence	Harpocratēs
+Arrius	Arri	N	2	5	M	N	C	Arri,Arri	Arrius, Roman name	
+insidiae	insidiarum	N	0	0		UNIQUE	C	-	ambush, snare	īnsidiae
 Aufilena	Aufilenae	N	1	1	C	N	C	Aufilen,Aufilen	Aufilena, Roman woman's name	
+Croesus	Croesi	N	2	1	M	N	C	Croes,Croes	Croesus, wealthy king of Lydia	
+Hyperboreus	Hyperborea, Hyperboreum	ADJ	0	0		UNIQUE	C	-	northern, Hyperborean	
+homoeomeria	homoeomeriae	N	1	1	C	N	C	homoeomeri,homoeomeri	homoeomery, similarity of parts	
+sanguen	sanguinis	N	3	1	C	N	C	sanguen,sanguin	blood	
+Pieris	Pieridis	N	3	1	C	N	C	Pieris,Pierid	Pierian, Muse	
+discrepito	discrepitare	V	0	0		UNIQUE	C	-	differ, disagree	discrepitō
+noenu	indecl.	ADV	0	0		UNIQUE	C	-	not; not at all	
+dominans	dominans, dominans	ADJ	0	0		UNIQUE	C	-	dominating, ruling	domināns
+dispargo	dispargere disparsi disparsum	V	0	0		UNIQUE	C	-	scatter, disperse	dispargō
+seminium	seminii	N	2	2	N	N	C	semini,semini	seed, origin	sēminium
 insatiabiliter	insatiabiliter	ADV	0	0		UNIQUE	C	-	insatiably	īnsatiābiliter
+exesor	exesoris	N	3	1	C	N	C	exesor,exesor	consumer, eater	exēsor
 interdo	interdare, interdidi, interdatum	V	0	0		UNIQUE	C	-	to put between; interpose	interdō
+illic	illaec, illuc	PRON	0	0		UNIQUE	C	-	that; those	
+gravesco	gravescere, gravui, —	V	0	0		UNIQUE	C	-	grow heavy; become burdensome	gravescō
+notities	notitiei	N	0	0		UNIQUE	C	-	knowledge; acquaintance	nōtities
+innumerabiliter	indecl.	ADV	0	0		UNIQUE	C	-	innumerably; countless times	innumerābiliter
+inutilitas	inutilitatis	N	3	1	C	N	C	inutilitas,inutilitat	uselessness; worthlessness	inūtilitās
+luscinius	luscinii	N	2	5	M	N	C	luscini,luscini	nightingale	
+Particulo	Particulonis	N	3	1	C	N	C	Particulo,Particulon	Particulo, addressee of Phaedrus	Particulō
+volutatio	volutationis	N	3	1	C	N	C	volutatio,volutation	rolling; tossing; fluctuation	volūtātiō
+impotenter	indecl.	ADV	0	0		UNIQUE	C	-	unrestrainedly; violently	
+Hermarchus	Hermarchi	N	2	1	M	N	C	Hermarch,Hermarch	Hermarchus, Epicurean philosopher	
+Stilbon	Stilbonis	N	3	1	C	N	C	Stilbon,Stilbon	Stilbo, Megarian philosopher	
+Fabianus	Fabiani	N	2	1	M	N	C	Fabian,Fabian	Fabianus, Roman name	
+sigillaria	sigillariorum	N	0	0		UNIQUE	C	-	figurines; small images	Sigillāria
+bioō	bioun, ebiōsa, bebiōka	V	0	0		UNIQUE	C	-	live; pass one's life	
+Porsina	Porsinae	N	1	1	C	N	C	Porsin,Porsin	Porsenna, Etruscan king	
+Satellius	Satellii	N	2	5	M	N	C	Satelli,Satelli	Satellius, Roman name	
+Graecinus	Graecini	N	2	1	M	N	C	Graecin,Graecin	Graecinus, Roman name	
+ousia	ousiae	N	1	1	C	N	C	ousi,ousi	Greek word for substance	
+exsorbeo	exsorbere, exsorbui, exsorptum	V	0	0		UNIQUE	C	-	swallow up; absorb	exsorbeō
+Nioba	Niobae	N	1	1	C	N	C	Niob,Niob	Niobe, mythical queen	
 Claranus	Clarani	N	2	1	M	N	C	Claran,Claran	Claranus, friend of Seneca	
+indeclinabilis	indeclinabilis, indeclinabile	ADJ	0	0		UNIQUE	C	-	unchangeable; inflexible	indēclīnābilis
+praecipitatio	praecipitationis	N	3	1	C	N	C	praecipitatio,praecipitation	haste; precipitancy	praecipitātiō
+Ovidius	Ovidi	N	2	5	M	N	C	Ovidi,Ovidi	Ovid, Roman poet	
+Quintilianus	Quintiliani	N	2	1	M	N	C	Quintilian,Quintilian	Quintilian, Roman rhetorician	Quintiliānus
+Rectina	Rectinae	N	1	1	C	N	C	Rectin,Rectin	Rectina, Roman woman	
+Bruttianus	Bruttiani	N	2	1	M	N	C	Bruttian,Bruttian	Bruttianus, Roman name	
+kata	indecl.	PREP	0	0		UNIQUE	C	-	according to; in the manner of	
+Cremutius	-i	N	2	5	M	N	C	Cremuti,Cremuti	Cremutius, a Roman name	Cremūtius
+Eurythmus	-i	N	2	1	M	N	C	Eurythm,Eurythm	Eurythmus, a Roman name	
 hyper	indecl.	PREP	0	0		UNIQUE	C	-	over; on behalf of; in defence of	
+Lucania	-ae	N	1	1	C	N	C	Lucani,Lucani	Lucania, a region of southern Italy	
+Macrinus	-i	N	2	1	M	N	C	Macrin,Macrin	Macrinus, a Roman name	Mācrīnus
+Nigrinus	-i	N	2	1	M	N	C	Nigrin,Nigrin	Nigrinus, a Roman name	Nīgrīnus
+recitatio	-onis	N	0	0		UNIQUE	C	-	reading aloud; recitation	recitātio
+Fannia	-ae	N	1	1	C	N	C	Fanni,Fanni	Fannia, a Roman woman	
+Helvidius	-i	N	2	5	M	N	C	Helvidi,Helvidi	Helvidius, a Roman name	
+Narbonensis	-is	N	0	0		UNIQUE	C	-	Narbonensis, the province of Narbonne	Narbonēnsis
+ordinatio	-onis	N	0	0		UNIQUE	C	-	arrangement; ordering	ordinātio
+Gavius	-i	N	2	5	M	N	C	Gavi,Gavi	Gavius, a Roman name	Gāvius
+Prusenses	-ium	N	0	0		UNIQUE	C	-	the Prusans, people of Prusa	Prusēnses
+Virdius	-i	N	2	5	M	N	C	Virdi,Virdi	Virdius, a Roman name	
+Caelianus	-i	N	2	1	M	N	C	Caelian,Caelian	Caelianus, a Roman name	Caeliānus
+Nicomedenses	-ium	N	0	0		UNIQUE	C	-	the Nicomedians, people of Nicomedia	Nīcomēdēnses
 providentissime	-	ADV	0	0		UNIQUE	C	-	most providently	
+Bosporus	-i	N	2	1	M	N	C	Bospor,Bospor	Bosporus, the Cimmerian Bosporus	
 Sauromatae	-arum	N	0	0		UNIQUE	C	-	the Sauromatae, a Sarmatian people	
+Avidius	-i	N	2	5	M	N	C	Avidi,Avidi	Avidius, a Roman name	
+Prusa	-ae	N	1	1	C	N	C	Prus,Prus	Prusa, a city of Bithynia	Prūsa
+Decibalus	-i	N	2	1	M	N	C	Decibal,Decibal	Decibalus, a Dacian king	
+Nymphidius	-i	N	2	5	M	N	C	Nymphidi,Nymphidi	Nymphidius, a Roman name	
+Amiseni	-orum	N	0	0		UNIQUE	C	-	the Amisenians, people of Amisus	
+Amastriani	-orum	N	0	0		UNIQUE	C	-	the Amastrians, people of Amastris	
+Silures	-um	N	0	0		UNIQUE	C	-	the Silures, a British tribe	
+Mona	-ae	N	1	1	C	N	C	Mon,Mon	Mona, the island of Anglesey	
+Trebellius	-i	N	2	5	M	N	C	Trebelli,Trebelli	Trebellius, a Roman name	
+Brigantes	-um	N	0	0		UNIQUE	C	-	the Brigantes, a British tribe	
+Bodotria	-ae	N	1	1	C	N	C	Bodotri,Bodotri	Bodotria, the Firth of Forth	
 Usipi	-orum	N	0	0		UNIQUE	C	-	the Usipi, a Germanic tribe	
 Chamavi	-orum	N	0	0		UNIQUE	C	-	the Chamavi, a Germanic tribe	Chamāvi
+Angrivarii	-orum	N	0	0		UNIQUE	C	-	the Angrivarii, a Germanic tribe	
+Chauci	-orum	N	0	0		UNIQUE	C	-	the Chauci, a Germanic tribe	
+Cherusci	-orum	N	0	0		UNIQUE	C	-	the Cherusci, a Germanic tribe	Chērusci
+Langobardi	-orum	N	0	0		UNIQUE	C	-	the Langobardi, the Lombards	
+Marcomani	Marcomanorum	N	0	0		UNIQUE	C	-	the Marcomani, a Germanic tribe	
+Marsigni	Marsignorum	N	0	0		UNIQUE	C	-	the Marsigni, a Germanic tribe	
+Nahanarvali	Nahanarvalorum	N	0	0		UNIQUE	C	-	the Nahanarvali, a Germanic tribe	Nahanarvāli
 Tanusius	Tanusii	N	2	5	M	N	C	Tanusi,Tanusi	Tanusius Geminus, Roman historian	Tanūsius
+inmoderate	indecl.	ADV	0	0		UNIQUE	C	-	immoderately, excessively	
+Vatinius	Vatinia Vatinium	ADJ	0	0		UNIQUE	C	-	Vatinian, of Vatinius	Vatīnius
+Calvinus	Calvini	N	2	1	M	N	C	Calvin,Calvin	Calvinus, Roman legate	Calvīnus
+Hispaniensis	Hispaniensis Hispaniense	ADJ	0	0		UNIQUE	C	-	Spanish, of Spain	Hispaniēnsis
+Velabrum	Velabri	N	2	2	N	N	C	Velabr,Velabr	the Velabrum, a district of Rome	vēlābrum
+urbicus	urbica urbicum	ADJ	0	0		UNIQUE	C	-	of the city, urban	
+Tertulla	Tertullae	N	1	1	C	N	C	Tertull,Tertull	Tertulla, wife of Crassus	
+permodicus	permodica permodicum	ADJ	0	0		UNIQUE	C	-	very small, modest	
+Perusinus	Perusina Perusinum	ADJ	0	0		UNIQUE	C	-	Perusine, of Perusia	
+Mutinensis	Mutinensis Mutinense	ADJ	0	0		UNIQUE	C	-	Mutinensian, of Mutina	Mutinēnsis
+Perusia	Perusiae	N	1	1	C	N	C	Perusi,Perusi	Perusia, town in Etruria	
+Bononiensis	Bononiensis Bononiense	ADJ	0	0		UNIQUE	C	-	Bolognese, of Bononia	Bononiēnsis
+Nicopolis	Nicopolis	N	3	1	C	N	C	Nicopolis,Nicopol	Nicopolis, city founded by Augustus	Nīcopolis
+Cantabria	Cantabriae	N	1	1	C	N	C	Cantabri,Cantabri	Cantabria, region of Spain	
+Raetia	Raetiae	N	1	1	C	N	C	Raeti,Raeti	Raetia, Alpine province	
+Lollianus	Lolliana Lollianum	ADJ	0	0		UNIQUE	C	-	Lollian, of Lollius	
+Isauricus	Isaurici	N	2	1	M	N	C	Isauric,Isauric	Isauricus, Roman consul	
+lanificium	lanificii	N	2	2	N	N	C	lanifici,lanifici	wool-working, spinning	lānificium
+Marathus	Marathi	N	2	1	M	N	C	Marath,Marath	Marathus, freedman of Augustus	
+Eutychus	Eutychi	N	2	1	M	N	C	Eutych,Eutych	Eutychus, a man's name	
+Beneventum	Beneventi	N	2	2	N	N	C	Benevent,Benevent	Beneventum, town in Italy	
+Masgaba	Masgabae	N	1	1	C	N	C	Masgab,Masgab	Masgaba, a favorite of Augustus	
+Cottius	Cotti	N	2	5	M	N	C	Cotti,Cotti	Cottius, Alpine king	
+Neroneus	Neronea Neroneum	ADJ	0	0		UNIQUE	C	-	Neronian, of Nero	
+pyr	pyros	N	0	0		UNIQUE	C	-	Greek for fire	
+Nerwn	Nerwnos	N	0	0		UNIQUE	C	-	Greek for Nero	
+Nomentanus	Nomentana Nomentanum	ADJ	0	0		UNIQUE	C	-	Nomentan, of Nomentum	
+prepw	prepein eprepsa	V	0	0		UNIQUE	C	-	to be fitting or suitable in Greek	
+Epaphroditus	Epaphroditi	N	2	1	M	N	C	Epaphrodit,Epaphrodit	Epaphroditus, freedman and secretary of Nero	Epaphrodītus
+Tuscia	ae	N	1	1	C	N	C	Tusci,Tusci	Etruria, Tuscany	
+Brittii	Brittiorum	N	0	0		UNIQUE	C	-	the Bruttians, inhabitants of Bruttium	
+Picens	Picentis	N	3	1	C	N	C	Picens,Picent	Picene, inhabitant of Picenum	Pīcēns
+CXXV	indecl.	NUM	0	0		UNIQUE	C	-	125	
+Calabria	ae	N	1	1	C	N	C	Calabri,Calabri	Calabria, region of southern Italy	Calābria
+Gentius	ī	N	2	5	M	N	C	Genti,Genti	Gentius, king of Illyria	
+Famea	ae	N	1	1	C	N	C	Fame,Fame	Famea, Carthaginian general	
+Pseudophilippus	ī	N	2	1	M	N	C	Pseudophilipp,Pseudophilipp	Pseudophilippus, false Philip, Macedonian pretender	
+Viriathus	ī	N	2	1	M	N	C	Viriath,Viriath	Viriathus, Lusitanian leader	Viriāthus
+Aristonicus	ī	N	2	1	M	N	C	Aristonic,Aristonic	Aristonicus, son of Eumenes	Aristonīcus
+Perperna	ae	N	1	1	C	N	C	Perpern,Perpern	Perperna, Roman consul	
+Mauritania	ae	N	1	1	C	N	C	Mauritani,Mauritani	Mauretania, region of North Africa	
+Teutones	um	N	0	0		UNIQUE	C	-	Teutones, Germanic tribe	
+Marianus	Mariana Marianum	ADJ	0	0		UNIQUE	C	-	Marian, of Marius	Mariānus
+Pamphylia	ae	N	1	1	C	N	C	Pamphyli,Pamphyli	Pamphylia, region of Asia Minor	Pamphȳlia
+Cyzicus	ī	N	2	1	M	N	C	Cyzic,Cyzic	Cyzicus, city of Asia Minor	
+Tigranes	is	N	0	0		UNIQUE	C	-	Tigranes, king of Armenia	Tīgrānes
+Plutarchus	ī	N	2	1	M	N	C	Plutarch,Plutarch	Plutarch, Greek biographer	
+Marcomannicus	Marcomannica Marcomannicum	ADJ	0	0		UNIQUE	C	-	Marcomannic, of the Marcomanni	
+Bassianus	ī	N	2	1	M	N	C	Bassian,Bassian	Bassianus, Caracalla	
 Maximinus	ī	N	2	1	M	N	C	Maximin,Maximin	Maximinus, Roman emperor	
+Pupienus	ī	N	2	1	M	N	C	Pupien,Pupien	Pupienus, Roman emperor	
+Balbinus	ī	N	2	1	M	N	C	Balbin,Balbin	Balbinus, Roman emperor	
+Aemilianus	ī	N	2	1	M	N	C	Aemilian,Aemilian	Aemilianus, Roman emperor	Aemiliānus
+Mursa	ae	N	1	1	C	N	C	Murs,Murs	Mursa, city in Pannonia	
+Alamanni	ōrum	N	0	0		UNIQUE	C	-	Alamanni, Germanic tribe	
+Odenathus	ī	N	2	1	M	N	C	Odenath,Odenath	Odenathus, ruler of Palmyra	
+Zenobia	ae	N	1	1	C	N	C	Zenobi,Zenobi	Zenobia, queen of Palmyra	Zēnobia
+Carausius	ī	N	2	5	M	N	C	Carausi,Carausi	Carausius, Roman usurper	
+Herculius	ī	N	2	5	M	N	C	Herculi,Herculi	Herculius, Maximian	
+septennium	ī	N	2	2	N	N	C	septenni,septenni	period of seven years	
+Narseus	ī	N	2	1	M	N	C	Narse,Narse	Narseus, Persian king	
+invocatio	ōnis	N	0	0		UNIQUE	C	-	invocation, calling upon	invocātio
+mundatio	mundationis	N	3	1	C	N	C	mundatio,mundation	cleansing；purification	mundātiō
+poenalis	poenalis poenale	ADJ	0	0		UNIQUE	C	-	penal, punitive	poenālis
+germanitus	indecl.	ADV	0	0		UNIQUE	C	-	truly；genuinely	germānitus
+ubilibet	indecl.	ADV	0	0		UNIQUE	C	-	anywhere；wherever	
+Manichaeus	Manichaei	N	2	1	M	N	C	Manichae,Manichae	Manichaean, follower of Mani	
+immortaliter	indecl.	ADV	0	0		UNIQUE	C	-	immortally	immortāliter
+ploratio	plorationis	N	3	1	C	N	C	ploratio,ploration	wailing；weeping	plōrātiō
+pigre	indecl.	ADV	0	0		UNIQUE	C	-	sluggishly, lazily	pigrē
+perventio	perventionis	N	3	1	C	N	C	perventio,pervention	arrival；reaching	perventiō
+regenero	regenerare regeneravi regeneratum	V	0	0		UNIQUE	C	-	to regenerate, beget again	regenerō
 typhus	typhi	N	2	1	M	N	C	typh,typh	pride；vanity	
+reluctatio	reluctationis	N	3	1	C	N	C	reluctatio,reluctation	resistance；struggle	reluctatiō
+inhabitatio	inhabitationis	N	3	1	C	N	C	inhabitatio,inhabitation	dwelling；inhabiting	inhabitātiō
+relaxatio	relaxationis	N	3	1	C	N	C	relaxatio,relaxation	relaxation；loosening	relaxātiō
+operator	operatoris	N	3	1	C	N	C	operator,operator	worker；maker	operātor
+simplus	simpla simplum	ADJ	0	0		UNIQUE	C	-	simple, single	
+incongruenter	indecl.	ADV	0	0		UNIQUE	C	-	incongruously；unsuitably	
+inchoatio	inchoationis	N	3	1	C	N	C	inchoatio,inchoation	beginning；commencement	inchoatiō
+vicine	indecl.	ADV	0	0		UNIQUE	C	-	near, close by	vīcīnē
+terribiliter	indecl.	ADV	0	0		UNIQUE	C	-	terribly；fearfully	
 Galatae	Galatarum	N	0	0		UNIQUE	C	-	Galatians；inhabitants of Galatia	
+sublimiter	indecl.	ADV	0	0		UNIQUE	C	-	sublimely；loftily	sublīmiter
+intellegibiliter	indecl.	ADV	0	0		UNIQUE	C	-	intelligibly	
+Philippenses	Philippensium	N	0	0		UNIQUE	C	-	Philippians；inhabitants of Philippi	Philippēnses
+Helias	Heliae	N	1	1	C	N	C	Heli,Heli	Elijah；prophet	
+Francia	Franciae	N	1	1	C	N	C	Franci,Franci	Francia；land of the Franks	
+Hunoldus	Hunoldi	N	2	1	M	N	C	Hunold,Hunold	Hunold；Aquitanian rebel	
+Wasconia	Wasconiae	N	1	1	C	N	C	Wasconi,Wasconi	Gascony；region in Aquitaine	
+Haistulfus	Haistulfi	N	2	1	M	N	C	Haistulf,Haistulf	Haistulf；Lombard king	
+Wascones	Wasconum	N	0	0		UNIQUE	C	-	Basques；Gascons	
+Beneventani	Beneventanorum	N	0	0		UNIQUE	C	-	Beneventans；inhabitants of Benevento	
+Abodriti	Abodritorum	N	0	0		UNIQUE	C	-	Abodrites；Slavic tribe	
+Nordmanni	Nordmannorum	N	0	0		UNIQUE	C	-	Norsemen；Danes	
+Geroldus	Geroldi	N	2	1	M	N	C	Gerold,Gerold	Gerold；prefect of Bavaria	
+pyraticus	pyratica pyraticum	ADJ	0	0		UNIQUE	C	-	piratical	
+Aquae Grani	Aquarum Grani	N	0	0		UNIQUE	C	-	Aachen；Aix-la-Chapelle	
+Hludowicus	Hludowici	N	2	1	M	N	C	Hludowic,Hludowic	Louis; Frankish king, son of Charlemagne	
+Hruodtrudis	Hruodtrudis	N	3	1	C	N	C	Hruodtrudis,Hruodtrud	Hruodtrud; daughter of Charlemagne	
+Theoderada	Theoderadae	N	1	1	C	N	C	Theoderad,Theoderad	Theoderada; daughter of Charlemagne	
+Fastrada	Fastradae	N	1	1	C	N	C	Fastrad,Fastrad	Fastrada; wife of Charlemagne	
+Saxonicus	Saxonica Saxonicum	ADJ	0	0		UNIQUE	C	-	Saxon, of the Saxons	
+Hildigarda	Hildigardae	N	1	1	C	N	C	Hildigard,Hildigard	Hildegard, wife of Charlemagne	
+immensitas	immensitatis	N	3	1	C	N	C	immensitas,immensitat	immensity; vastness	immēnsitās
+Boethius	Boethii	N	2	5	M	N	C	Boethi,Boethi	Boethius; Roman philosopher	Boēthius
+rationalitas	rationalitatis	N	3	1	C	N	C	rationalitas,rationalitat	rationality	ratiōnālitās
+lapideitas	lapideitatis	N	3	1	C	N	C	lapideitas,lapideitat	stone-ness; quality of being stone	lapideitās
+indeterminate	indecl.	ADV	0	0		UNIQUE	C	-	indeterminately	
+indeterminatio	indeterminationis	N	3	1	C	N	C	indeterminatio,indetermination	indetermination; indeterminacy	indeterminatiō
+praedicabilitas	praedicabilitatis	N	3	1	C	N	C	praedicabilitas,praedicabilitat	predicability	praedicabilitās
+intelligibilitas	intelligibilitatis	N	3	1	C	N	C	intelligibilitas,intelligibilitat	intelligibility	intelligibilitās
+separabilis	separabilis separabile	ADJ	0	0		UNIQUE	C	-	separable	sēparābilis
+Lincolniensis	Lincolniensis Lincolniense	ADJ	0	0		UNIQUE	C	-	of Lincoln	Lincolniēnsis
+forestarius	forestarii	N	2	5	M	N	C	forestari,forestari	forester; forest official	
+Henricus	Henrici	N	2	1	M	N	C	Henric,Henric	Henry; king of England	
+Dublinensis	Dublinensis Dublinense	ADJ	0	0		UNIQUE	C	-	of Dublin	Dublinēnsis
+Pandulfus	Pandulfi	N	2	1	M	N	C	Pandulf,Pandulf	Pandulf; papal legate	
+Mariscallus	Mariscalli	N	2	1	M	N	C	Mariscall,Mariscall	Marshal; William Marshal	
+Alanus	Alani	N	2	1	M	N	C	Alan,Alan	Alan; English baron	Alānus
+Herebertus	Hereberti	N	2	1	M	N	C	Herebert,Herebert	Herbert; English baron	
+Basset	indecl.	N	0	0		UNIQUE	C	-	Basset, English baron	
+presens	presens presens	ADJ	0	0		UNIQUE	C	-	present, current	presēns
+racionabilis	racionabilis racionabile	ADJ	0	0		UNIQUE	C	-	reasonable, lawful	
+Londonia	Londoniae	N	1	1	C	N	C	Londoni,Londoni	London	
+summonicio	summonicionis	N	3	1	C	N	C	summonicio,summonicion	summons	summoniciō
+feodifirma	feodifirmae	N	1	1	C	N	C	feodifirm,feodifirm	fee-farm; hereditary lease	
+sokagium	sokagii	N	2	2	N	N	C	sokagi,sokagi	socage; tenure by service	
+preterquam	indecl.	CONJ	0	0		UNIQUE	C	-	except; besides	
+riparia	ripariae	N	1	1	C	N	C	ripari,ripari	river, riverbank	
+Cygony	indecl.	N	0	0		UNIQUE	C	-	Cygony; place in France	
+Gio	Gionis	N	3	1	C	N	C	Gio,Gion	Guy, member of the family of Cigogné	Giō
+Galfridus	Galfridi	N	2	1	M	N	C	Galfrid,Galfrid	Geoffrey; English baron	
+Ricardus	Ricardi	N	2	1	M	N	C	Ricard,Ricard	Richard (king of England)	
+Walenses	Walensium	N	0	0		UNIQUE	C	-	the Welsh	Walēnses
 Wallia	Walliae	N	1	1	C	N	C	Walli,Walli	Wales	
+Marchia	Marchiae	N	1	1	C	N	C	Marchi,Marchi	the Marches (border region)	
+Amerigo	indecl.	N	0	0		UNIQUE	C	-	Amerigo (Vespucci, Italian navigator)	
+Vespucius	Vespucii	N	2	5	M	N	C	Vespuci,Vespuci	Vespucci (Amerigo Vespucci)	
+illibenter	indecl.	ADV	0	0		UNIQUE	C	-	unwillingly, grudgingly	
+Helizeus	Helizei	N	2	1	M	N	C	Helize,Helize	Elisha (biblical prophet)	
+Londinensis	Londinensis Londinense	ADJ	0	0		UNIQUE	C	-	of London	Londinēnsis
 Traniborus	Tranibori	N	2	1	M	N	C	Tranibor,Tranibor	tranibore (Utopian official)	
+syphograntia	syphograntiae	N	1	1	C	N	C	syphogranti,syphogranti	syphogranty, group of thirty households	
+solerter	indecl.	ADV	0	0		UNIQUE	C	-	skillfully; ingeniously	
+impostura	imposturae	N	1	1	C	N	C	impostur,impostur	deception, imposture	impostūra
+Utopianus	Utopiana, Utopianum	ADJ	0	0		UNIQUE	C	-	Utopian	
+Alaopolitae	Alaopolitarum	N	0	0		UNIQUE	C	-	Alaopolitans (a people)	
+Nephelogetae	Nephelogetarum	N	0	0		UNIQUE	C	-	Nephelogetans (a people)	
+finifestus	finifesta, finifestum	ADJ	0	0		UNIQUE	C	-	of the last day of the year	
+Utopiensis	Utopiense	ADJ	0	0		UNIQUE	C	-	Utopian	Utopiēnsis
+Erasmus	Erasmi	N	2	1	M	N	C	Erasm,Erasm	Erasmus (Desiderius Erasmus, humanist)	
+Lucianus	Luciani	N	2	1	M	N	C	Lucian,Lucian	Lucian (Greek satirist)	
+Turca	Turcae	N	1	1	C	N	C	Turc,Turc	Turk	
+ingratitudo	ingratitudinis	N	3	1	C	N	C	ingratitudo,ingratitudin	ingratitude	ingrātitūdō
+adspernor	adspernari, adspernatus sum	V	0	0		UNIQUE	C	-	to despise; reject	
+aei	indecl.	ADV	0	0		UNIQUE	C	-	always; forever	
+Aphrodite	es	N	0	0		UNIQUE	C	-	Aphrodite, Greek goddess of love	
+Momus	i	N	2	1	M	N	C	Mom,Mom	Momus, god of blame and mockery	
+Ate	es	N	0	0		UNIQUE	C	-	Ate, goddess of ruin and infatuation	
+gelotopoios	gelotopoiou	N	0	0		UNIQUE	C	-	jester; one who raises laughter	
+semiuncia	semiunciae	N	1	1	C	N	C	semiunci,semiunci	half an ounce	
+Scytha	ae	N	1	1	C	N	C	Scyth,Scyth	Scythian	
+nepios	nepia, nepion	ADJ	0	0		UNIQUE	C	-	foolish; senseless	
+iuvencula	ae	N	1	1	C	N	C	iuvencul,iuvencul	young woman; girl	
+sessor	sessoris	N	3	1	C	N	C	sessor,sessor	rider; sitter	
+Christophorus	i	N	2	1	M	N	C	Christophor,Christophor	Christopher, saint and martyr	
+Georgius	i	N	2	5	M	N	C	Georgi,Georgi	George, saint and martyr	
+onos	onou	N	0	0		UNIQUE	C	-	ass; donkey	
+Messias	ae	N	1	1	C	N	C	Messi,Messi	Messiah	Messīas
+magistralis	e	ADJ	0	0		UNIQUE	C	-	magisterial; scholastic	magistrālis
+synaxis	is	N	0	0		UNIQUE	C	-	synaxis; assembly	
+Scotista	ae	N	1	1	C	N	C	Scotist,Scotist	Scotist, follower of Duns Scotus	
+idemtidem	indecl.	ADV	0	0		UNIQUE	C	-	repeatedly; constantly	
+Syn	indecl.	N	0	0		UNIQUE	C	-	Syn, Hebrew letter name	
+oute	indecl.	CONJ	0	0		UNIQUE	C	-	neither; nor	
+osor	oris	N	0	0		UNIQUE	C	-	hater; one who hates	ōsor
+mnamon	mnamonos	ADJ	0	0		UNIQUE	C	-	mindful; remembering	
+adoperatio	onis	N	0	0		UNIQUE	C	-	operation; working	
+malesanus	a um	ADJ	0	0		UNIQUE	C	-	unsound; insane	
+prehensio	onis	N	0	0		UNIQUE	C	-	grasping; apprehension	prehēnsio
+subordinatus	a um	ADJ	0	0		UNIQUE	C	-	subordinate	
+alchymista	ae	N	1	1	C	N	C	alchymist,alchymist	alchemist	
+prolongatio	onis	N	0	0		UNIQUE	C	-	prolongation; extension	
+repraesentatio	onis	N	0	0		UNIQUE	C	-	representation; image	repraesentātio
+politia	politiae	N	1	1	C	N	C	politi,politi	constitution; government; civil administration	
+seriatim	indecl.	ADV	0	0		UNIQUE	C	-	one after another; in order	
+literatus	-a -um	ADJ	0	0		UNIQUE	C	-	learned; lettered	
+quamplurimus	-a -um	ADJ	0	0		UNIQUE	C	-	very many	
+resupino	-are -avi -atum	V	0	0		UNIQUE	C	-	to bend back; lay on the back	resupīnō
+indicatio	-onis	N	0	0		UNIQUE	C	-	indication; pointing out	indicātio
+praesuppono	-ere -posui -positum	V	0	0		UNIQUE	C	-	to presuppose	praesupponō
+eructatio	-onis	N	0	0		UNIQUE	C	-	eruption; belching forth	ēructātio
 reverberatorius	-a -um	ADJ	0	0		UNIQUE	C	-	of a reverberatory furnace	
+Tenariph	indecl.	N	0	0		UNIQUE	C	-	Tenerife, the island	
+Andi	Andorum	N	0	0		UNIQUE	C	-	the Andes mountains	
+Peruvia	-ae	N	1	1	C	N	C	Peruvi,Peruvi	Peru	
+proportionatus	-a -um	ADJ	0	0		UNIQUE	C	-	proportioned; proportionate	prōportiōnātus
+practico	-are -avi -atum	V	0	0		UNIQUE	C	-	to practice; apply	practicō
+excerno	-ere -crevi -cretum	V	0	0		UNIQUE	C	-	to separate out; secrete	excernō
+cuprum	-i	N	2	2	N	N	C	cupr,cupr	copper	cūprum
+ebullitio	-onis	N	0	0		UNIQUE	C	-	boiling; ebullition	ēbullītio
+impinguatio	-onis	N	0	0		UNIQUE	C	-	fattening; manuring	
+obliquitas	-atis	N	0	0		UNIQUE	C	-	obliquity; slant	oblīquitas
+caphura	-ae	N	1	1	C	N	C	caphur,caphur	camphor	
+accensio	-onis	N	0	0		UNIQUE	C	-	kindling; ignition	accēnsio
+incarceratio	-onis	N	0	0		UNIQUE	C	-	imprisonment; confinement	
 praeinexistens	praeinexistentis	ADJ	0	0		UNIQUE	C	-	preexisting in something	praeinexistēns
+susceptivus	-a -um	ADJ	0	0		UNIQUE	C	-	susceptible; receptive	
+respectivus	-a -um	ADJ	0	0		UNIQUE	C	-	relative	
+comparentia	comparentiae	N	1	1	C	N	C	comparenti,comparenti	appearance; presence	
+perspicuitas	-atis	N	0	0		UNIQUE	C	-	clearness; perspicuity	
+inditio	-onis	N	0	0		UNIQUE	C	-	introduction; infusion	
+ignitio	-onis	N	0	0		UNIQUE	C	-	ignition; burning	
+contractivus	-a -um	ADJ	0	0		UNIQUE	C	-	contractive	
+elucescentia	-ae	N	1	1	C	N	C	elucescenti,elucescenti	first gleam; dawning	
+calefactivus	-a -um	ADJ	0	0		UNIQUE	C	-	heat-producing; heating	
+approximatio	-onis	N	0	0		UNIQUE	C	-	approach; approximation	
+infrigidatio	-onis	N	0	0		UNIQUE	C	-	cooling	īnfrīgidātio
+renitentia	-ae	N	1	1	C	N	C	renitenti,renitenti	resistance; reluctance	
+praedominans	-antis	ADJ	0	0		UNIQUE	C	-	predominant	praedomināns
+heteroclitus	-a -um	ADJ	0	0		UNIQUE	C	-	irregular; anomalous	
+commistus	-a -um	ADJ	0	0		UNIQUE	C	-	mixed; hybrid	
+sequacitas	-atis	N	0	0		UNIQUE	C	-	following; adherence	sequācitas
+sublatio	-onis	N	0	0		UNIQUE	C	-	lifting; removal	sublātio
+speciatim	indecl.	ADV	0	0		UNIQUE	C	-	specifically; in particular	speciātim
+versorium	versorii	N	2	2	N	N	C	versori,versori	versorium; magnetic needle	
+pyramidalis	pyramidalis, pyramidale	ADJ	0	0		UNIQUE	C	-	pyramidal	
+and	indecl.	CONJ	0	0		UNIQUE	C	-	and	
+spongiosus	spongiosa, spongiosum	ADJ	0	0		UNIQUE	C	-	spongy	spongiōsus
+pinta	pintae	N	1	1	C	N	C	pint,pint	pint	
+latitantia	latitantiae	N	1	1	C	N	C	latitanti,latitanti	latency; hiding	
+apogaeus	apogaea, apogaeum	ADJ	0	0		UNIQUE	C	-	apogean	
+ejaculatio	ejaculationis	N	3	1	C	N	C	ejaculatio,ejaculation	ejaculation; emission	ejaculatiō
+imbibitio	imbibitionis	N	3	1	C	N	C	imbibitio,imbibition	imbibition	imbibitiō
+fraenum	fraeni	N	2	2	N	N	C	fraen,fraen	bridle; restraint	
+ligatio	ligationis	N	3	1	C	N	C	ligatio,ligation	ligation; binding	ligātiō
+durabilis	durabilis, durabile	ADJ	0	0		UNIQUE	C	-	lasting; durable	dūrābilis
+induratio	indurationis	N	3	1	C	N	C	induratio,induration	hardening	induratiō
+unisonus	unisona, unisonum	ADJ	0	0		UNIQUE	C	-	unisonous	
+diffusivus	diffusiva, diffusivum	ADJ	0	0		UNIQUE	C	-	diffusive	
+transitivus	transitiva, transitivum	ADJ	0	0		UNIQUE	C	-	transitive	trānsitīvus
+farinarius	farinaria, farinarium	ADJ	0	0		UNIQUE	C	-	of flour; pertaining to meal	farīnārius
+successivus	successiva, successivum	ADJ	0	0		UNIQUE	C	-	successive	
+exhorrentia	exhorrentiae	N	1	1	C	N	C	exhorrenti,exhorrenti	recoiling; shrinking	
+evolatio	evolationis	N	3	1	C	N	C	evolatio,evolation	evolation; flying away	ēvolātiō
+obturatio	obturationis	N	3	1	C	N	C	obturatio,obturation	obturation; stopping	obtūrātiō
+opiatum	opiati	N	2	2	N	N	C	opiat,opiat	opiate	
+percolatio	percolationis	N	3	1	C	N	C	percolatio,percolation	percolation; straining	percōlātiō
+Galileo	indecl.	N	0	0		UNIQUE	C	-	Galileo Galilei	
+Signore	Signore	N	0	0		UNIQUE	C	-	lord; gentleman	
+dell'	indecl.	PREP	0	0		UNIQUE	C	-	of the	
+Eccellentissimo	Eccellentissima	ADJ	0	0		UNIQUE	C	-	most excellent	
+del	indecl.	PREP	0	0		UNIQUE	C	-	of the	
+che	indecl.	CONJ	0	0		UNIQUE	C	-	that	
 Ant	abbr.	N	0	0		UNIQUE	C	-	Antonius	
+sphaerice	indecl.	ADV	0	0		UNIQUE	C	-	spherically	
+ECF	indecl.	N	0	0		UNIQUE	C	-	line ECF	
+nigricans	nigricantis	ADJ	0	0		UNIQUE	C	-	blackish	nīgricāns
 inconspicuus	inconspicua, inconspicuum	ADJ	0	0		UNIQUE	C	-	inconspicuous	incōnspicuus
 asterismus	asterismi	N	2	1	M	N	C	asterism,asterism	asterism	
+Pleiades	Pleiadum	N	0	0		UNIQUE	C	-	Pleiades	
+decimustertius	decimatertia, decimumtertium	NUM	0	0		UNIQUE	C	-	thirteenth	
+decimusnonus	decimanona, decimumnonum	NUM	0	0		UNIQUE	C	-	nineteenth	
+nivula	nivulae	N	1	1	C	N	C	nivul,nivul	little snowflake	
+foliolum	folioli	N	2	2	N	N	C	foliol,foliol	little leaf, leaflet	
+quadrangularis	quadrangulare	ADJ	0	0		UNIQUE	C	-	quadrangular	
+dodecaedron	dodecaedri	N	0	0		UNIQUE	C	-	dodecahedron	
+formatio	formationis	N	3	1	C	N	C	formatio,formation	formation	formātiō
+longiusculus	longiuscula, longiusculum	ADJ	0	0		UNIQUE	C	-	rather long	
+chiliogonum	chiliogoni	N	2	2	N	N	C	chiliogon,chiliogon	thousand-sided figure	
+enunciatum	enunciati	N	2	2	N	N	C	enunciat,enunciat	proposition, statement	
+immanens	immanentis	ADJ	0	0		UNIQUE	C	-	immanent, indwelling	immanēns
 exstiturus	exstitura, exstiturum	ADJ	0	0		UNIQUE	C	-	about to exist	
+ubicunque	indecl.	ADV	0	0		UNIQUE	C	-	wherever	
+inadæquate	indecl.	ADV	0	0		UNIQUE	C	-	inadequately	
 regenerare	regenero, regeneravi, regeneratum	V	0	0		UNIQUE	C	-	to regenerate, renew	
+somnambulus	somnambuli	N	2	1	M	N	C	somnambul,somnambul	sleepwalker, somnambulist	
+acquiescentia	acquiescentiae	N	1	1	C	N	C	acquiescenti,acquiescenti	acquiescence, complacency	
+pinealis	pineale	ADJ	0	0		UNIQUE	C	-	pineal	
+impenetrabilitas	impenetrabilitatis	N	3	1	C	N	C	impenetrabilitas,impenetrabilitat	impenetrability	impenetrabilitās
+sensatio	sensationis	N	3	1	C	N	C	sensatio,sensation	sensation	sēnsatiō
+title	indecl.	N	0	0		UNIQUE	C	-	title	
+royal	indecl.	ADJ	0	0		UNIQUE	C	-	royal	
+Edmundus	Edmundi	N	2	1	M	N	C	Edmund,Edmund	Edmund (name; here Edmond Halley)	
+Niliacus	Niliaca, Niliacum	ADJ	0	0		UNIQUE	C	-	Nilotic, of the Nile	Nīliacus
+permansio	permansionis	N	3	1	C	N	C	permansio,permansion	remaining, permanence	permānsiō
 tensio	tensionis	N	3	1	C	N	C	tensio,tension	tension	tēnsiō
+Wallisius	Wallisii	N	2	5	M	N	C	Wallisi,Wallisi	Wallis (John Wallis, English mathematician)	
+rotula	rotulae	N	1	1	C	N	C	rotul,rotul	small wheel, roller	
+PprT	indecl.	N	0	0		UNIQUE	C	-	figure label PprT	
+dAb	indecl.	N	0	0		UNIQUE	C	-	angle label dAb	
+ARB	indecl.	N	0	0		UNIQUE	C	-	triangle label ARB	
+SAB	indecl.	N	0	0		UNIQUE	C	-	triangle label SAB	
+SDE	indecl.	N	0	0		UNIQUE	C	-	triangle label SDE	
+SADS	indecl.	N	0	0		UNIQUE	C	-	area label SADS	
+SAFS	indecl.	N	0	0		UNIQUE	C	-	area label SAFS	
+perimeter	perimetri	N	0	0		UNIQUE	C	-	perimeter	
+QRL	indecl.	N	0	0		UNIQUE	C	-	rectangle label QRL	
+PMq	indecl.	N	0	0		UNIQUE	C	-	square of PM	
 PvG	indecl.	N	0	0		UNIQUE	C	-	product label PvG	
+IPR	indecl.	N	0	0		UNIQUE	C	-	figure label IPR	
+HPZ	indecl.	N	0	0		UNIQUE	C	-	figure label HPZ	
+semiaxis	semiaxis	N	3	1	C	N	C	semiaxis,semiax	semiaxis	
+BHq	indecl.	N	0	0		UNIQUE	C	-	square of BH	
 PQK	indecl.	N	0	0		UNIQUE	C	-	rectangle label PQK	
+ANB	indecl.	N	0	0		UNIQUE	C	-	rectangle label ANB	
+SPt	indecl.	N	0	0		UNIQUE	C	-	rectangle label SPt	
+æquiangulus	æquiangula, æquiangulum	ADJ	0	0		UNIQUE	C	-	equiangular	
+BGq	indecl.	N	0	0		UNIQUE	C	-	square of BG	
+AGH	indecl.	N	0	0		UNIQUE	C	-	triangle label AGH	
+MBD	indecl.	N	0	0		UNIQUE	C	-	angle label MBD	
+MCD	indecl.	N	0	0		UNIQUE	C	-	angle label MCD	
+MCP	indecl.	N	0	0		UNIQUE	C	-	angle label MCP	
+NBM	indecl.	N	0	0		UNIQUE	C	-	angle label NBM	
+PBT	indecl.	N	0	0		UNIQUE	C	-	angle label PBT	
+NCM	indecl.	N	0	0		UNIQUE	C	-	angle label NCM	
+PCR	indecl.	N	0	0		UNIQUE	C	-	angle label PCR	
 TPS	indecl.	N	0	0		UNIQUE	C	-	line label TPS	
+XIY	indecl.	N	0	0		UNIQUE	C	-	line label XIY	
+HGI	indecl.	N	0	0		UNIQUE	C	-	figure label HGI	
+BCF	indecl.	N	0	0		UNIQUE	C	-	tangent label BCF	
+FDE	indecl.	N	0	0		UNIQUE	C	-	tangent label FDE	
+BAC	indecl.	N	0	0		UNIQUE	C	-	angle label BAC	
+anc	indecl.	N	0	0		UNIQUE	C	-	triangle label anc	
 GPQ	indecl.	N	0	0		UNIQUE	C	-	angle label GPQ	
+LPK	indecl.	N	0	0		UNIQUE	C	-	angle label LPK	
+FaG	indecl.	N	0	0		UNIQUE	C	-	angle label FaG	
+FbH	indecl.	N	0	0		UNIQUE	C	-	angle label FbH	
+FcI	indecl.	N	0	0		UNIQUE	C	-	angle label FcI	
+FGHIF	indecl.	N	0	0		UNIQUE	C	-	figure label FGHIF	
+OQS	indecl.	N	0	0		UNIQUE	C	-	triangle label OQS	
+OCF	indecl.	N	0	0		UNIQUE	C	-	sector label OCF	
+ODq	indecl.	N	0	0		UNIQUE	C	-	square of OD	
+CGq	indecl.	N	0	0		UNIQUE	C	-	square of CG	
+GTO	indecl.	N	0	0		UNIQUE	C	-	arc label GTO	
+semicyclois	semicycloidis	N	3	1	C	N	C	semicyclois,semicycloid	semicycloid	
+semiperiferia	semiperiferiæ	N	1	1	C	N	C	semiperiferi,semiperiferi	semiperiphery	
 trochois	trochoidis	N	3	1	C	N	C	trochois,trochoid	trochoid	
+incurvatio	incurvationis	N	3	1	C	N	C	incurvatio,incurvation	curvature, bending	incurvātiō
+divergo	divergere, divergi, —	V	0	0		UNIQUE	C	-	to diverge	divergō
+fluxio	fluxionis	N	3	1	C	N	C	fluxio,fluxion	fluxion, rate of change	fluxiō
+praeterpropter	indecl.	ADV	0	0		UNIQUE	C	-	approximately	
+fluiditas	fluiditatis	N	3	1	C	N	C	fluiditas,fluiditat	fluidity	fluiditās
+funependulus	funependula, funependulum	ADJ	0	0		UNIQUE	C	-	suspended by a cord, pendulous	
+reflexivus	reflexiva, reflexivum	ADJ	0	0		UNIQUE	C	-	reflected, reflective	
+hallucinor	hallucinari, hallucinatus sum	V	0	0		UNIQUE	C	-	to err, be mistaken	hallūcinor
+chalybeus	chalybea, chalybeum	ADJ	0	0		UNIQUE	C	-	of steel, steel	
+Robervallius	Robervallii	N	2	5	M	N	C	Robervalli,Robervalli	Roberval, French mathematician	
+invariatus	invariata, invariatum	ADJ	0	0		UNIQUE	C	-	unchanged, invariant	
+circumsolaris	circumsolaris, circumsolare	ADJ	0	0		UNIQUE	C	-	circumsolar	
+Horroxius	Horroxii	N	2	5	M	N	C	Horroxi,Horroxi	Horrocks, English astronomer	
+Sturmius	Sturmii	N	2	5	M	N	C	Sturmi,Sturmi	Sturm, German mathematician	
 Sinensis	Sinensis, Sinense	ADJ	0	0		UNIQUE	C	-	Chinese	Sinēnsis
+synodicus	synodica, synodicum	ADJ	0	0		UNIQUE	C	-	synodic	
+Tropicus	Tropici	N	2	1	M	N	C	Tropic,Tropic	tropic	
+penultimus	penultima, penultimum	ADJ	0	0		UNIQUE	C	-	penultimate, next to last	pēnultimus
+Phison	Phisonis	N	3	1	C	N	C	Phison,Phison	Pishon, one of the rivers of Eden	
+Gehon	Gehonis	N	3	1	C	N	C	Gehon,Gehon	Gihon, one of the rivers of Eden	
+Maviaël	indecl.	N	0	0		UNIQUE	C	-	Mehujael, descendant of Cain	
+Mathusaël	indecl.	N	0	0		UNIQUE	C	-	Methushael, descendant of Cain	
+Mathusalam	indecl.	N	0	0		UNIQUE	C	-	Methuselah, son of Enoch	
+septimodecimus	septimadecima, septimumdecimum	NUM	0	0		UNIQUE	C	-	seventeenth	
+Madai	indecl.	N	0	0		UNIQUE	C	-	Madai, son of Japheth, ancestor of Medes	
+Thiras	indecl.	N	0	0		UNIQUE	C	-	Tiras, son of Japheth	
+Riphath	indecl.	N	0	0		UNIQUE	C	-	Riphath, son of Gomer	
+scintillatio	scintillationis	N	3	1	C	N	C	scintillatio,scintillation	sparkling, twinkling	scintillātiō
 gravitatio	gravitationis	N	3	1	C	N	C	gravitatio,gravitation	gravitation	gravitatiō
+resp	indecl.	ADV	0	0		UNIQUE	C	-	respectively	
+log	indecl.	N	0	0		UNIQUE	C	-	logarithm	
+resolubilis	resolubilis, resolubile	ADJ	0	0		UNIQUE	C	-	resolvable	resolūbilis
+quarré	indecl.	N	0	0		UNIQUE	C	-	square (French)	
+ppqqrr	indecl.	N	0	0		UNIQUE	C	-	product p²q²r²	
+étant	indecl.	V	0	0		UNIQUE	C	-	being (French participle)	
+sauroit	indecl.	V	0	0		UNIQUE	C	-	would know (French)	
+lieu	indecl.	N	0	0		UNIQUE	C	-	place (French)	
 savoir	sais, sait, su	V	0	0		UNIQUE	C	-	to know (French)	
+doit	indecl.	V	0	0		UNIQUE	C	-	must, owes (French)	
+addigito	addigitare, addigitavi, addigitatum	V	0	0		UNIQUE	C	-	to indicate, point out	addigitō
+luculenter	indecl.	ADV	0	0		UNIQUE	C	-	clearly, lucidly	
 comm	abbr.	N	0	0		UNIQUE	C	-	commentary	
+praec	indecl.	ADJ	0	0		UNIQUE	C	-	preceding	
+vid	indecl.	V	0	0		UNIQUE	C	-	see, vide	
+vet	indecl.	ADJ	0	0		UNIQUE	C	-	old, veteran	
 Storer	indecl.	N	0	0		UNIQUE	C	-	Arthur Storer, astronomer in Maryland	
+Mary	indecl.	N	0	0		UNIQUE	C	-	Mary, in Maryland place name	
+Land	indecl.	N	0	0		UNIQUE	C	-	land, in Maryland place name	
+Recherches	indecl.	N	0	0		UNIQUE	C	-	Recherches, French title word	
+calcul	indecl.	N	0	0		UNIQUE	C	-	calculus, calculation (French)	
+intégral	indecl.	ADJ	0	0		UNIQUE	C	-	integral (French)	
+Foncenex	indecl.	N	0	0		UNIQUE	C	-	de Foncenex, mathematician	
 Lrcosφ	indecl.	N	0	0		UNIQUE	C	-	term Lr cos φ in equation	
+Lrsinφ	indecl.	N	0	0		UNIQUE	C	-	term Lr sin φ in equation	
+Bsin	indecl.	N	0	0		UNIQUE	C	-	term B sin in equation	
+Ksinφ	indecl.	N	0	0		UNIQUE	C	-	term K sin φ in equation	
+rxx	indecl.	N	0	0		UNIQUE	C	-	term rxx in equation	
+Lsinφ	indecl.	N	0	0		UNIQUE	C	-	term L sin φ in equation	
+Dodanim	indecl.	N	0	0		UNIQUE	C	-	Dodanim, son of Javan	
+Sabatha	indecl.	N	0	0		UNIQUE	C	-	Sabatha, son of Cush	
+Chale	indecl.	N	0	0		UNIQUE	C	-	Calah, city of Assyria	
+Ludim	indecl.	N	0	0		UNIQUE	C	-	Ludim, people descended from Mizraim	
 Anamim	indecl.	N	0	0		UNIQUE	C	-	Anamim, people descended from Mizraim	
+Laabim	indecl.	N	0	0		UNIQUE	C	-	Lehabim, people descended from Mizraim	
+Phetrusim	indecl.	N	0	0		UNIQUE	C	-	Pathrusim, people descended from Mizraim	
+Caphtorim	indecl.	N	0	0		UNIQUE	C	-	Caphtorim, people of Caphtor	
+Aracæus	Aracæi	N	2	1	M	N	C	Aracæ,Aracæ	Arkite, member of a Canaanite clan	
+Sinæus	Sinæi	N	2	1	M	N	C	Sinæ,Sinæ	Sinite, member of a Canaanite clan	
+Aradius	Aradii	N	2	5	M	N	C	Aradi,Aradi	Arvadite, member of a Canaanite clan	Āradius
+Samaræus	Samaræi	N	2	1	M	N	C	Samaræ,Samaræ	Zemarite, member of a Canaanite clan	
+Hul	indecl.	N	0	0		UNIQUE	C	-	Hul, son of Aram	
+Gether	indecl.	N	0	0		UNIQUE	C	-	Gether, son of Aram	
+Elmodad	indecl.	N	0	0		UNIQUE	C	-	Almodad, son of Joktan	
+Saleph	indecl.	N	0	0		UNIQUE	C	-	Sheleph, son of Joktan	
+Asarmoth	indecl.	N	0	0		UNIQUE	C	-	Hazarmaveth, son of Joktan	
+Decla	indecl.	N	0	0		UNIQUE	C	-	Diklah, son of Joktan	
+Abimaël	indecl.	N	0	0		UNIQUE	C	-	Abimael, son of Joktan	
 Amraphel	indecl.	N	0	0		UNIQUE	C	-	Amraphel, king of Shinar	
+Elamitæ	Elamitarum	N	0	0		UNIQUE	C	-	Elamites, people of Elam	
+Thadal	indecl.	N	0	0		UNIQUE	C	-	Tidal, king of nations	
+Bara	indecl.	N	0	0		UNIQUE	C	-	Bera, king of Sodom	
+Save	indecl.	N	0	0		UNIQUE	C	-	Shaveh, place near Kiriathaim	
+Amalecitæ	Amalecitarum	N	0	0		UNIQUE	C	-	Amalekites, people of Amalek	
+Asasonthamar	indecl.	N	0	0		UNIQUE	C	-	Hazazon-tamar, place near the Dead Sea	
+Escol	indecl.	N	0	0		UNIQUE	C	-	Eshcol, Amorite ally of Abram	
+emptitius	emptitia, emptitium	ADJ	0	0		UNIQUE	C	-	bought, purchased	
+Arbee	indecl.	N	0	0		UNIQUE	C	-	Arba, city of Hebron	
+Seor	indecl.	N	0	0		UNIQUE	C	-	Zohar, father of Ephron	
+Zamran	indecl.	N	0	0		UNIQUE	C	-	Zimran, son of Abraham and Keturah	
+Madan	indecl.	N	0	0		UNIQUE	C	-	Medan, son of Abraham and Keturah	
+Jesboc	indecl.	N	0	0		UNIQUE	C	-	Ishbak, son of Abraham and Keturah	
+Assurim	indecl.	N	0	0		UNIQUE	C	-	Asshurim, descendants of Dedan	
+Abida	indecl.	N	0	0		UNIQUE	C	-	Abida, son of Midian	
+Eldaa	indecl.	N	0	0		UNIQUE	C	-	Eldaah, son of Midian	
+Adbeel	indecl.	N	0	0		UNIQUE	C	-	Adbeel, son of Ishmael	
 Mabsam	indecl.	N	0	0		UNIQUE	C	-	Mibsam, son of Ishmael	
+Cedma	indecl.	N	0	0		UNIQUE	C	-	Kedemah, son of Ishmael	
+Beeri	indecl.	N	0	0		UNIQUE	C	-	Beeri, Hittite father of Judith	
+Omar	indecl.	N	0	0		UNIQUE	C	-	Omar, son of Eliphaz	
+Amalech	indecl.	N	0	0		UNIQUE	C	-	Amalek, son of Eliphaz	
+Gathan	indecl.	N	0	0		UNIQUE	C	-	Gatam, son of Eliphaz	
+Horræus	Horræi	N	2	1	M	N	C	Horræ,Horræ	Horite, inhabitant of Seir	
+Hori	indecl.	N	0	0		UNIQUE	C	-	Hori, son of Lotan	
+Balaan	indecl.	N	0	0		UNIQUE	C	-	Bilhan, son of Ezer	
+Zavan	indecl.	N	0	0		UNIQUE	C	-	Zaavan, son of Ezer	
+Denaba	indecl.	N	0	0		UNIQUE	C	-	Dinhabah, city of Edom	
+Themani	Themanorum	N	0	0		UNIQUE	C	-	Temanites, people of Teman	
+Badad	indecl.	N	0	0		UNIQUE	C	-	Bedad, father of Hadad	
+Avith	indecl.	N	0	0		UNIQUE	C	-	Avith, city of Edom	
 Masreca	indecl.	N	0	0		UNIQUE	C	-	Masrekah, city of Edom	
+Rohoboth	indecl.	N	0	0		UNIQUE	C	-	Rehoboth, city by the Euphrates	
+Balanan	indecl.	N	0	0		UNIQUE	C	-	Baal-hanan, king of Edom	
+Phau	indecl.	N	0	0		UNIQUE	C	-	Pau, city of Edom	
+Meetabel	indecl.	N	0	0		UNIQUE	C	-	Mehetabel, wife of Hadar	
+Matred	indecl.	N	0	0		UNIQUE	C	-	Matred, parent of Mehetabel	
+Mezaab	indecl.	N	0	0		UNIQUE	C	-	Mezahab, parent of Matred	
+Alva	indecl.	N	0	0		UNIQUE	C	-	Alvah, Edomite chief	
+Jetheth	indecl.	N	0	0		UNIQUE	C	-	Jetheth, Edomite chief	
+Phinon	indecl.	N	0	0		UNIQUE	C	-	Pinon, Edomite chief	
+Mabsar	indecl.	N	0	0		UNIQUE	C	-	Mibzar, Edomite chief	
+Magdiel	indecl.	N	0	0		UNIQUE	C	-	Magdiel, Edomite chief	
 Ismaëlitæ	Ismaëlitarum	N	0	0		UNIQUE	C	-	Ishmaelites, descendants of Ishmael	
+Thamnas	Thamnatis	N	3	1	C	N	C	Thamnas,Thamnat	Timnah, town in Judah	Thamnās
+Jamuel	indecl.	N	0	0		UNIQUE	C	-	Jemuel, son of Simeon	
+Suni	indecl.	N	0	0		UNIQUE	C	-	Shuni, son of Gad	
+Husim	indecl.	N	0	0		UNIQUE	C	-	Hushim, son of Dan	
+Ramesses	indecl.	N	0	0		UNIQUE	C	-	Rameses, city in Egypt	
+Sephora	Sephoræ	N	1	1	C	N	C	Sephor,Sephor	Zipporah, wife of Moses	
+Jochabed	indecl.	N	0	0		UNIQUE	C	-	Jochebed, mother of Moses	
+Ramesse	indecl.	N	0	0		UNIQUE	C	-	Rameses, city in Egypt	
+Magdalum	indecl.	N	0	0		UNIQUE	C	-	Migdol, place near the sea	
+prophetissa	prophetissæ	N	1	1	C	N	C	prophetiss,prophetiss	prophetess	prophētissa
 lucidissimus	lucidissima, lucidissimum	ADJ	0	0		UNIQUE	C	-	brightest; clearest	
+Meraritæ	Meraritarum	N	0	0		UNIQUE	C	-	Merarites, descendants of Merari	
+lustratio	lustrationis	N	3	1	C	N	C	lustratio,lustration	purification, cleansing	lustrātiō
+Hobab	indecl.	N	0	0		UNIQUE	C	-	Hobab, brother-in-law of Moses	
+Eldad	indecl.	N	0	0		UNIQUE	C	-	Eldad, Israelite prophet	
+Medad	indecl.	N	0	0		UNIQUE	C	-	Medad, Israelite prophet	
+Sammua	indecl.	N	0	0		UNIQUE	C	-	Shammua, son of Zaccur	
+Zechur	indecl.	N	0	0		UNIQUE	C	-	Zaccur, father of Shammua	
+Huri	indecl.	N	0	0		UNIQUE	C	-	Huri, father of Shaphat	
+Sodi	indecl.	N	0	0		UNIQUE	C	-	Sodi, father of Gaddiel	
+Gaddi	indecl.	N	0	0		UNIQUE	C	-	Gaddi, son of Susi	
+Sisai	indecl.	N	0	0		UNIQUE	C	-	Sheshai, son of Anak	
+Matthana	indecl.	N	0	0		UNIQUE	C	-	Mattanah, place in the wilderness	
+Nahaliel	indecl.	N	0	0		UNIQUE	C	-	Nahaliel, place in the wilderness	
+Bamoth	indecl.	N	0	0		UNIQUE	C	-	Bamoth, place in the wilderness	
+trieris	trieris	N	3	1	C	N	C	trieris,trier	trireme, warship	
+Cozbi	indecl.	N	0	0		UNIQUE	C	-	Cozbi, Midianite woman	
+Hesronitæ	Hesronitarum	N	0	0		UNIQUE	C	-	Hezronites, descendants of Hezron	
 Zareitæ	Zareitarum	N	0	0		UNIQUE	C	-	Zerahites, descendants of Zerah	
+Arod	indecl.	N	0	0		UNIQUE	C	-	Arod, son of Gad	
+Galaaditæ	Galaaditarum	N	0	0		UNIQUE	C	-	Gileadites, descendants of Gilead	
+Jezer	indecl.	N	0	0		UNIQUE	C	-	Iezer, son of Gilead	
+Helec	indecl.	N	0	0		UNIQUE	C	-	Helek, son of Gilead	
+Noëman	indecl.	N	0	0		UNIQUE	C	-	Naaman, son of Bela	
+Brie	indecl.	N	0	0		UNIQUE	C	-	Beriah, son of Asher	
+Rebe	indecl.	N	0	0		UNIQUE	C	-	Reba, Midianite chief	
+Jegbaa	indecl.	N	0	0		UNIQUE	C	-	Jogbehah, city in Gad	
+Bethnemra	indecl.	N	0	0		UNIQUE	C	-	Beth-nimrah, city in Gad	
+Betharan	indecl.	N	0	0		UNIQUE	C	-	Beth-haran, city in Gad	
+Machmethath	indecl.	N	0	0		UNIQUE	C	-	Michmethath, boundary landmark of Manasseh	
+Esriel	indecl.	N	0	0		UNIQUE	C	-	Asriel, a descendant of Manasseh	
+Taphua	Taphuæ	N	1	1	C	N	C	Taphu,Taphu	Tappuah, a town on the border of Manasseh	
+Gabee	indecl.	N	0	0		UNIQUE	C	-	Geba, a town in the territory of Benjamin	
+Rogelim	indecl.	N	0	0		UNIQUE	C	-	Rogelim; place in Gilead	
+Bethmaacha	indecl.	N	0	0		UNIQUE	C	-	Beth-maachah; town in northern Israel	
+Abela	Abelae	N	1	1	C	N	C	Abel,Abel	Abel; town in northern Israel	
+messio	messionis	N	3	1	C	N	C	messio,mession	harvest; reaping	messiō
+Gob	indecl.	N	0	0		UNIQUE	C	-	Gob; place of battles with Philistines	
+Husati	indecl.	N	0	0		UNIQUE	C	-	Hushathite; inhabitant of Hushah	
+Bethlehemites	Bethlehemitae	N	1	1	C	N	C	Bethlehemit,Bethlehemit	Bethlehemite; inhabitant of Bethlehem	
+Harodi	indecl.	N	0	0		UNIQUE	C	-	Harodite; inhabitant of Harod	
+Hira	indecl.	N	0	0		UNIQUE	C	-	Ira; one of David's mighty men	hīra
+Maharai	indecl.	N	0	0		UNIQUE	C	-	Maharai; one of David's mighty men	
+Heled	indecl.	N	0	0		UNIQUE	C	-	Heled; one of David's mighty men	
+Ribai	indecl.	N	0	0		UNIQUE	C	-	Ribai; father of Ithai	
+Arbathites	Arbathitae	N	1	1	C	N	C	Arbathit,Arbathit	Arbathite; inhabitant of Arabah	
+Eliaba	indecl.	N	0	0		UNIQUE	C	-	Eliaba; one of David's mighty men	
+Eliphelet	indecl.	N	0	0		UNIQUE	C	-	Eliphelet; one of David's mighty men	
+Selec	indecl.	N	0	0		UNIQUE	C	-	Zelek; Ammonite, one of David's mighty men	
 Naharai	indecl.	N	0	0		UNIQUE	C	-	Naharai; Berothite, armor-bearer of Joab	
+Berothites	Berothitae	N	1	1	C	N	C	Berothit,Berothit	Beerothite; inhabitant of Beeroth	
+Jethrites	Jethritae	N	1	1	C	N	C	Jethrit,Jethrit	Ithrite; member of a clan of Kiriath-jearim	
+Adonias	Adoniae	N	1	1	C	N	C	Adoni,Adoni	Adonijah; son of David	
+Adoniram	indecl.	N	0	0		UNIQUE	C	-	Adoniram; official over forced labor	
+Abda	indecl.	N	0	0		UNIQUE	C	-	Abda; father of Adoniram	
+Jecmaan	indecl.	N	0	0		UNIQUE	C	-	Jokmeam; town in Ephraim	
+Giblius	Giblii	N	2	5	M	N	C	Gibli,Gibli	Gebalite; inhabitant of Gebal	
+Ammonitis	Ammonitidis	N	3	1	C	N	C	Ammonitis,Ammonitid	Ammonite woman	
+Astarthe	Astarthes	N	0	0		UNIQUE	C	-	Astarte; Phoenician goddess	
+Genubath	indecl.	N	0	0		UNIQUE	C	-	Genubath; son of Hadad	
+Abessalom	indecl.	N	0	0		UNIQUE	C	-	Absalom; son of David	
+Ahion	indecl.	N	0	0		UNIQUE	C	-	Ijon; town in northern Israel	
+Gineth	indecl.	N	0	0		UNIQUE	C	-	Ginath; father of Tibni	
+Carith	indecl.	N	0	0		UNIQUE	C	-	Cherith; brook east of Jordan	
+Sarephta	indecl.	N	0	0		UNIQUE	C	-	Zarephath; town in Sidon	
+Michæa	indecl.	N	0	0		UNIQUE	C	-	Micaiah; prophet of the Lord	
+mutatorium	mutatorii	N	2	2	N	N	C	mutatori,mutatori	change of garments; spare clothing	
 nutritius	nutritii	N	2	5	M	N	C	nutriti,nutriti	guardian; tutor; foster-father	nūtrītius
+Semaath	indecl.	N	0	0		UNIQUE	C	-	Shimeath; mother of Jozacar	
+Joadan	indecl.	N	0	0		UNIQUE	C	-	Joaddan; mother of Amaziah	
+Amathi	indecl.	N	0	0		UNIQUE	C	-	Amittai; father of Jonah	
+Jechelia	indecl.	N	0	0		UNIQUE	C	-	Jecoliah; mother of Azariah	
+Jerusa	indecl.	N	0	0		UNIQUE	C	-	Jerusha; mother of Jotham	
+Ailam	indecl.	N	0	0		UNIQUE	C	-	Elath; port on Red Sea	
+Tharaca	indecl.	N	0	0		UNIQUE	C	-	Tirhakah; king of Ethiopia	
+Nesroch	indecl.	N	0	0		UNIQUE	C	-	Nisroch; Assyrian god	
+Asarhaddon	indecl.	N	0	0		UNIQUE	C	-	Esarhaddon; king of Assyria	
+lapicidina	lapicidinae	N	1	1	C	N	C	lapicidin,lapicidin	quarry; stone-pit	
+prophetis	prophetidis	N	3	1	C	N	C	prophetis,prophetid	prophetess	
+nonusdecimus	nonadecima, nonumdecimum	NUM	0	0		UNIQUE	C	-	nineteenth	nōnusdecimus
+tyro	tyronis	N	3	1	C	N	C	tyro,tyron	recruit, young soldier	Tȳrō
+Thanehumeth	indecl.	N	0	0		UNIQUE	C	-	Tanhumeth, father of Seraiah	
+Maachathi	indecl.	N	0	0		UNIQUE	C	-	Maachathite, inhabitant of Maacah	
+Evilmerodach	indecl.	N	0	0		UNIQUE	C	-	Evil-merodach, king of Babylon	
+Adoram	indecl.	N	0	0		UNIQUE	C	-	Hadoram, son of Joktan	
+Sephi	indecl.	N	0	0		UNIQUE	C	-	Shephi, son of Shobal	
+Manahath	indecl.	N	0	0		UNIQUE	C	-	Manahath, a descendant of Seir	
+Jethran	indecl.	N	0	0		UNIQUE	C	-	Ithran, a descendant of Seir	
+Achar	indecl.	N	0	0		UNIQUE	C	-	Achar, the troubler of Israel	
+Simmaa	indecl.	N	0	0		UNIQUE	C	-	Shimea, son of Jesse	
+Ismahelites	Ismahelitae	N	1	1	C	N	C	Ismahelit,Ismahelit	Ishmaelite, descendant of Ishmael	
+Achia	indecl.	N	0	0		UNIQUE	C	-	Ahijah, a descendant of Jerahmeel	
+Jada	indecl.	N	0	0		UNIQUE	C	-	Jada, son of Onam	
+Abisur	indecl.	N	0	0		UNIQUE	C	-	Abishur, son of Shammai	
+Saled	indecl.	N	0	0		UNIQUE	C	-	Saled, son of Nadab	
+Apphaim	indecl.	N	0	0		UNIQUE	C	-	Appaim, son of Nadab	
+Ethei	indecl.	N	0	0		UNIQUE	C	-	Ether, son of Jada	
+Ophlal	indecl.	N	0	0		UNIQUE	C	-	Ephlal, descendant of Jerahmeel	
+Sisamoi	indecl.	N	0	0		UNIQUE	C	-	Sisamoi, descendant of Jerahmeel	
+Gezez	indecl.	N	0	0		UNIQUE	C	-	Gezez, son of Caleb	
+Saaph	indecl.	N	0	0		UNIQUE	C	-	Shaaph, son of Jahdai	
+Netophathi	indecl.	N	0	0		UNIQUE	C	-	Netophathite, inhabitant of Netophah	
+Elipheleth	indecl.	N	0	0		UNIQUE	C	-	Eliphelet, son of David	
+Oduia	indecl.	N	0	0		UNIQUE	C	-	Hodaviah, son of Elioenai	
+Halaa	indecl.	N	0	0		UNIQUE	C	-	Helah, wife of Ashhur	
+Esthon	indecl.	N	0	0		UNIQUE	C	-	Eshton, son of Mehir	
+Maonathi	indecl.	N	0	0		UNIQUE	C	-	Maonathi, son of Othniel	
+Hir	indecl.	N	0	0		UNIQUE	C	-	Iru, son of Caleb	
+Naham	indecl.	N	0	0		UNIQUE	C	-	Naam, son of Caleb	
+Mered	indecl.	N	0	0		UNIQUE	C	-	Mered, son of Ezra	
+Semri	indecl.	N	0	0		UNIQUE	C	-	Shimri, ancestor of Ziza	
+Beelmeon	indecl.	N	0	0		UNIQUE	C	-	Baal-meon, a place in Moab	
+Agareus	Agarei	N	2	1	M	N	C	Agare,Agare	Hagrite, member of an Arabian people	
+Ezriel	indecl.	N	0	0		UNIQUE	C	-	Azriel, a chief of Manasseh	
+Zamma	indecl.	N	0	0		UNIQUE	C	-	Zimmah, son of Jahath	
+Johel	indecl.	N	0	0		UNIQUE	C	-	Johel, father of Heman	
+Maloch	indecl.	N	0	0		UNIQUE	C	-	Malluch, ancestor of Ethan	
+Almath	indecl.	N	0	0		UNIQUE	C	-	Almath, a city of Benjamin	
+Jecmaam	indecl.	N	0	0		UNIQUE	C	-	Jokmeam, a city of Ephraim	
+Balan	indecl.	N	0	0		UNIQUE	C	-	Bilhan, son of Jediael	
+Zethan	indecl.	N	0	0		UNIQUE	C	-	Zethan, son of Bilhan	
+Hotham	indecl.	N	0	0		UNIQUE	C	-	Hotham, son of Heber	
+Helem	indecl.	N	0	0		UNIQUE	C	-	Helem, brother of Heber	
+Supha	indecl.	N	0	0		UNIQUE	C	-	Supha, son of Helem	
+Jacim	indecl.	N	0	0		UNIQUE	C	-	Jacim, a Benjaminite	
+Esbaal	indecl.	N	0	0		UNIQUE	C	-	Eshbaal, son of Saul	
+Phithon	indecl.	N	0	0		UNIQUE	C	-	Pithon, son of Micah	
+Melech	indecl.	N	0	0		UNIQUE	C	-	Melech, son of Micah	
+Tharaa	indecl.	N	0	0		UNIQUE	C	-	Tarea, son of Micah	
+Joada	indecl.	N	0	0		UNIQUE	C	-	Joada, son of Ahaz	
+Alamath	indecl.	N	0	0		UNIQUE	C	-	Alemeth, son of Jehoaddah	
+Banaa	indecl.	N	0	0		UNIQUE	C	-	Banaa, son of Mosa	
+Bocru	indecl.	N	0	0		UNIQUE	C	-	Bocheru, son of Azel	
+Saria	indecl.	N	0	0		UNIQUE	C	-	Saria, son of Asel	
+Jedaia	indecl.	N	0	0		UNIQUE	C	-	Jedaia, a priest	
+Adaias	Adaiae	N	1	1	C	N	C	Adai,Adai	Adaiah, son of Jeroham, a priest	
+Corita	Coritae	N	1	1	C	N	C	Corit,Corit	Korahite, descendant of Korah	
+Jesbaam	indecl.	N	0	0		UNIQUE	C	-	Jashobeam, one of David's mighty warriors	
+Hachamoni	indecl.	N	0	0		UNIQUE	C	-	Hachmoni, father of Jashobeam	
+Asahel	indecl.	N	0	0		UNIQUE	C	-	Asahel, brother of Joab	
+Thecuites	Thecuitae	N	1	1	C	N	C	Thecuit,Thecuit	Tekoite, inhabitant of Tekoa	
+Anathothites	Anathothitae	N	1	1	C	N	C	Anathothit,Anathothit	Anathothite, inhabitant of Anathoth	
+Ararites	Araritae	N	1	1	C	N	C	Ararit,Ararit	Hararite, inhabitant of Harar	
 Sachar	indecl.	N	0	0		UNIQUE	C	-	Sachar, father of Ahiam	
 Jethræus	Jethræi	N	2	1	M	N	C	Jethræ,Jethræ	Ithrite	
+Ozia	indecl.	N	0	0		UNIQUE	C	-	Uzziah, an Astarothite warrior	
 Jedihel	indecl.	N	0	0		UNIQUE	C	-	Jediael, son of Shimri	
+Samri	indecl.	N	0	0		UNIQUE	C	-	Shimri, father of Jediael	
+Samaias	Samaiae	N	1	1	C	N	C	Samai,Samai	Shemaiah, a Gibeonite warrior	
+Gabaonites	Gabaonitae	N	1	1	C	N	C	Gabaonit,Gabaonit	Gibeonite, inhabitant of Gibeon	
+Obdias	Obdiae	N	1	1	C	N	C	Obdi,Obdi	Obadiah, second among the Gadites who joined David	
+palatha	palathae	N	1	1	C	N	C	palath,palath	cake of dried fruit	
+Baalpharasim	indecl.	N	0	0		UNIQUE	C	-	Baal-perazim, place where David defeated the Philistines	
+Eliphalu	indecl.	N	0	0		UNIQUE	C	-	Eliphelehu, a Levite musician	
+Ozaziu	indecl.	N	0	0		UNIQUE	C	-	Azaziah, a Levite musician	
+Sebenias	Sebeniae	N	1	1	C	N	C	Sebeni,Sebeni	Shebaniah, a priest	
+Hemath	indecl.	N	0	0		UNIQUE	C	-	Hamath, a region in Syria	
+Sophach	indecl.	N	0	0		UNIQUE	C	-	Shophach, commander of Hadadezer's army	
+Leheth	indecl.	N	0	0		UNIQUE	C	-	Lahath, son of Shimei	
+Jaus	indecl.	N	0	0		UNIQUE	C	-	Jeush, son of Shimei	
+Subuel	indecl.	N	0	0		UNIQUE	C	-	Shubael, son of Gershom	
+Rohobia	indecl.	N	0	0		UNIQUE	C	-	Rehabiah, son of Eliezer	
 Jeriau	indecl.	N	0	0		UNIQUE	C	-	Jeriah, son of Hebron	
+Salemoth	indecl.	N	0	0		UNIQUE	C	-	Shelomoth, son of Izhar	
+Oziau	indecl.	N	0	0		UNIQUE	C	-	Jaaziah, father of Beno	
+Bocciau	indecl.	N	0	0		UNIQUE	C	-	Bukkiah, son of Heman	
+Eliatha	indecl.	N	0	0		UNIQUE	C	-	Eliathah, son of Heman	
+Geddelthi	indecl.	N	0	0		UNIQUE	C	-	Giddalti, son of Heman	
+Romemthiezer	indecl.	N	0	0		UNIQUE	C	-	Romamti-ezer, son of Heman	
+Mellothi	indecl.	N	0	0		UNIQUE	C	-	Mallothi, son of Heman	
+Othir	indecl.	N	0	0		UNIQUE	C	-	Hothir, son of Heman	
+Mahazioth	indecl.	N	0	0		UNIQUE	C	-	Mahazioth, son of Heman	
 sextusdecimus	sextadecima, sextumdecimum	NUM	0	0		UNIQUE	C	-	sixteenth	
+octavusdecimus	octavadecima, octavumdecimum	NUM	0	0		UNIQUE	C	-	eighteenth	octāvusdecimus
+Meselemias	Meselemiae	N	1	1	C	N	C	Meselemi,Meselemi	Meshelemiah, a Korahite gatekeeper	
+Gersonni	indecl.	N	0	0		UNIQUE	C	-	Gershonite, descendant of Gershon	
+Jehieli	indecl.	N	0	0		UNIQUE	C	-	Jehieli, a Gershonite Levite	
+Isaarita	Isaaritae	N	1	1	C	N	C	Isaarit,Isaarit	Izharite, descendant of Izhar	
+Hebronita	Hebronitae	N	1	1	C	N	C	Hebronit,Hebronit	Hebronite, descendant of Hebron	
+Holdai	indecl.	N	0	0		UNIQUE	C	-	Heldai, a Netophathite warrior	
+Gothoniel	indecl.	N	0	0		UNIQUE	C	-	Othniel, ancestor of Heldai	
+Saphatias	Saphatiae	N	1	1	C	N	C	Saphati,Saphati	Shephatiah, prince of Simeon	
+Meronathites	Meronathitae	N	1	1	C	N	C	Meronathit,Meronathit	Meronothite, inhabitant of Meronoth	
 Josabeth	indecl.	N	0	0		UNIQUE	C	-	Jehoshabeath, daughter of King Jehoram	
+Benennom	indecl.	N	0	0		UNIQUE	C	-	Ben-hinnom, valley near Jerusalem	
+Mosollamoth	indecl.	N	0	0		UNIQUE	C	-	Meshillemoth, father of Berechiah	
+Eliakim	indecl.	N	0	0		UNIQUE	C	-	Eliakim, brother of Jehoahaz	
+Netupha	indecl.	N	0	0		UNIQUE	C	-	Netophah, a town of Judah	
+Cephira	indecl.	N	0	0		UNIQUE	C	-	Chephirah, a town of Benjamin	
+Senaa	indecl.	N	0	0		UNIQUE	C	-	Senaah, a place in Benjamin	
+Sobai	indecl.	N	0	0		UNIQUE	C	-	Sobai, ancestor of temple gatekeepers	
+Hasupha	indecl.	N	0	0		UNIQUE	C	-	Hasupha, ancestor of temple servants	
+Ceros	indecl.	N	0	0		UNIQUE	C	-	Keros, ancestor of temple servants	
+Siaa	indecl.	N	0	0		UNIQUE	C	-	Siaa, ancestor of temple servants	
+Phadon	indecl.	N	0	0		UNIQUE	C	-	Padon, ancestor of temple servants	
+Lebana	indecl.	N	0	0		UNIQUE	C	-	Lebana, ancestor of temple servants	
+Hagaba	indecl.	N	0	0		UNIQUE	C	-	Hagaba, ancestor of temple servants	
+Gaher	indecl.	N	0	0		UNIQUE	C	-	Gahar, ancestor of temple servants	
+Raaia	indecl.	N	0	0		UNIQUE	C	-	Reaiah, ancestor of temple servants	
+Munim	indecl.	N	0	0		UNIQUE	C	-	Meunim, a group of temple servants	
+Bacbuc	indecl.	N	0	0		UNIQUE	C	-	Bakbuk, ancestor of temple servants	
+Hacupha	indecl.	N	0	0		UNIQUE	C	-	Hakupha, ancestor of temple servants	
+Harhur	indecl.	N	0	0		UNIQUE	C	-	Harhur, ancestor of temple servants	
+Mahida	indecl.	N	0	0		UNIQUE	C	-	Mahida, ancestor of temple servants	
+Harsa	indecl.	N	0	0		UNIQUE	C	-	Harsha, ancestor of temple servants	
+Bercos	indecl.	N	0	0		UNIQUE	C	-	Barkos, ancestor of temple servants	
+Nasia	indecl.	N	0	0		UNIQUE	C	-	Neziah, ancestor of temple servants	
+Hatipha	indecl.	N	0	0		UNIQUE	C	-	Hatipha, ancestor of temple servants	
+Sophereth	indecl.	N	0	0		UNIQUE	C	-	Sophereth, ancestor of Solomon's servants	
+Geddel	indecl.	N	0	0		UNIQUE	C	-	Giddel, ancestor of Solomon's servants	
+Hatil	indecl.	N	0	0		UNIQUE	C	-	Hatil, ancestor of Solomon's servants	
+Phochereth	indecl.	N	0	0		UNIQUE	C	-	Pokereth, ancestor of Solomon's servants	
+Thelharsa	indecl.	N	0	0		UNIQUE	C	-	Tel-harsha, a place in Babylonia	
+Ælamita	Ælamitae	N	1	1	C	N	C	Ælamit,Ælamit	Elamite, inhabitant of Elam	
+Zebedia	indecl.	N	0	0		UNIQUE	C	-	Zebadiah, a returning exile	
 Obedia	indecl.	N	0	0		UNIQUE	C	-	Obadiah, a returning exile	
+Eddo	indecl.	N	0	0		UNIQUE	C	-	Iddo, a chief in Casiphia	
+Chasphia	Chasphiae	N	1	1	C	N	C	Chasphi,Chasphi	Casiphia, a place in Babylonia	
+Sarabias	Sarabiae	N	1	1	C	N	C	Sarabi,Sarabi	Sherebiah, a Levite	
+Edna	indecl.	N	0	0		UNIQUE	C	-	Edna, a returning exile	
+Herem	indecl.	N	0	0		UNIQUE	C	-	Harim, ancestor of a priestly family	
+Mathatha	indecl.	N	0	0		UNIQUE	C	-	Mattathah, a returning exile	
+Marimuth	indecl.	N	0	0		UNIQUE	C	-	Meremoth, a priest	
+Amaria	indecl.	N	0	0		UNIQUE	C	-	Amariah, a priest	
+Mesezebel	indecl.	N	0	0		UNIQUE	C	-	Meshezabel, ancestor of Meshullam	
+Thecuenus	Thecueni	N	2	1	M	N	C	Thecuen,Thecuen	Tekoite, inhabitant of Tekoa	
+Alohes	indecl.	N	0	0		UNIQUE	C	-	Hallohesh, father of Shallum	
+Hanun	indecl.	N	0	0		UNIQUE	C	-	Hanun, rebuilder of the Valley Gate	
+Cholhoza	indecl.	N	0	0		UNIQUE	C	-	Col-hozeh, father of Shallum	
+Semaias	Semaiae	N	1	1	C	N	C	Semai,Semai	Shemaiah, son of Delaiah	
+Begoai	indecl.	N	0	0		UNIQUE	C	-	Bigvai, a returning exile	
+Phahathmoab	indecl.	N	0	0		UNIQUE	C	-	Pahath-moab, ancestor of a returning family	
+Hareph	indecl.	N	0	0		UNIQUE	C	-	Hariph, ancestor of a returning family	
+Harem	indecl.	N	0	0		UNIQUE	C	-	Harim, ancestor of a returning family	
 Sabaim	indecl.	N	0	0		UNIQUE	C	-	Sabaim, father of a returning exile	
+Celita	indecl.	N	0	0		UNIQUE	C	-	Kelita, a Levite	
+Phalaia	indecl.	N	0	0		UNIQUE	C	-	Pelaiah, a Levite	
+Sabania	indecl.	N	0	0		UNIQUE	C	-	Shebaniah, a Levite	
+Sebenia	indecl.	N	0	0		UNIQUE	C	-	Shebaniah, a Levite	
+Isaia	Isaiae	N	1	1	C	N	C	Isai,Isai	Isaiah, ancestor of a Benjamite	
+Joarib	indecl.	N	0	0		UNIQUE	C	-	Joiarib, a priest	
+Amoc	indecl.	N	0	0		UNIQUE	C	-	Amok, a priest	
+Jeddoa	Jeddoae	N	1	1	C	N	C	Jeddo,Jeddo	Jaddua, a high priest	
+fundibularius	-i	N	2	5	M	N	C	fundibulari,fundibulari	slinger	fundibulārius
+Harbona	-ae	N	1	1	C	N	C	Harbon,Harbon	Harbona, eunuch of Ahasuerus	
+Bagatha	Bagathae	N	1	1	C	N	C	Bagath,Bagath	Bagatha, eunuch of Ahasuerus	
+Bagathan	indecl.	N	0	0		UNIQUE	C	-	Bigthan, eunuch of Ahasuerus	
+Thares	indecl.	N	0	0		UNIQUE	C	-	Teresh, eunuch of Ahasuerus	
+Agagita	-ae	N	1	1	C	N	C	Agagit,Agagit	Agagite, descendant of Agag	
+squallens	squallens, squallens	ADJ	0	0		UNIQUE	C	-	filthy, squalid	squallēns
+Barachel	indecl.	N	0	0		UNIQUE	C	-	Barachel, father of Elihu	
+Buzites	Buzitae	N	1	1	C	N	C	Buzit,Buzit	Buzite, of the family of Buz	
+hæredito	hæreditare, hæreditavi, hæreditatus	V	0	0		UNIQUE	C	-	to inherit	hæreditō
+Ezrahita	Ezrahitae	N	1	1	C	N	C	Ezrahit,Ezrahit	Ezrahite	
+effloreo	efflorere, efflorui	V	0	0		UNIQUE	C	-	to blossom forth	efflōreō
+perstillans	perstillans, perstillans	ADJ	0	0		UNIQUE	C	-	leaking, dripping	perstillāns
+murenula	-ae	N	1	1	C	N	C	murenul,murenul	small necklace, chain	mūrēnula
+perlinio	perlinire, perlinivi, perlinitus	V	0	0		UNIQUE	C	-	to smear over	perliniō
+redditio	-onis	N	0	0		UNIQUE	C	-	giving back, return	
+Laisa	Laisae	N	1	1	C	N	C	Lais,Lais	Laishah, town in Benjamin	
+Philisthæa	-ae	N	1	1	C	N	C	Philisthæ,Philisthæ	Philistia, land of the Philistines	
+medullatus	medullata, medullatum	ADJ	0	0		UNIQUE	C	-	full of marrow, rich	medullātus
+eradicatio	-onis	N	0	0		UNIQUE	C	-	uprooting, destruction	ērādīcātio
+somniator	-oris	N	0	0		UNIQUE	C	-	dreamer	somniātor
+Dalaias	-ae	N	1	1	C	N	C	Dalai,Dalai	Delaiah, son of Shemaiah	
+Gamarias	-ae	N	1	1	C	N	C	Gamari,Gamari	Gemariah, son of Shaphan	
+Elisama	-ae	N	1	1	C	N	C	Elisam,Elisam	Elishama, scribe	
+Jerias	-ae	N	1	1	C	N	C	Jeri,Jeri	Irijah, son of Shelemiah	
 Osaias	-ae	N	1	1	C	N	C	Osai,Osai	Hoshaiah, father of Jezaniah	
+Lydius	-i	N	2	5	M	N	C	Lydi,Lydi	Lydian	
+Cethæa	-ae	N	1	1	C	N	C	Cethæ,Cethæ	Hittite woman	
+Oolla	-ae	N	1	1	C	N	C	Ooll,Ooll	Oholah, symbolic name for Samaria	
 Syene	-es	N	0	0		UNIQUE	C	-	Syene, city of Egypt	Syēnē
+Auran	indecl.	N	0	0		UNIQUE	C	-	Hauran, a region east of the Jordan	
+Malasar	indecl.	N	0	0		UNIQUE	C	-	steward appointed over Daniel and his companions	
+superlaudabilis	superlaudabilis, superlaudabile	ADJ	0	0		UNIQUE	C	-	praiseworthy above all	superlaudābilis
+Thecel	indecl.	N	0	0		UNIQUE	C	-	Thekel, a word written on the wall	
+Ulai	indecl.	N	0	0		UNIQUE	C	-	Ulai, a river at Susa	
+Maozim	indecl.	N	0	0		UNIQUE	C	-	god of fortresses	
+Josephus	Josephi	N	2	1	M	N	C	Joseph,Joseph	Joseph, son of Zacharias	Iōsēphus
+Galaaditis	Galaaditidis	N	3	1	C	N	C	Galaaditis,Galaaditid	Gileaditis, the region of Gilead	
 Mageth	indecl.	N	0	0		UNIQUE	C	-	Mageth, a fortified town	
+Bethzacharam	indecl.	N	0	0		UNIQUE	C	-	Bethzacharam, a place near Jerusalem	
+Bethsura	Bethsurae	N	1	1	C	N	C	Bethsur,Bethsur	Bethsura, a fortress in Judea	
+Assidæi	-orum	N	0	0		UNIQUE	C	-	Hasideans, pious Jews	
+Jambri	indecl.	N	0	0		UNIQUE	C	-	Jambri, a family of Madaba	
+Madaba	Madabae	N	1	1	C	N	C	Madab,Madab	Medeba, a town in Moab	
+Bethbessen	indecl.	N	0	0		UNIQUE	C	-	Bethbessen, a place in the desert	
+Lasthenes	Lasthenis	N	3	1	C	N	C	Lasthenes,Lasthen	Lasthenes, a royal official under Demetrius	Lasthenēs
+Genesar	indecl.	N	0	0		UNIQUE	C	-	Genesar, the lake of Galilee	
+Spartiata	Spartiatae	N	1	1	C	N	C	Spartiat,Spartiat	Spartan, inhabitant of Sparta	
+Numenius	Numenii	N	2	5	M	N	C	Numeni,Numeni	Numenius, son of Antiochus	
 Ptolemenses	-ium	N	0	0		UNIQUE	C	-	Ptolemaeans, people of Ptolemais	Ptolemēnses
+Gnidus	Gnidi	N	2	1	M	N	C	Gnid,Gnid	Cnidus, a city of Caria	
+Athenobius	-i	N	2	5	M	N	C	Athenobi,Athenobi	Athenobius, a friend of the king	
+Cendebæus	Cendebæi	N	2	1	M	N	C	Cendebæ,Cendebæ	Cendebaeus, a Syrian commander	
+Abobus	Abobi	N	2	1	M	N	C	Abob,Abob	Abobus, father of Ptolemy	
+agredior	agredi, agressus sum	V	0	0		UNIQUE	C	-	to approach, attack, undertake	
+Ammanitem	-itis	N	0	0		UNIQUE	C	-	Ammanitis, the region of Ammon	
+Sostratus	-i	N	2	1	M	N	C	Sostrat,Sostrat	Sostratus, commander of the citadel	
+Dositheus	-i	N	2	1	M	N	C	Dosithe,Dosithe	Dositheus, a Jewish commander	
+Sosipater	Sosipatri	N	0	0		UNIQUE	C	-	Sosipater, a Jewish commander	
+Carnion	-i	N	0	0		UNIQUE	C	-	Carnion, a fortress	
+Josophat	indecl.	N	0	0		UNIQUE	C	-	Jehoshaphat, king of Judah	
+Azor	indecl.	N	0	0		UNIQUE	C	-	Azor, ancestor of Jesus	
+Achim	indecl.	N	0	0		UNIQUE	C	-	Achim, ancestor of Jesus	
+Eliud	indecl.	N	0	0		UNIQUE	C	-	Eliud, ancestor of Jesus	
+Nephthalim	indecl.	N	0	0		UNIQUE	C	-	Naphtali, a tribe and region	
+Decapolis	Decapolis	N	3	1	C	N	C	Decapolis,Decapol	Decapolis, a region of ten cities	
+Bartholomæus	-i	N	2	1	M	N	C	Bartholomæ,Bartholomæ	Bartholomew, an apostle	
+Gomorrhæi	Gomorrhæorum	N	0	0		UNIQUE	C	-	Gomorrahites, inhabitants of Gomorrah	
+Corozain	indecl.	N	0	0		UNIQUE	C	-	Chorazin, a town in Galilee	
+Herodias	Herodiadis	N	3	1	C	N	C	Herodias,Herodiad	Herodias, wife of Herod	
+Bethphage	indecl.	N	0	0		UNIQUE	C	-	Bethphage, a village near Jerusalem	
+superscriptio	-onis	N	0	0		UNIQUE	C	-	inscription, superscription	
+Gethsemani	indecl.	N	0	0		UNIQUE	C	-	Gethsemane, a garden near Jerusalem	
+Barabbas	Barabbae	N	1	1	C	N	C	Barabb,Barabb	Barabbas, prisoner released at Passover	
+Jairus	Jairi	N	2	1	M	N	C	Jair,Jair	Jairus, ruler of the synagogue	
+Salome	Salomes	N	0	0		UNIQUE	C	-	Salome, woman at the crucifixion	
+Theophilus	Theophili	N	2	1	M	N	C	Theophil,Theophil	Theophilus, addressee of Luke's Gospel	
+Zachaeus	Zachaei	N	2	1	M	N	C	Zachae,Zachae	Zacchaeus, chief tax collector	
 Tiberias	Tiberiadis	N	3	1	C	N	C	Tiberias,Tiberiad	Tiberias, city on the Sea of Galilee	
+natatoria	natatoriae	N	1	1	C	N	C	natatori,natatori	pool, bathing place	
+tumetipse	tuimetipsius	PRON	0	0		UNIQUE	C	-	you yourself	
+Barsabas	Barsabae	N	1	1	C	N	C	Barsab,Barsab	Barsabbas, surname of Joseph Justus	
+Mathias	Mathiae	N	1	1	C	N	C	Mathi,Mathi	Matthias, apostle chosen in place of Judas	
+Lydda	Lyddae	N	1	1	C	N	C	Lydd,Lydd	Lydda, town in Palestine	
+Tabitha	Tabithae	N	1	1	C	N	C	Tabith,Tabith	Tabitha, disciple also called Dorcas	
 Agabus	Agabi	N	2	1	M	N	C	Agab,Agab	Agabus, prophet	
 Perge	Perges	N	0	0		UNIQUE	C	-	Perge, city of Pamphylia	
+Iconium	Iconii	N	2	2	N	N	C	Iconi,Iconi	Iconium, city of Lycaonia	Īconium
+Mysia	Mysiae	N	1	1	C	N	C	Mysi,Mysi	Mysia, region of Asia Minor	Mȳsia
+Aristarchus	Aristarchi	N	2	1	M	N	C	Aristarch,Aristarch	Aristarchus, companion of Paul	
+Trophimus	Trophimi	N	2	1	M	N	C	Trophim,Trophim	Trophimus, companion of Paul	
+obeditio	obeditionis	N	3	1	C	N	C	obeditio,obedition	obedience	obēditiō
+Erastus	Erasti	N	2	1	M	N	C	Erast,Erast	Erastus, city treasurer	
+Achaicus	Achaici	N	2	1	M	N	C	Achaic,Achaic	Achaicus, Christian of Corinth	
+Onesimus	Onesimi	N	2	1	M	N	C	Onesim,Onesim	Onesimus, runaway slave	Onēsimus
+Epaphras	Epaphrae	N	1	1	C	N	C	Epaphr,Epaphr	Epaphras, companion of Paul	
+Laodicenses	Laodicensium	N	0	0		UNIQUE	C	-	Laodiceans, people of Laodicea	Laodicēnses
+Onesiphorus	Onesiphori	N	2	1	M	N	C	Onesiphor,Onesiphor	Onesiphorus, Christian of Ephesus	Onēsiphorus
+Tychicus	Tychici	N	2	1	M	N	C	Tychic,Tychic	Tychicus, companion of Paul	
+superscribo	superscribere, superscripsi, superscriptus	V	0	0		UNIQUE	C	-	write above, inscribe	superscrībō
+Philadelphia	Philadelphiae	N	1	1	C	N	C	Philadelphi,Philadelphi	Philadelphia, city of Asia Minor	Philadelphīa
+Nicolaitae	Nicolaitarum	N	0	0		UNIQUE	C	-	Nicolaitans, sect at Pergamum	

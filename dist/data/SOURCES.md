@@ -4,7 +4,7 @@ The code of Forma, the exercises, the translations, the grammar notes and the wo
 
 | Files | Source | Terms |
 | --- | --- | --- |
-| `dictionary.txt`, `grammar.json` | [Whitaker's Words](https://github.com/mk270/whitakers-words), by William Whitaker (1936–2010), converted by `tools/build-dictionary.mjs`; a few missing words added | Free for any use, with the notice below |
+| `dictionary.txt`, `grammar.json` | [Whitaker's Words](https://github.com/mk270/whitakers-words), by William Whitaker (1936–2010), converted by `tools/build-dictionary.mjs`; about 4,000 names and rare words added for this project (drafted with DeepSeek, reviewed with Codex) | Free for any use, with the notice below |
 | `ls/` and the vowel lengths in `dictionary.txt` | Lewis & Short, *A Latin Dictionary* (1879), digitised by the [Perseus Digital Library](https://www.perseus.tufts.edu/), in the [JSON edition](https://github.com/IohannesArnold/lewis-short-json); shortened and split by `tools/build-lewis-short.mjs` | Creative Commons [Attribution-ShareAlike](https://creativecommons.org/licenses/by-sa/4.0/), as Perseus states for its texts. The converted files here are under the same licence. Text provided by Perseus Digital Library, with funding from The National Endowment for the Humanities |
 | `ety/` | Word origins from [English Wiktionary](https://en.wiktionary.org/) contributors, through [kaikki.org](https://kaikki.org/dictionary/Latin/); shortened by `tools/build-etymology.mjs` | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `texts/principia-*` | Newton, *Principia* (1687), transcribed for [Project Gutenberg](https://www.gutenberg.org/ebooks/28233); tables and figures left out | Public domain in the USA and wherever the author’s copyright has ended |

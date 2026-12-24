@@ -1,0 +1,466 @@
+[
+ {
+  "sentence": "Mīlitēs, ___ hostēs appropinquārent, portās clausērunt.",
+  "answer": "cum",
+  "options": [
+   "cum",
+   "postquam",
+   "quamquam",
+   "simulac"
+  ],
+  "mood": "subj",
+  "type": "cum temporal",
+  "zh": "当敌人逼近时，士兵们关上了城门。",
+  "en": "When the enemy were approaching, the soldiers closed the gates.",
+  "why_zh": "叙事性 cum 从句用未完成时虚拟式 appropinquārent，表示与过去主句动作同时发生的背景动作。其余三个连词在这里引述事实时都要求陈述式。",
+  "why_en": "Narrative cum takes the imperfect subjunctive appropinquārent for a background action simultaneous with the past main action. The other three conjunctions require the indicative for factual clauses here."
+ },
+ {
+  "sentence": "___ Caesar in Galliam vēnit, multī populī sē dedidērunt.",
+  "answer": "Postquam",
+  "options": [
+   "Dummodo",
+   "Postquam",
+   "Quīn",
+   "Quamvīs"
+  ],
+  "mood": "ind",
+  "type": "temporal",
+  "zh": "凯撒到达高卢之后，许多部族投降了。",
+  "en": "After Caesar arrived in Gaul, many peoples surrendered.",
+  "why_zh": "postquam 引导时间从句，用完成时陈述式 vēnit 表示先发生的事件。dummodo 和让步连词 quamvīs 要求虚拟式，quīn 在这里既缺少合适的主句结构，也不能接这个陈述式。",
+  "why_en": "Postquam takes the perfect indicative vēnit for the earlier event. Dummodo and concessive quamvīs require the subjunctive. Quīn lacks a suitable governing construction and cannot introduce this indicative subordinate clause."
+ },
+ {
+  "sentence": "Puella tam dīligenter labōrāvit ___ omnia perficeret.",
+  "answer": "ut",
+  "options": [
+   "postquam",
+   "quamquam",
+   "ut",
+   "simulac"
+  ],
+  "mood": "subj",
+  "type": "result",
+  "zh": "这个女孩工作得如此认真，以至于完成了所有事情。",
+  "en": "The girl worked so diligently that she finished everything.",
+  "why_zh": "tam 修饰副词 dīligenter，并与 ut 呼应，引出结果从句。主句为过去时，从句用未完成时虚拟式 perficeret。其余选项在这里均要求陈述式。",
+  "why_en": "Tam modifies dīligenter and pairs with ut to introduce a result clause. The imperfect subjunctive perficeret follows the past main verb. The other options require the indicative here."
+ },
+ {
+  "sentence": "Dominus servōs vocāvit ___ vīnum afferrent.",
+  "answer": "ut",
+  "options": [
+   "quamquam",
+   "simulac",
+   "postquam",
+   "ut"
+  ],
+  "mood": "subj",
+  "type": "purpose",
+  "zh": "主人叫来奴隶，让他们把酒拿来。",
+  "en": "The master called the slaves so that they would bring the wine.",
+  "why_zh": "ut 引导肯定目的从句。主句动词 vocāvit 为过去时，因此从句用未完成时虚拟式 afferrent。其余选项在这里均要求陈述式。",
+  "why_en": "Ut introduces an affirmative purpose clause. The past main verb vocāvit calls for the imperfect subjunctive afferrent in secondary sequence. The other options require the indicative here."
+ },
+ {
+  "sentence": "Timeō ___ hostēs urbem oppugnent.",
+  "answer": "nē",
+  "options": [
+   "nē",
+   "quamquam",
+   "postquam",
+   "simulac"
+  ],
+  "mood": "subj",
+  "type": "fear",
+  "zh": "我担心敌人会攻打这座城市。",
+  "en": "I fear that the enemy may attack the city.",
+  "why_zh": "表示恐惧的动词 timeō 后用 nē 引出所担心会发生的事情。主句为现在时，从句用现在时虚拟式 oppugnent。其余连词在这里均要求陈述式。",
+  "why_en": "After timeō, nē introduces the event feared to occur. The present subjunctive oppugnent follows the present main verb in primary sequence. The other conjunctions require the indicative here."
+ },
+ {
+  "sentence": "Māter fīlium monuit ___ in viā lūderet.",
+  "answer": "nē",
+  "options": [
+   "postquam",
+   "simulac",
+   "nē",
+   "quamquam"
+  ],
+  "mood": "subj",
+  "type": "negative command",
+  "zh": "母亲告诫儿子不要在街上玩耍。",
+  "en": "The mother warned her son not to play in the street.",
+  "why_zh": "monēre 后可用 nē 引导否定间接命令。monuit 为过去时，因此从句用未完成时虚拟式 lūderet。其余选项在这里均要求陈述式。",
+  "why_en": "Monēre can take a negative indirect command introduced by nē. The past tense monuit calls for the imperfect subjunctive lūderet in secondary sequence. The other options require the indicative here."
+ },
+ {
+  "sentence": "___ veniēs, tē vidēbō.",
+  "answer": "Sī",
+  "options": [
+   "Dummodo",
+   "Sī",
+   "Quamvīs",
+   "Quīn"
+  ],
+  "mood": "ind",
+  "type": "condition",
+  "zh": "如果你来，我就会见到你。",
+  "en": "If you come, I will see you.",
+  "why_zh": "sī 引导将来开放条件句，条件从句和主句均用将来时陈述式。dummodo 和让步连词 quamvīs 要求虚拟式，quīn 也不能引导这里的将来时陈述式从句。",
+  "why_en": "Sī introduces an open future condition with the future indicative in both clauses. Dummodo and concessive quamvīs require the subjunctive, and quīn cannot introduce this future indicative subordinate clause."
+ },
+ {
+  "sentence": "___ labōrābis, nihil accipiēs.",
+  "answer": "Nisi",
+  "options": [
+   "Quamvīs",
+   "Quīn",
+   "Dummodo",
+   "Nisi"
+  ],
+  "mood": "ind",
+  "type": "condition",
+  "zh": "除非你工作，否则你什么也得不到。",
+  "en": "Unless you work, you will receive nothing.",
+  "why_zh": "nisi 引导否定条件从句，与主句一起用将来时陈述式表示开放的将来条件。dummodo 和让步连词 quamvīs 要求虚拟式，quīn 不能引导这里的陈述式从句。",
+  "why_en": "Nisi introduces a negative condition. Both verbs are future indicative in this open future condition. Dummodo and concessive quamvīs require the subjunctive, and quīn cannot introduce this indicative subordinate clause."
+ },
+ {
+  "sentence": "___ mē vocāveris, statim nōn veniam.",
+  "answer": "Nisi",
+  "options": [
+   "Nisi",
+   "Quīn",
+   "Dummodo",
+   "Quamvīs"
+  ],
+  "mood": "ind",
+  "type": "condition",
+  "zh": "除非你叫我，否则我不会马上来。",
+  "en": "Unless you call me, I will not come immediately.",
+  "why_zh": "nisi 引导否定条件。vocāveris 是将来完成时陈述式，表示呼叫先于将来的到来。相应的完成时虚拟式第二人称单数为 vocāverīs。其余选项在这里不能引导将来完成时陈述式从句。",
+  "why_en": "Nisi introduces a negative condition. The future perfect indicative vocāveris places the call before the future arrival. The corresponding second-person singular perfect subjunctive is vocāverīs. The other options cannot introduce this future perfect indicative clause here."
+ },
+ {
+  "sentence": "Laetor ___ amīcus meus vēnit.",
+  "answer": "quod",
+  "options": [
+   "dummodo",
+   "quamvīs",
+   "quod",
+   "quīn"
+  ],
+  "mood": "ind",
+  "type": "causal",
+  "zh": "我很高兴，因为我的朋友来了。",
+  "en": "I am glad because my friend has come.",
+  "why_zh": "表示情感的动词 laetor 后可接 quod 从句，用完成时陈述式 vēnit 陈述说话人认定的事实。dummodo 和让步连词 quamvīs 要求虚拟式，肯定的 laetor 也不能支配 quīn 从句。",
+  "why_en": "Laetor can take a quod clause stating the factual ground for an emotion. Vēnit is perfect indicative. Dummodo and concessive quamvīs require the subjunctive, and affirmative laetor does not govern a quīn clause."
+ },
+ {
+  "sentence": "Discipulus, ___ librum lēgerat, multa didicit.",
+  "answer": "quia",
+  "options": [
+   "quīn",
+   "quia",
+   "quamvīs",
+   "dummodo"
+  ],
+  "mood": "ind",
+  "type": "causal",
+  "zh": "这个学生因为读过那本书，学到了很多东西。",
+  "en": "Because the student had read the book, he learned many things.",
+  "why_zh": "quia 引导原因从句，用陈述式表示叙述者认可的原因。过去完成时 lēgerat 表示读书先于 didicit。其余选项均不能在这里引导这种陈述式从句。",
+  "why_en": "Quia takes the indicative for a reason endorsed by the narrator. The pluperfect lēgerat places the reading before didicit. None of the other options can introduce this indicative subordinate clause here."
+ },
+ {
+  "sentence": "___ senex erat, tamen in agrō labōrābat.",
+  "answer": "Quamquam",
+  "options": [
+   "Dummodo",
+   "Quamvīs",
+   "Quīn",
+   "Quamquam"
+  ],
+  "mood": "ind",
+  "type": "concession",
+  "zh": "虽然他年纪大了，但仍在田里劳作。",
+  "en": "Although he was an old man, he still worked in the field.",
+  "why_zh": "quamquam 在古典散文中通常用陈述式引出事实性让步，并与主句的 tamen 呼应。这里的 erat 是未完成时陈述式。让步连词 quamvīs 和条件连词 dummodo 要求虚拟式，quīn 也不能引导这里的陈述式从句。",
+  "why_en": "In classical prose, quamquam normally introduces a factual concession with the indicative and can pair with tamen. Erat is imperfect indicative. Concessive quamvīs and conditional dummodo require the subjunctive, and quīn cannot introduce this indicative subordinate clause."
+ },
+ {
+  "sentence": "___ pater labōrat, māter cēnat.",
+  "answer": "Dum",
+  "options": [
+   "Dum",
+   "Quīn",
+   "Dummodo",
+   "Quamvīs"
+  ],
+  "mood": "ind",
+  "type": "temporal",
+  "zh": "父亲工作的时候，母亲正在吃晚饭。",
+  "en": "While the father is working, the mother is dining.",
+  "why_zh": "dum 表示“当……时”，用现在时陈述式 labōrat 表示与主句同时进行的动作。dummodo 和让步连词 quamvīs 要求虚拟式，quīn 不能引导这里的陈述式从句。",
+  "why_en": "Dum meaning 'while' takes the present indicative labōrat for an action in progress alongside the main action. Dummodo and concessive quamvīs require the subjunctive, and quīn cannot introduce this indicative subordinate clause."
+ },
+ {
+  "sentence": "___ in urbe habitābat, multōs amīcōs habēbat.",
+  "answer": "Dum",
+  "options": [
+   "Quamvīs",
+   "Dummodo",
+   "Dum",
+   "Quīn"
+  ],
+  "mood": "ind",
+  "type": "temporal",
+  "zh": "他住在城里的那段时间有很多朋友。",
+  "en": "As long as he lived in the city, he had many friends.",
+  "why_zh": "dum 表示“在……的整个期间”时，两个持续时间相同的过去状态都可以用未完成时陈述式。其余选项在这里不能引导陈述式从句。",
+  "why_en": "When dum means 'throughout the time that', two past states of equal duration can both take the imperfect indicative. The other options cannot introduce an indicative subordinate clause here."
+ },
+ {
+  "sentence": "___ rēx mortuus est, fīlius statim rēgnum accēpit.",
+  "answer": "Ubi",
+  "options": [
+   "Quīn",
+   "Ubi",
+   "Quamvīs",
+   "Dummodo"
+  ],
+  "mood": "ind",
+  "type": "temporal",
+  "zh": "国王一去世，儿子就立即继承了王位。",
+  "en": "As soon as the king died, his son assumed the kingship.",
+  "why_zh": "时间连词 ubi 可接完成时陈述式，主句中的 statim 表明后一事件紧接着发生。mortuus est 是异相动词 morī 的完成时陈述式。其余选项在这里均不能接该语气。",
+  "why_en": "Temporal ubi can take the perfect indicative, with statim marking the immediate succession of events. Mortuus est is the perfect indicative of the deponent verb morī. The other options cannot take this mood here."
+ },
+ {
+  "sentence": "___ abeāmus, paulum exspectā.",
+  "answer": "Priusquam",
+  "options": [
+   "Quamquam",
+   "Simulac",
+   "Postquam",
+   "Priusquam"
+  ],
+  "mood": "subj",
+  "type": "temporal",
+  "zh": "在我们离开之前，请稍等一会儿。",
+  "en": "Wait a little before we leave.",
+  "why_zh": "priusquam 引出尚未发生、正在预期的动作，因此可用现在时虚拟式 abeāmus。主句为现在时命令式 exspectā。其余连词在这里均要求陈述式。",
+  "why_en": "Priusquam can take the present subjunctive abeāmus for an anticipated event that has yet to occur. The main verb exspectā is a present imperative. The other conjunctions require the indicative here."
+ },
+ {
+  "sentence": "___ cēnāmus, manūs lavāmus.",
+  "answer": "Priusquam",
+  "options": [
+   "Priusquam",
+   "Dummodo",
+   "Quīn",
+   "Quamvīs"
+  ],
+  "mood": "ind",
+  "type": "temporal",
+  "zh": "我们吃晚饭前洗手。",
+  "en": "We wash our hands before we dine.",
+  "why_zh": "priusquam 引出习惯性发生的事实时可用现在时陈述式 cēnāmus。dummodo 和让步连词 quamvīs 要求虚拟式，quīn 不能引导这里的陈述式从句。",
+  "why_en": "Priusquam can take the present indicative cēnāmus when describing a habitual sequence of events. Dummodo and concessive quamvīs require the subjunctive, and quīn cannot introduce this indicative subordinate clause."
+ },
+ {
+  "sentence": "Vir ___ in hortō sedet est medicus.",
+  "answer": "quī",
+  "options": [
+   "quem",
+   "quae",
+   "quī",
+   "quōs"
+  ],
+  "mood": "ind",
+  "type": "relative",
+  "zh": "坐在花园里的那个男人是医生。",
+  "en": "The man who is sitting in the garden is a doctor.",
+  "why_zh": "先行词 vir 是阳性单数，关系代词在从句中作 sedet 的主语，因此用阳性单数主格 quī。quem 和 quōs 是宾格，quae 与先行词的性不一致。",
+  "why_en": "The antecedent vir is masculine singular, and the relative pronoun is the subject of sedet. This requires masculine singular nominative quī. Quem and quōs are accusative, while quae lacks the required gender."
+ },
+ {
+  "sentence": "Fēmina ___ vīdistī est soror mea.",
+  "answer": "quam",
+  "options": [
+   "quem",
+   "quam",
+   "quōs",
+   "quās"
+  ],
+  "mood": "ind",
+  "type": "relative",
+  "zh": "你看见的那个女人是我的姐妹。",
+  "en": "The woman whom you saw is my sister.",
+  "why_zh": "关系代词作 vīdistī 的直接宾语，须用宾格，并与先行词 fēmina 的阴性单数一致。只有 quam 同时满足这些要求。",
+  "why_en": "The relative pronoun is the direct object of vīdistī and must be accusative. It must also agree with fēmina in feminine gender and singular number. Only quam meets all three requirements."
+ },
+ {
+  "sentence": "Puer ___ librum dedī laetus erat.",
+  "answer": "cui",
+  "options": [
+   "quem",
+   "quās",
+   "quōs",
+   "cui"
+  ],
+  "mood": "ind",
+  "type": "relative",
+  "zh": "我送书给的那个男孩很高兴。",
+  "en": "The boy to whom I gave the book was happy.",
+  "why_zh": "dedī 的直接宾语是宾格 librum，接受者用与格。先行词 puer 是单数，因此关系代词用单数与格 cui。其余选项都是宾格。",
+  "why_en": "Librum is the accusative direct object of dedī, and the recipient takes the dative. The singular antecedent puer therefore requires singular dative cui. All the other options are accusative."
+ },
+ {
+  "sentence": "Urbs ___ mūrī altī sunt pulchra est.",
+  "answer": "cuius",
+  "options": [
+   "cuius",
+   "quārum",
+   "quōrum",
+   "quem"
+  ],
+  "mood": "ind",
+  "type": "relative",
+  "zh": "那座城墙很高的城市很美。",
+  "en": "The city whose walls are high is beautiful.",
+  "why_zh": "关系代词修饰 mūrī，表示城墙所属的城市，因此用属格。先行词 urbs 是单数，故用 cuius。quārum 和 quōrum 是复数属格，quem 是阳性单数宾格。",
+  "why_en": "The relative pronoun modifies mūrī as a possessive genitive. Its antecedent urbs is singular, so cuius is required. Quārum and quōrum are plural genitives, and quem is masculine singular accusative."
+ },
+ {
+  "sentence": "Gladius ___ mīles pugnābat erat novus.",
+  "answer": "quō",
+  "options": [
+   "quem",
+   "quās",
+   "quō",
+   "quōs"
+  ],
+  "mood": "ind",
+  "type": "relative",
+  "zh": "士兵用来战斗的那把剑是新的。",
+  "en": "The sword with which the soldier was fighting was new.",
+  "why_zh": "主句主语 gladius 用主格。关系代词在从句中表示战斗所用的工具，须用工具夺格，并与 gladius 的阳性单数一致，因此选 quō。其余选项都是宾格。",
+  "why_en": "Gladius is nominative as the main subject. Within the relative clause, the sword is the instrument of fighting, requiring the masculine singular ablative quō. All the other options are accusative."
+ },
+ {
+  "sentence": "Rogō ___ frāter tuus domī sit.",
+  "answer": "num",
+  "options": [
+   "postquam",
+   "num",
+   "quamquam",
+   "simulac"
+  ],
+  "mood": "subj",
+  "type": "indirect question",
+  "zh": "我问你的兄弟是否在家。",
+  "en": "I ask whether your brother is at home.",
+  "why_zh": "num 在 rogō 后引导间接是非问句。间接问句用虚拟式，sit 为现在时虚拟式，表示与询问同时的状态。其余三个连词在这里均要求陈述式。",
+  "why_en": "Num introduces an indirect yes-or-no question after rogō. Indirect questions take the subjunctive, and present sit expresses a state simultaneous with the asking. The other three conjunctions require the indicative here."
+ },
+ {
+  "sentence": "Nesciō ___ pater advēnerit.",
+  "answer": "num",
+  "options": [
+   "quamquam",
+   "postquam",
+   "simulac",
+   "num"
+  ],
+  "mood": "subj",
+  "type": "indirect question",
+  "zh": "我不知道父亲是否已经到了。",
+  "en": "I do not know whether my father has arrived.",
+  "why_zh": "num 引导间接是非问句，须用虚拟式。主句 nesciō 为现在时，完成时虚拟式 advēnerit 表示到达先于现在的认知状态。其余选项不能在这里引导这种间接问句。",
+  "why_en": "Num introduces an indirect yes-or-no question, which requires the subjunctive. With present nesciō, the perfect subjunctive advēnerit expresses prior arrival. The other options cannot introduce this indirect question."
+ },
+ {
+  "sentence": "Nōn dubitō ___ puer vērum dīxerit.",
+  "answer": "quīn",
+  "options": [
+   "quīn",
+   "simulac",
+   "quamquam",
+   "postquam"
+  ],
+  "mood": "subj",
+  "type": "doubt",
+  "zh": "我毫不怀疑这个男孩说了真话。",
+  "en": "I do not doubt that the boy has told the truth.",
+  "why_zh": "否定的怀疑表达 nōn dubitō 可支配 quīn 加虚拟式的内容从句。完成时虚拟式 dīxerit 表示说话先于现在的判断。其余连词不能引出 nōn dubitō 所支配的内容从句。",
+  "why_en": "The negative expression of doubt nōn dubitō can govern a content clause introduced by quīn with the subjunctive. Perfect subjunctive dīxerit marks an action prior to the present judgment. The other conjunctions cannot introduce the content clause governed by nōn dubitō."
+ },
+ {
+  "sentence": "Rogō ___ māne an vespere veniat.",
+  "answer": "utrum",
+  "options": [
+   "quamquam",
+   "postquam",
+   "utrum",
+   "simulac"
+  ],
+  "mood": "subj",
+  "type": "indirect question",
+  "zh": "我问他是早上来还是晚上来。",
+  "en": "I ask whether he is coming in the morning or in the evening.",
+  "why_zh": "utrum 引出第一个选项 māne，an 引出第二个选项 vespere。整个选择问句受 rogō 支配，因此动词用现在时虚拟式 veniat。其余选项不能与 an 构成这种选择问句。",
+  "why_en": "Utrum introduces the first alternative māne, and an introduces the second, vespere. The alternative question is indirect after rogō, so its verb is present subjunctive veniat. The other options cannot form this alternative question with an."
+ },
+ {
+  "sentence": "___ pluit, domī manēmus.",
+  "answer": "Cum",
+  "options": [
+   "Dummodo",
+   "Cum",
+   "Quīn",
+   "Quamvīs"
+  ],
+  "mood": "ind",
+  "type": "cum temporal",
+  "zh": "每逢下雨，我们就待在家里。",
+  "en": "Whenever it rains, we stay at home.",
+  "why_zh": "时间连词 cum 表示反复发生的情况时可用陈述式。这里的 pluit 和 manēmus 都是现在时陈述式。dummodo 和让步连词 quamvīs 要求虚拟式，quīn 不能引导这里的陈述式从句。",
+  "why_en": "Temporal cum can take the indicative for recurring circumstances. Both pluit and manēmus are present indicative here. Dummodo and concessive quamvīs require the subjunctive, and quīn cannot introduce this indicative subordinate clause."
+ },
+ {
+  "sentence": "___ aeger esset, tamen ad scholam vēnit.",
+  "answer": "Cum",
+  "options": [
+   "Postquam",
+   "Quamquam",
+   "Simulac",
+   "Cum"
+  ],
+  "mood": "subj",
+  "type": "cum concessive",
+  "zh": "虽然他病了，但还是来上学了。",
+  "en": "Although he was ill, he nevertheless came to school.",
+  "why_zh": "让步连词 cum 要求虚拟式，并常与主句的 tamen 呼应。未完成时虚拟式 esset 表示与过去主句动作同时的状态。quamquam 在古典散文中通常接陈述式，另两个时间连词在这里也要求陈述式。",
+  "why_en": "Concessive cum requires the subjunctive and often pairs with tamen. The imperfect subjunctive esset describes a state simultaneous with the past main action. Quamquam normally takes the indicative in classical prose, as do the two temporal alternatives here."
+ },
+ {
+  "sentence": "Mīlitēs ___ urbem cēpērunt fortēs erant.",
+  "answer": "quī",
+  "options": [
+   "quī",
+   "quem",
+   "quās",
+   "quam"
+  ],
+  "mood": "ind",
+  "type": "relative",
+  "zh": "攻下那座城市的士兵们很勇敢。",
+  "en": "The soldiers who captured the city were brave.",
+  "why_zh": "先行词 mīlitēs 是阳性复数。关系代词作 cēpērunt 的主语，须用阳性复数主格 quī。urbem 已是直接宾语，其余选项均为宾格，且不符合先行词的性或数。",
+  "why_en": "The antecedent mīlitēs is masculine plural. As the subject of cēpērunt, the relative pronoun must be masculine plural nominative quī. Ur­bem is already the direct object. The other options are accusative and also disagree with the antecedent in gender or number."
+ }
+]

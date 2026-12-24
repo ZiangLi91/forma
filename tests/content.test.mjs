@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { QUESTIONS, QUESTION_MAP, present, explain, solution, grade } from "../dist/js/exercises.js";
 import { READINGS } from "../dist/js/readings.js";
-import { createAnalyzer, unpackDictionary, tokenize } from "../dist/js/analyze.js";
+import { createAnalyzer, unpackDictionary, tokenize, etyChunk } from "../dist/js/analyze.js";
 import { sentences, pages } from "../dist/js/text.js";
 import { ipa, syllables } from "../dist/js/pronounce.js";
 import { NOTES } from "../dist/js/notes.js";
@@ -80,4 +80,15 @@ test("pronunciation", () => {
   assert.deepEqual(syllables("puella"), ["pu", "el", "la"]);
   assert.match(ipa("Caesar", "classical"), /^\[ˈkae/);
   assert.match(ipa("caelum", "church"), /tʃ/);
+});
+test("Chinese glosses and word origins belong to dictionary words", () => {
+  const known = new Set(data("dictionary.txt").split("\n").map((l) => l.split("\t")).map((r) => `${r[0]}|${r[2]}`));
+  const rows = data("zh.tsv").trim().split("\n").slice(1).map((l) => l.split("\t")).filter((r) => r[0]);
+  assert.ok(rows.length > 2000);
+  assert.deepEqual(rows.filter((r) => r.length !== 3 || !known.has(`${r[0]}|${r[1]}`) || !/[\u3400-\u9fff]/.test(r[2])), []);
+  for (const f of readdirSync(new URL("../dist/data/ety/", import.meta.url)))
+    for (const key of Object.keys(JSON.parse(data(`ety/${f}`)))) {
+      assert.equal(`${etyChunk(key.split("|")[0])}.json`, f);
+      assert.ok(known.has(key), key);
+    }
 });

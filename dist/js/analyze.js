@@ -304,3 +304,11 @@ export function unpackDictionary(text, grammar) {
   });
   return { entries, inflections: grammar.inflections, uniques: grammar.uniques };
 }
+
+/** Which file under data/ety/ holds a headword. */
+export const ETY_CHUNKS = 48;
+export function etyChunk(lemma) {
+  let h = 0;
+  for (const c of lemma) h = (h * 31 + c.charCodeAt(0)) % 1000003;
+  return h % ETY_CHUNKS;
+}

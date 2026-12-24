@@ -170,9 +170,11 @@ kbd { font: 13px var(--sans); color: var(--muted); border: 1px solid var(--line)
 .root h4, .panel h4 { font-size: 13px; color: var(--muted); font-weight: 600; }
 .root p { margin-bottom: 5px; }
 .kin { display: flex; flex-wrap: wrap; gap: 2px 14px; }
-.ls { margin-top: 8px; font-size: 14px; }
-.ls ol { padding-left: 20px; }
-.ls li { margin: 4px 0; }
+.more { margin-top: 8px; font-size: 14px; }
+.relatives > div { display: grid; grid-template-columns: 110px 1fr; gap: 8px; }
+.relatives dt { color: var(--muted); }
+.more ol { padding-left: 20px; }
+.more li { margin: 4px 0; }
 .panel .sentence { font-size: 21px; }
 .panel .plain, .panel .primary { min-height: 42px; padding: 0 16px; margin: 6px 6px 6px 0; font-size: 15px; }
 .translation { margin: 10px 0; font-size: 17px; }
@@ -209,7 +211,7 @@ kbd { font: 13px var(--sans); color: var(--muted); border: 1px solid var(--line)
 .file input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
 .file:focus-within { outline: 3px solid #7f9870; }
 
-@media (max-width: 1080px) {
+@media (max-width: 1240px) {
   .top { gap: 10px; padding: 10px 16px; }
   #nav a { padding: 0 9px; }
   [data-lang="both"] #nav .en { display: none; }

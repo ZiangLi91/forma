@@ -13,10 +13,12 @@ const TAG = {
   1: ["第一人称", "1st person"], 2: ["第二人称", "2nd person"], 3: ["第三人称", "3rd person"],
 };
 export const GENDER = { M: ["阳性", "m."], F: ["阴性", "f."], N: ["中性", "n."], C: ["阳或阴性", "m./f."] };
+const CASE_ORDER = ["NOM", "ACC", "GEN", "DAT", "ABL", "VOC", "LOC"];
 /** One line per distinct reading of a word form. */
 export function parseLabels(parses, entry) {
   const seen = new Set(), out = [];
-  for (const p of parses) {
+  const place = (p) => { const i = CASE_ORDER.indexOf(p.tags[0]); return i < 0 ? 0 : i; };
+  for (const p of [...parses].sort((a, b) => a.rare - b.rare || place(a) - place(b))) {
     let tags = p.tags;
     if (p.pos === "N") tags = tags.slice(0, 2); // the gender stands with the headword
     if (p.pos === "PREP") { out.push([`支配${TAG[tags[0]]?.[0] ?? ""}`, `takes the ${TAG[tags[0]]?.[1] ?? ""}`]); continue; }

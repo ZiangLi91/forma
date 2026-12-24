@@ -21,7 +21,7 @@ export default async function render(main, [query = ""], alive) {
       <input class="search" id="q" type="search" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="60" value="${query}"
         placeholder="${P("拉丁语、中文或英文", "Latin, Chinese or English")}" aria-label="${P("查词", "Look up")}" />
       <div id="results">${dict ? results(query) : html`<p class="loading">${T("正在载入词典……", "Loading the dictionary …")}</p>`}</div>
-      <p class="source">${T("词典数据：Whitaker's Words；Lewis & Short（Perseus，CC BY-SA）。", "Dictionaries: Whitaker's Words; Lewis & Short (Perseus, CC BY-SA).")}</p>`;
+      <p class="source">${T("词典数据：Whitaker's Words；Lewis & Short（Perseus，CC BY-SA）；词源来自维基词典（CC BY-SA）。", "Dictionaries: Whitaker's Words; Lewis & Short (Perseus, CC BY-SA); origins from Wiktionary (CC BY-SA).")}</p>`;
   };
   draw();
   if (matchMedia("(pointer: fine)").matches) $("#q", main).focus();

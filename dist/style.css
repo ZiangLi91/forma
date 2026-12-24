@@ -269,4 +269,4 @@ kbd { font: 13px var(--sans); color: var(--muted); border: 1px solid var(--line)
 .mine { color: var(--muted); font-size: 15px; }
 .source, .tapnote { color: var(--muted); font-size: 13px; margin-top: 12px; }
 .looked { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 8px; }
-[data-lang="en"] small.zh { display: none; }
+[data-lang="en"] small.zh, [data-lang="en"] p.zh { display: none; }

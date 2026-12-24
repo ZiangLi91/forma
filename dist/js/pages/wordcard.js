@@ -49,7 +49,8 @@ export function wordCard(printed, dict) {
     ${enclitic ? html`<p class="enclitic">${T(`带有后附词 -${enclitic}（${{ que: "和", ne: "吗", ue: "或", ve: "或", cum: "和……一起" }[enclitic] ?? ""}）`, `with the ending -${enclitic} (${{ que: "and", ne: "question", ue: "or", ve: "or", cum: "with" }[enclitic] ?? ""})`)}</p>` : ""}
     ${likely.map((g, i) => entryBlock(g.entry, dict, g.parses, i === 0))}
     ${rest.length ? html`<details><summary>${T(`其他可能（${rest.length}）`, `Other possibilities (${rest.length})`)}</summary>${rest.map((g) => entryBlock(g.entry, dict, g.parses))}</details>` : ""}
-    ${groups.length ? "" : html`<p class="none">${T("词典里没有找到，可能是人名、地名或少见的拼法。", "Not in the dictionary: perhaps a name or a rare spelling.")}</p>`}`;
+    ${groups.length ? "" : html`<p class="none">${T("词典里没有找到，可能是人名、地名或少见的拼法。", "Not in the dictionary: perhaps a name or a rare spelling.")}</p>`}
+    ${groups.length ? html`<p class="source zh">中文释义由机器起草，可能不全；拿不准时看英文。</p>` : ""}`;
 }
 /** Buttons inside any word card. Returns true when it handled the click. */
 export function cardClick(e, dict) {

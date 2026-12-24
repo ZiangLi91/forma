@@ -16,6 +16,6 @@ The code of Forma, the exercises, the translations, the grammar notes and the wo
 | `audio/` | Recordings made for this project with the [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) voice from our own phonetic transcription; `tools/record.py` | MIT |
 | `../voice/kokoro-*`, `sara.bin`, `vocab.json` | Kokoro-82M by hexgrad, int8 version from [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx), split into three files | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | `../voice/ort*` | [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) 1.31.1, Microsoft | MIT |
-| `zh.tsv` | Chinese glosses for common words, drafted with DeepSeek and checked with Codex for this project | MIT |
+| `zh.tsv` | Chinese glosses, drafted with DeepSeek for this project; the commonest 2,400 were reviewed with Codex one by one, the rest by samples | MIT |
 
 Whitaker's Words notice: “This is a free program, which means it is proper to copy it and pass it on to your friends. Consider it a developmental item for which there is no charge. However, just for form, it is Copyrighted (c). Permission is hereby freely given for any and all use of program and data. You can sell it as your own, but at least tell me.”

@@ -54,7 +54,7 @@ if (command === "status") {
   const known = new Set(entries.map((e) => `${e.lemma}|${e.pos}`));
   let n = 0;
   for (const r of readFileSync(a, "utf8").split("\n").map((l) => l.trim().split("\t"))) {
-    if (r[0] === "lemma" || !r[0]) continue;
+    if ((r[0] === "lemma" && r[1] === "pos") || (r[0] === "lemma" && r[1] === "parts") || !r[0]) continue;
     if (r.length !== 3 || !known.has(`${r[0]}|${r[1]}`) || !/[\u3400-\u9fff]/.test(r[2])) { console.log("refused:", r.join(" | ")); continue; }
     zh.set(`${r[0]}|${r[1]}`, r[2]);
     n++;
@@ -64,7 +64,7 @@ if (command === "status") {
 } else if (command === "learn") {
   const have = new Set(extra.map((r) => `${r[0]}|${r[2]}`));
   for (const r of readFileSync(a, "utf8").split("\n").map((l) => l.trim().split("\t"))) {
-    if (r[0] === "lemma" || !r[0]) continue;
+    if ((r[0] === "lemma" && r[1] === "pos") || (r[0] === "lemma" && r[1] === "parts") || !r[0]) continue;
     if (r.length !== 6 || !/^(N|V|ADJ|ADV|PRON|PREP|CONJ|INTERJ|NUM)$/.test(r[2]) || !/[\u3400-\u9fff]/.test(r[4])) { console.log("refused:", r.join(" | ")); continue; }
     const same = extra.find((x) => x[0] === r[0] && x[2] === r[2]);
     if (same) same[5] = [...new Set([...same[5].split(" "), ...r[5].split(" ")])].join(" ");

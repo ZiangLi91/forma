@@ -1,10 +1,12 @@
 // Builds the full-text library (dist/data/texts/*.json and library.json) from
-// the Latin Library corpus. Usage: node tools/build-texts.mjs <corpus folder>
+// the Latin Library corpus, and the Clementine Vulgate from open-bibles.
+// Usage: node tools/build-texts.mjs <corpus folder> <lat-clementine.usfx.xml>
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
 
 const src = process.argv[2];
-if (!src) throw new Error("Pass the path to a lat_text_latin_library checkout.");
+const vulgate = process.argv[3];
+if (!src || !vulgate) throw new Error("Pass the corpus folder and the Vulgate file.");
 const range = (a, b, f) => Array.from({ length: b - a + 1 }, (_, i) => f(a + i));
 const books = (a, b, f) => range(a, b, (n) => [f(n), `Liber ${roman(n)}`]);
 function roman(n) {
@@ -99,5 +101,28 @@ for (const [id, author, title, year, era, level, verse, parts] of WORKS) {
   });
   library.push(work);
 }
+// The Bible: one file per book, one paragraph per verse.
+const bible = {
+  id: "vulgata", author: ["Biblia Sacra", "圣经", "The Bible"],
+  title: ["Vulgata Clementina", "拉丁文圣经（克莱孟版武加大译本，全本）", "The Latin Bible (Clementine Vulgate, complete)"],
+  year: "c. AD 400 / 1592", era: "late", level: 1, verse: false, parts: [],
+};
+const plain = (x) => x.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+  .replace(/&(quot|apos);/g, "'").replace(/ ([:;?!])/g, "$1").replace(/\s+/g, " ").trim();
+const usfx = readFileSync(vulgate, "utf8");
+[...usfx.matchAll(/<book id="[^"]*">([\s\S]*?)<\/book>/g)].forEach(([, body], i) => {
+  const name = plain(body.match(/<h>(.*?)<\/h>/)[1]);
+  const paras = [];
+  for (const [, chapter, text] of body.matchAll(/<c id="(\d+)"\/>([\s\S]*?)(?=<c id=|$)/g)) {
+    paras.push(`# Caput ${chapter}`);
+    for (const [, verse, line] of text.matchAll(/<v id="([^"]+)"\/>([\s\S]*?)(?=<v id=|$)/g))
+      if (plain(line)) paras.push(`[${verse}] ${plain(line)}`);
+  }
+  const n = paras.join(" ").match(/\p{L}+/gu).length;
+  words += n;
+  writeFileSync(new URL(`texts/vulgata-${i + 1}.json`, out), JSON.stringify(paras));
+  bible.parts.push({ file: `vulgata-${i + 1}`, name, words: n });
+});
+library.push(bible);
 writeFileSync(new URL("library.json", out), JSON.stringify(library));
 console.log(`${library.length} works, ${library.reduce((n, w) => n + w.parts.length, 0)} parts, ${words} words`);

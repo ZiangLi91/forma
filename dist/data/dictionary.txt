@@ -38159,3 +38159,16 @@ vis		V	0	0		UNIQUE	C	-	be willing; wish	vīs
 vult		V	0	0		UNIQUE	C	-	be willing; wish	
 vultis		V	0	0		UNIQUE	C	-	be willing; wish	
 exspes		ADJ	0	0		UNIQUE	C	-	hopeless; (only NOM S)	
+necesse	indecl.	ADJ	0	0		UNIQUE	A	-	necessary; inevitable (necesse est: it is necessary)	
+quot	indecl.	ADJ	0	0		UNIQUE	A	-	how many; as many as	
+totidem	indecl.	ADJ	0	0		UNIQUE	A	-	just as many	
+huiusmodi		ADV	0	0		UNIQUE	A	-	of this kind (huius + modi)	
+eiusmodi		ADV	0	0		UNIQUE	A	-	of that kind (eius + modi)	
+res publica	rei publicae	N	0	0		UNIQUE	A	-	state, republic, commonwealth	
+unusquisque	unumquidque	PRON	0	0		UNIQUE	A	-	each one, every single one	ūnusquisque
+semetipse		PRON	0	0		UNIQUE	A	-	himself, herself, itself (emphatic)	
+quinetiam		ADV	0	0		UNIQUE	A	-	moreover, indeed	
+proculdubio		ADV	0	0		UNIQUE	A	-	without doubt	
+videlicet		ADV	0	0		UNIQUE	A	-	namely, that is to say	vidēlicet
+Troia	Troiae	N	0	0		UNIQUE	A	-	Troy	Trōia
+Iordanis	Iordanis	N	0	0		UNIQUE	A	-	the river Jordan	

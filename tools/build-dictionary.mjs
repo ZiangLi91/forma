@@ -167,6 +167,27 @@ for (let i = 0; i + 2 < lines.length; i += 3) {
   uniques.push([fold(lemma), id]);
 }
 
+// Common words that the source leaves to other code or spells differently.
+const EXTRA = [
+  ["necesse", "indecl.", "ADJ", "necessary; inevitable (necesse est: it is necessary)", "necesse"],
+  ["quot", "indecl.", "ADJ", "how many; as many as", "quot"],
+  ["totidem", "indecl.", "ADJ", "just as many", "totidem"],
+  ["huiusmodi", "", "ADV", "of this kind (huius + modi)", "huiusmodi huiuscemodi huiusce"],
+  ["eiusmodi", "", "ADV", "of that kind (eius + modi)", "eiusmodi eiuscemodi"],
+  ["res publica", "rei publicae", "N", "state, republic, commonwealth", "respublica reipublicae rempublicam republica"],
+  ["unusquisque", "unumquidque", "PRON", "each one, every single one", "unusquisque unaquaeque unumquodque unumquidque uniuscuiusque unicuique unumquemque unamquamque unoquoque unaquaque"],
+  ["semetipse", "", "PRON", "himself, herself, itself (emphatic)", "semet semetipsum semetipso semetipsos semetipsis semetipsam"],
+  ["quinetiam", "", "ADV", "moreover, indeed", "quinetiam"],
+  ["proculdubio", "", "ADV", "without doubt", "proculdubio"],
+  ["videlicet", "", "ADV", "namely, that is to say", "uiz"],
+  ["Troia", "Troiae", "N", "Troy", "troia troiae troiam"],
+  ["Iordanis", "Iordanis", "N", "the river Jordan", "iordanis iordanem iordane iordani"],
+];
+for (const [lemma, parts, pos, gloss, forms] of EXTRA) {
+  entries.push({ lemma, parts, pos, which: 0, vari: 0, gender: "", kind: "UNIQUE", freq: "A", st: [null], gloss });
+  for (const f of forms.split(" ")) uniques.push([fold(f), entries.length - 1]);
+}
+
 const text = entries
   .map((e) =>
     [e.lemma, e.parts, e.pos, e.which, e.vari, e.gender, e.kind, e.freq,

@@ -52,7 +52,7 @@ Turnus	Turni	N	Turnus, king of Rutuli	图尔努斯；鲁图利王	Turnus Turniqu
 Philisthini	Philisthinorum	N	Philistines	非利士人	Philisthinorum
 Jonathan	indecl.	N	Jonathan, son of Gershom	约拿单；革舜之子	Jonathan
 Abner	indecl.	N	Abner, son of Ner	押尼珥；尼珥之子	Abner
-ellipsis	ellipseos	N	ellipse	椭圆	Ellipseos Ellipsis Ellipsibus Ellipsin Ellipsim
+ellipsis	ellipseos	N	ellipse	椭圆	Ellipseos Ellipsis Ellipsibus Ellipsin Ellipsim Ellipseon
 Elias	Eliæ	N	Elijah, prophet	以利亚；先知	Elias Eliæ Elia
 pharisaeus	pharisaei	N	Pharisee	法利赛人	pharisaei pharisæorum
 quamproxime	indecl.	ADV	as nearly as possible	尽可能接近地	quamproxime
@@ -71,13 +71,13 @@ Bethlehem	indecl.	N	Bethlehem, town of Judah	伯利恒；犹大城镇	Bethlehem
 Gabaa	indecl.	N	Gibeah, town of Benjamin	基比亚；便雅悯城镇	Gabaa
 lemma	lemmatis	N	lemma, auxiliary proposition	引理；辅助命题	Lem
 Semei	indecl.	N	Shimei, son of Gershon	示每；革顺之子	Semei
-Jerosolyma	Jerosolymae；Jerosolymorum	N	Jerusalem	耶路撒冷；圣城	Jerosolymis Jerosolymam Jerosolyma
+Jerosolyma	Jerosolymae；Jerosolymorum	N	Jerusalem	耶路撒冷；圣城	Jerosolymis Jerosolymam Jerosolyma Jerosolymorum
 Zabulon	indecl.	N	Zebulun, son of Jacob	西布伦；雅各之子	Zabulon
 Roboam	indecl.	N	Rehoboam, king of Judah	罗波安；犹大王	Roboam
 Asaph	indecl.	N	Asaph, father of Joah	亚萨；约亚之父	Asaph
 Metellus	Metelli	N	Metellus, Roman tribune	梅特卢斯；罗马保民官	Metellus Metelloque Metello Metellum
 hypothesis	hypothesis	N	hypothesis	假设；前提	hypothesin hypoth
-Simeon	Simeonis	N	Simeon, son of Jacob	西缅；雅各之子	Simeon Simeonis Simeonem
+Simeon	Simeonis	N	Simeon, son of Jacob	西缅；雅各之子	Simeon Simeonis Simeonem Simeone
 Joakim	indecl.	N	Jehoiakim, king of Judah	约雅敬；犹大王	Joakim
 Sichem	indecl.	N	Shechem, place in Canaan	示剑；迦南地名	Sichem
 Aser	indecl.	N	Asher, son of Jacob	亚设；雅各之子	Aser
@@ -105,7 +105,7 @@ Eliseus	Elisei	N	Elisha, prophet	以利沙；先知	Eliseus Eliseum Elisei Elise
 vigesimus	vigesima, vigesimum	ADJ	twentieth	第二十	vigesima vigesimo vigesimum
 secundum	secundi	N	second, unit of time or angle	秒；角秒	sec
 Merari	indecl.	N	Merari, son of Levi	米拉利；利未之子	Merari
-sexcenti	sexcentae, sexcenta	NUM	six hundred	六百	sexcenti sexcentos sexcentorum sexcentas
+sexcenti	sexcentae, sexcenta	NUM	six hundred	六百	sexcenti sexcentos sexcentorum sexcentas sexcentæ
 Emath	indecl.	N	Hamath, city of Syria	哈马；叙利亚城市	Emath
 Demetrius	Demetrii	N	Demetrius of Phalerum, orator	德米特里；法勒隆的演说家	Demetrius Demetrio Demetrii Demetrium
 Saturnia	Saturniae	N	Saturnia, Juno	萨图尔尼亚；朱诺	Saturnia
@@ -123,9 +123,9 @@ Cornelius	Cornelii	N	Cornelius (Roman name)	科尼利乌斯；罗马人名	Corne
 lineola	lineolae	N	small line	短线；小线	lineola lineolæ lineolas lineolis
 Isaias	Isaiæ	N	Isaiah (prophet)	以赛亚；先知	Isaias Isaiam
 XXII	indecl.	NUM	twenty-two	二十二	XXII
-hic	haec, hoc	PRON	this, these	这；这些	Hisce hosce hec
+hic	haec, hoc	PRON	this, these	这；这些	Hisce hosce hec Hicine
 Gedeon	Gedeonis	N	Gideon (judge of Israel)	基甸；以色列士师	Gedeon Gedeonis
-Josias	Josiæ	N	Josiah (king of Judah)	约西亚；犹大王	Josiæ Josias Josiam
+Josias	Josiæ	N	Josiah (king of Judah)	约西亚；犹大王	Josiæ Josias Josiam Josia
 Johanan	indecl.	N	Johanan (Jewish leader)	约哈难；犹太首领	Johanan
 Mardochæus	Mardochæi	N	Mordecai (Jewish leader)	末底改；犹太领袖	Mardochæus Mardochæi
 tu ipse	tu ipsa, tu ipsum	PRON	you yourself	你自己	teipsum
@@ -136,14 +136,14 @@ Ennius	Ennii	N	Ennius (Roman poet)	恩尼乌斯；罗马诗人	Ennius Enni Ennio
 XIX	indecl.	NUM	nineteen	十九	XIX
 Rutuli	Rutulorum	N	Rutuli (Italian people)	鲁图利人；意大利部族	Rutuli Rutulorum Rutulos
 Pergama	Pergamorum	N	Troy, the citadel of Troy	特洛伊；特洛伊城堡	Pergama
-Amorrhæus	Amorrhæi	N	Amorite	亚摩利人	Amorrhæi Amorrhæorum
+Amorrhæus	Amorrhæi	N	Amorite	亚摩利人	Amorrhæi Amorrhæorum Amorrhæis Amorrhæos Amorrhæo
 Sara	Sarae	N	Sarah (wife of Abraham)	撒拉；亚伯拉罕之妻	Sara Saræ Saram
 Bersabee	indecl.	N	Beersheba (place)	别是巴；地名	Bersabee
 Laban	indecl.	N	Laban (father of Rachel)	拉班；拉结之父	Laban
 setim	indecl.	N	acacia wood (shittim)	皂荚木	setim
 Abiathar	indecl.	N	Abiathar (priest)	亚比亚他；祭司	Abiathar
 Azarias	Azariæ	N	Azariah (priest)	亚撒利雅；祭司	Azarias Azariam Azaria
-Sedecias	Sedeciae	N	Zedekiah (false prophet)	西底家；假先知	Sedecias Sedeciam Sedeciæ
+Sedecias	Sedeciae	N	Zedekiah (false prophet)	西底家；假先知	Sedecias Sedeciam Sedeciæ Sedecia
 IIII	indecl.	NUM	four	四	IIII
 XVI	indecl.	NUM	sixteen	十六	XVI
 XXI	indecl.	NUM	twenty-one	二十一	XXI
@@ -164,7 +164,7 @@ Phinees	indecl.	N	Phinehas, son of Eleazar	非尼哈；以利亚撒之子	Phinee
 Baasa	Baasae	N	Baasha, king of Israel	巴沙；以色列王	Baasa
 Jojada	Jojadæ	N	Jehoiada, priest	耶何耶大；祭司	Jojada Jojadæ Jojadam
 Saphan	indecl.	N	Shaphan, scribe	沙番；书记	Saphan
-Priamus	Priami	N	Priam, king of Troy	普里阿摩斯；特洛伊王	Priami Priamo Priamum
+Priamus	Priami	N	Priam, king of Troy	普里阿摩斯；特洛伊王	Priami Priamo Priamum Priamumque Priamique Priamoque Priamusque
 acceleratrix	acceleratricis	ADJ	accelerative	加速的	acceleratrix acceleratrices acceleratricem acceleratrice acceleratricibus
 cyclois	cycloidis	N	cycloid (curve)	摆线	Cycloidis Cycloide Cycloidibus Cycloides
 Jabes	indecl.	N	Jabesh, town in Gilead	雅比；基列城镇	Jabes
@@ -179,7 +179,7 @@ Booz	indecl.	N	Boaz	波阿斯	Booz
 Abisai	indecl.	N	Abishai, son of Zeruiah	亚比筛；洗鲁雅之子	Abisai
 Sarvia	Sarviæ	N	Zeruiah, mother of Joab	洗鲁雅；约押之母	Sarviæ
 Benadad	indecl.	N	Ben-hadad, king of Syria	便哈达；叙利亚王	Benadad
-emergentia	emergentiae	N	emergence, exit	出射；出现	emergentiæ
+emergentia	emergentiae	N	emergence, exit	出射；出现	emergentiæ emergentiam
 Ælam	indecl.	N	Elam	以拦	Ælam
 Arnon	indecl.	N	Arnon, river	亚嫩河	Arnon
 Baalim	indecl.	N	Baalim, Baal idols	巴力诸神	Baalim
@@ -193,7 +193,7 @@ XXIV	indecl.	NUM	twenty-four	二十四	XXIV
 siquis	siqua, siquid	PRON	if anyone, if anything	如果有人；如果有事物	siquis siqua
 Euphrates	Euphratis	N	Euphrates	幼发拉底河	Euphraten
 phaenomenon	phaenomeni	N	phenomenon	现象	phaenomenis phaenomena phaenomenon
-orientalis	orientalis, orientale	ADJ	eastern	东方的；东部的	Orientalior
+orientalis	orientalis, orientale	ADJ	eastern	东方的；东部的	Orientalior orientaliori orientaliorem
 sectio	sectionis	N	section	节；部分	sect
 hora	horae	N	hour	小时	hor
 Saba	indecl.	N	Seba	西巴	Saba
@@ -269,7 +269,7 @@ Cyrus	Cyri	N	Cyrus	古列；波斯王	Cyrus
 Lacedaemonii	Lacedaemoniorum	N	Lacedaemonians	拉栖代梦人；斯巴达人	Lacedaemonii
 Cleanthes	Cleanthis	N	Cleanthes, Stoic philosopher	克勒安忒斯；斯多葛哲学家	Cleanthem Cleanthi Cleanthe
 peto	petere, petivi, petitum	V	to seek; attack	寻求；攻击	petiere petieris petierimus petiisse
-Scylla	Scyllae	N	Scylla	斯库拉；海怪	Scylla Scyllam Scyllae
+Scylla	Scyllae	N	Scylla	斯库拉；海怪	Scylla Scyllam Scyllae Scyllas
 Messapus	Messapī	N	Messapus	墨萨普斯；图尔努斯盟友	Messapus Messapi
 quiditas	quiditātis	N	quiddity; essence	本质；实质	quiditas quiditate quiditates quiditatem
 oppositio	oppositionis	N	opposition	对立；相对	oppositione oppositionem
@@ -334,7 +334,7 @@ Ptolemæus	Ptolemæi	N	Ptolemy	托勒密；埃及王托勒密	Ptolemæus Ptolem�
 Sidrach	indecl.	N	Shadrach	沙得拉；但以理的朋友	Sidrach
 Misach	indecl.	N	Meshach	米煞；但以理的朋友	Misach
 Abdenago	indecl.	N	Abednego	亚伯尼歌；但以理的朋友	Abdenago
-Lysias	Lysiæ	N	Lysias	吕西亚；叙利亚总督	Lysias Lysiam Lysiæ
+Lysias	Lysiæ	N	Lysias	吕西亚；叙利亚总督	Lysias Lysiam Lysiæ Lysia
 Postumius	Postumiī	N	Postumius	波斯图米乌斯；罗马执政官	Postumius Postumium Postumio
 Diogenes	Diogenis	N	Diogenes	第欧根尼；希腊哲学家	Diogenes Diogeni
 Memmius	Memmii	N	Memmius	梅米乌斯；罗马演说家	Memmi Memmius Memmio
@@ -382,9 +382,9 @@ theorema	theorematis	N	theorem	定理	Theorematis Theoremate
 biseco	bisecare, bisecui, bisectus	V	to bisect	平分；二等分	bisecetur biseca bisecatur bisecta Bisecat bisecentur
 sector	sectoris	N	sector	扇形；部分	sectoris sectorem Sectori Sectores
 Hevæus	Hevæi	N	Hivite	希未人	Hevæus Hevæis
-Ismaël	Ismaëlis	N	Ishmael, son of Abraham	以实玛利；亚伯拉罕之子	Ismaël Ismaëlis
+Ismaël	Ismaëlis	N	Ishmael, son of Abraham	以实玛利；亚伯拉罕之子	Ismaël Ismaëlis Ismaëlem
 Rebecca	Rebeccae	N	Rebekah, wife of Isaac	利百加；以撒之妻	Rebecca Rebeccæ
-Hethæus	Hethæi	N	Hittite	赫人；赫梯人	Hethæi
+Hethæus	Hethæi	N	Hittite	赫人；赫梯人	Hethæi Hethæis Hethæo
 Chananæus	Chananæi	N	Canaanite	迦南人	Chananæi Chananæorum Chananæos
 Amram	indecl.	N	Amram, father of Moses	暗兰；摩西之父	Amram
 Moholi	indecl.	N	Mahli, son of Merari	抹利；米拉利之子	Moholi
@@ -433,7 +433,7 @@ Cyrus	Cyrī	N	Cyrus; Persian king or Roman name	居鲁士；波斯王	Cyri Cyrum
 privatio	privationis	N	privation; deprivation	剥夺；缺失	privatio privatione privationem privationes
 Avicenna	Avicennae	N	Avicenna; Islamic philosopher	阿维森纳；伊斯兰哲学家	Avicenna
 plerumque	indecl.	ADV	for the most part; generally	通常；大多	plerunque
-perfectus	perfecta, perfectum	ADJ	perfect, complete	完美的；完善的	perfectior perfectioris perfectiora perfectius perfectiores
+perfectus	perfecta, perfectum	ADJ	perfect, complete	完美的；完善的	perfectior perfectioris perfectiora perfectius perfectiores perfectissimae
 occidentalis	occidentalis, occidentale	ADJ	western	西方的；西部的	occidentaliori occidentalior occidentaliorem
 inadæquatus	inadæquata, inadæquatum	ADJ	inadequate	不充分的；不恰当的	inadæquatæ inadæquatis inadæquata
 quotcunque	indecl.	ADJ	however many	无论多少；凡	quotcunque
@@ -443,7 +443,7 @@ Arphaxad	indecl.	N	Arphaxad; son of Shem	亚法撒；闪之子	Arphaxad
 Thare	indecl.	N	Terah, father of Abraham	他拉；亚伯拉罕之父	Thare
 Haran	indecl.	N	Haran, brother of Abraham	哈兰；亚伯拉罕的兄弟	Haran
 Pharan	indecl.	N	Paran; desert region	巴兰；旷野地名	Pharan
-Zara	Zarae	N	Zerah; Edomite name	谢拉；以东人名	Zara
+Zara	Zarae	N	Zerah; Edomite name	谢拉；以东人名	Zara Zaræ
 Sobal	indecl.	N	Shobal, Horite chief	朔巴；何利族长	Sobal
 Zechri	indecl.	N	Zichri; Levite name	细基利；利未人名	Zechri
 Abiu	indecl.	N	Abihu; son of Aaron	亚比户；亚伦之子	Abiu
@@ -474,7 +474,7 @@ XLVI	indecl.	NUM	forty-six	四十六	XLVI
 Apulia	Apuliae	N	Apulia; region of southern Italy	阿普利亚；意大利南部地区	Apuliam Apulia Apuliae
 Lucretius	Lucretii	N	Lucretius; Roman name	卢克莱修；罗马人名	Lucretius Lucreti Lucretio
 Etruria	Etruriae	N	Etruria; region of Italy	伊特鲁里亚；意大利地区	Etruria Etruriae Etruriam
-Philo	Philonis	N	Philo; Greek philosopher	斐洛；希腊哲学家	Philo
+Philo	Philonis	N	Philo; Greek philosopher	斐洛；希腊哲学家	Philo Philone
 Terentius	Terentii	N	Terentius; Roman comic poet	泰伦提乌斯；罗马喜剧诗人	Terentius Terentio
 Democritus	Democriti	N	Democritus; Greek philosopher	德谟克利特；希腊哲学家	Democritum Democrito
 Aiax	Aiacis	N	Ajax; Greek hero	埃阿斯；希腊英雄	Aiacem Aiacis Aiaci
@@ -491,7 +491,7 @@ Placentia	Placentiae	N	Placentia; town in northern Italy	皮亚琴察；意大�
 Menelaus	Menelai	N	Menelaus; king of Sparta	墨涅拉俄斯；斯巴达王	Menelaus Menelaum Menelae
 Neptunius	Neptunia, Neptunium	ADJ	of Neptune; Neptunian	涅普顿的；海神的	Neptunia
 Ida	Idae	N	Ida; mountain near Troy	伊达山；特洛伊附近的山	Ida Idae
-Sidon	Sidonis	N	Sidon; Phoenician city	西顿；腓尼基城市	Sidonis Sidon Sidonem
+Sidon	Sidonis	N	Sidon; Phoenician city	西顿；腓尼基城市	Sidonis Sidon Sidonem Sidoni
 XLIV	indecl.	NUM	forty-four	四十四	XLIV
 Pyrrhus	Pyrrhi	N	Pyrrhus; king of Epirus	皮洛士；伊庇鲁斯国王	Pyrrus Pyrrhus Pyrrhum Pyrri Pyrro Pyrrhi Pyrrum
 vicinus	vicina, vicinum	ADJ	near, neighboring	近的；邻近的	vicinior viciniori
@@ -564,9 +564,9 @@ Bani	indecl.	N	Bani, a Levite family	巴尼；利未家族	Bani
 Sanaballat	indecl.	N	Sanballat, governor of Samaria	参巴拉；撒玛利亚省长	Sanaballat
 Alcimus	Alcimi	N	Alcimus, a Jewish high priest	阿尔基摩斯；犹太祭司长	Alcimus
 Bacchides	Bacchidis	N	Bacchides, a Syrian general	巴基德；叙利亚将领	Bacchides
-Ptolemais	Ptolemaidis	N	Ptolemais, a city in Phoenicia	多利买；腓尼基城市	Ptolemaidam
+Ptolemais	Ptolemaidis	N	Ptolemais, a city in Phoenicia	多利买；腓尼基城市	Ptolemaidam Ptolemaidis
 Onias	Oniæ	N	Onias, a Jewish high priest	奥尼亚；犹太祭司长	Oniam
-Zebedæus	Zebedæi	N	Zebedee, father of James and John	西庇太；雅各和约翰之父	Zebedæi
+Zebedæus	Zebedæi	N	Zebedee, father of James and John	西庇太；雅各和约翰之父	Zebedæi Zebedæo
 Martha	Marthæ	N	Martha, sister of Lazarus	马大；拉撒路的姐妹	Martha
 Commius	Commii	N	Commius, an Atrebates chieftain	科米乌斯；阿特雷巴特首领	Commius Commio
 CCC	indecl.	NUM	three hundred	三百	CCC
@@ -579,7 +579,7 @@ praestabilis	praestabilis, praestabile	ADJ	excellent, outstanding	优越的；�
 Aetna	Aetnae	N	Etna, a volcano in Sicily	埃特纳；西西里火山	Aetna Aetnam Aetnae
 Fabricius	Fabricii	N	Fabricius, a Roman consul	法布里基乌斯；罗马执政官	Fabricius Fabricium Fabricio Fabricii
 Calpurnius	Calpurnii	N	Calpurnius, a Roman name	卡尔普尔尼乌斯；罗马人名	Calpurnius Calpurnio
-Anio	Anienis	N	Anio, a river near Rome	阿尼奥河；罗马附近河流	Anienem
+Anio	Anienis	N	Anio, a river near Rome	阿尼奥河；罗马附近河流	Anienem Anienis
 Argo	Argus	N	Argo, the ship of the Argonauts	阿尔戈号；阿耳戈船	Argo
 ecquis	ecqua, ecquid	PRON	anyone?	谁；有人吗	ecquis ecquem
 Salamis	Salaminis	N	Salamis, island near Athens	萨拉米斯；雅典附近岛屿	Salamis
@@ -587,16 +587,16 @@ XLVIII	indecl.	NUM	forty-eight	四十八	XLVIII
 Orion	Orionis	N	Orion, a constellation	猎户座；星座	Orion Orionis Orionem Oriona Orione
 Medea	Medeae	N	Medea, a sorceress	美狄亚；女巫	Medea Medeae
 Artaxerxes	Artaxerxis	N	Artaxerxes, a Persian king	亚达薛西；波斯王	Artaxerxis Artaxerxes Artaxerxe Artaxerxem Artaxerxi
-ego	mei	PRON	I, myself	我；我自己	memet mecumque
+ego	mei	PRON	I, myself	我；我自己	memet mecumque men Emou
 Masinissa	Masinissae	N	Masinissa, king of Numidia	马西尼萨；努米底亚王	Masinissae Masinissa
 Aventinus	Aventini	N	Aventine, a hill of Rome	阿文提诺；罗马山丘	Aventinum
 Mettius	Mettii	N	Mettius, a Roman or Italic personal name	梅提乌斯；古意大利人名	Mettius Mettium Mettio
-fidus	fida, fidum	ADJ	faithful, trustworthy	忠诚的；可靠的	fidissima
+fidus	fida, fidum	ADJ	faithful, trustworthy	忠诚的；可靠的	fidissima fidissime fidissimus
 Delius	Delia, Delium	ADJ	Delian, of Delos	提洛的；得罗斯的	Delius
 Dardanus	Dardani	N	Dardanus, ancestor of the Trojans	达耳达诺斯；特洛伊先祖	Dardanus
 Palinurus	ī	N	Palinurus, pilot of Aeneas	帕利努鲁斯；埃涅阿斯之舵手	Palinurus Palinure
 Ausonius	Ausonia, Ausonium	ADJ	Ausonian, Italian	奥索尼亚的；意大利的	Ausoniae Ausonias Ausonio Ausonii Ausonios
-Lycius	Lycia, Lycium	ADJ	Lycian	吕基亚的	Lyciae
+Lycius	Lycia, Lycium	ADJ	Lycian	吕基亚的	Lyciae Lycias
 Caeneus	Caenei	N	Caeneus, a Lapith transformed from a woman into a man	凯纽斯；由女子变为男子的拉皮泰人	Caeneus Caenea
 Tyrrhenus	Tyrrhena, Tyrrhenum	ADJ	Tyrrhenian, Etruscan	第勒尼安的；伊特鲁里亚的	Tyrrhena Tyrrhenique Tyrrhenae Tyrrhenum
 Lydia	ae	N	Lydia, a region of Asia Minor	吕底亚；小亚细亚地区	Lydia Lydiae Lydiam
@@ -616,7 +616,7 @@ inadaequatus	inadaequata, inadaequatum	ADJ	inadequate	不充分的；不恰当�
 motor	motrix, motorium	ADJ	motive, moving	推动的；运动的	motrix motricem motricibus motrici
 asymptotos	ī	N	asymptote	渐近线	Asymptoton Asymptoto
 convolutio	ōnis	N	revolution, convolution	旋转；卷绕	convolutione
-reperio	reperire, repperi, repertum	V	to find, discover	发现；找到	repererunt repertumst repererit reperisset reperissent repertast
+reperio	reperire, repperi, repertum	V	to find, discover	发现；找到	repererunt repertumst repererit reperisset reperissent repertast reperero
 Lia	ae	N	Leah, wife of Jacob	利亚；雅各之妻	Lia Liam
 Hevaeus	ī	N	Hivite	希未人	Hevæi
 Sela	ae	N	Shelah, son of Judah	示拉；犹大之子	Sela
@@ -634,7 +634,7 @@ Sesac	indecl.	N	Shishak, king of Egypt	示撒；埃及王	Sesac
 Michæas	Michææ	N	Micaiah, son of Imlah, a prophet	米该雅；音拉之子	Michæam
 Reblatha	Reblathæ	N	Riblah, a city in Syria	利比拉；叙利亚城	Reblatha
 Ozi	indecl.	N	Uzzi, a descendant of Benjamin	乌西；便雅悯后裔	Ozi
-Barachias	Barachiæ	N	Berechiah, father of Asaph	比利家；亚萨之父	Barachiæ
+Barachias	Barachiae	N	Berechiah, a gatekeeper of the ark	比利家；约柜守门者	Barachias
 Phassur	indecl.	N	Pashhur, a priestly family	巴施户珥；祭司家族	Phassur
 Emmer	indecl.	N	Immer, a priestly family	音麦；祭司家族	Emmer
 Ornan	indecl.	N	Ornan the Jebusite, owner of the threshing floor	阿珥楠；耶布斯人	Ornan
@@ -656,7 +656,7 @@ Gorgias	Gorgiæ	N	Gorgias, a Greek rhetorician	高尔吉亚；希腊修辞学家
 Solon	Solonis	N	Solon, Athenian lawgiver	梭伦；雅典立法者	Solonis Solonem
 Lysander	Lysandri	N	Lysander, Spartan general	吕山德；斯巴达将领	Lysandrum Lysander
 Numantia	Numantiæ	N	Numantia, a city in Spain	努曼提亚；西班牙城市	Numantiam Numantia Numantiae
-propensus	propensa, propensum	ADJ	inclined, disposed	倾向的；有意愿的	propensior
+propensus	propensa, propensum	ADJ	inclined, disposed	倾向的；有意愿的	propensior propensiores
 Posidonius	Posidoni	N	Posidonius, Greek Stoic philosopher	波西多尼乌斯；斯多葛哲学家	Posidonius Posidonio Posidonium
 Rhodus	Rhodi	N	Rhodes, island in the Aegean	罗得岛；爱琴海岛屿	Rhodi Rhodumque
 Metrodorus	Metrodori	N	Metrodorus of Scepsis, a scholar	梅特罗多鲁斯；学者	Metrodorus Metrodorum Metrodori Metrodoro
@@ -668,7 +668,7 @@ Regillus	Regilli	N	Regillus, a lake in Latium	雷吉卢斯湖；拉丁姆湖泊	
 Latona	Latonæ	N	Latona, mother of Apollo and Diana	拉托娜；阿波罗之母	Latona Latonam Latonae
 Eumenes	Eumenis	N	Eumenes, king of Pergamum	欧迈尼斯；帕加马王	Eumenes Eumeni Eumenis
 Bithynia	Bithyniæ	N	Bithynia, a region of Asia Minor	比提尼亚；小亚细亚地区	Bithyniam Bithyniae
-Gellius	Gelli	N	Gellius, a Roman name	格利乌斯；罗马人名	Gellium Gelli
+Gellius	Gelli	N	Gellius, a Roman name	格利乌斯；罗马人名	Gellium Gelli GELLIVS
 Cirta	Cirtae	N	Cirta (Numidian city)	基尔塔；努米底亚城市	Cirta Cirtae
 Aventinus	Aventini	N	the Aventine Hill	阿文提诺山	Aventino
 Fidenas	Fidenatis	N	a native of Fidenae	菲德奈人	Fidenates
@@ -678,7 +678,7 @@ Saguntinus	Saguntini	N	a native of Saguntum	萨贡托人	Saguntini
 Lilybaeum	Lilybaeum, -ī	N	Lilybaeum, a city in Sicily	利利贝乌姆；西西里城市	Lilybaeum Lilybaeo Lilybaei
 Tibur	Tibur, -uris	N	Tibur, a town in Latium	蒂布尔；拉丁姆城镇	Tibur Tiburis
 Achivus	Achivi	N	an Achaean, a Greek	阿开亚人；希腊人	Achivis Achiui Achiuos
-Phryx	Phrygis	N	a Phrygian, a Trojan	弗里吉亚人；特洛伊人	Phryges Phrygum Phrygibusque
+Phryx	Phrygis	N	a Phrygian, a Trojan	弗里吉亚人；特洛伊人	Phryges Phrygum Phrygibusque Phryx
 Tritonia	Tritōnia, -ae	N	Minerva, the Tritonian	特里托尼亚；雅典娜	Tritonia
 Thybris	Thybris	N	the Tiber	台伯河	Thybrim Thybris Thybridis
 Arethusa	Arethūsa, -ae	N	Arethusa, a nymph	阿瑞图萨；宁芙	Arethusa
@@ -716,15 +716,15 @@ Aurelius	Aureli	N	Aurelius, a Roman name	奥雷利乌斯；罗马人名	Aurelium
 familiarissime	indecl.	ADV	most familiarly	最亲密地；极熟悉地	familiarissime
 Licinius	Licini	N	Licinius, a Roman name	利基尼乌斯；罗马人名	Licini
 Mucius	Muci	N	Mucius, a Roman name	穆基乌斯；罗马人名	Mucius Mucio Mucium Mucii
-Caepio	Caepionis	N	Caepio, a Roman cognomen	凯皮奥；罗马家族名	Caepione
+Caepio	Caepionis	N	Caepio, a Roman cognomen	凯皮奥；罗马家族名	Caepione Caepionis
 Xenophon	Xenophontis	N	Xenophon, Greek historian	色诺芬；希腊历史学家	Xenophontem Xenophon Xenophontis
 Aeacus	Aeaci	N	Aeacus, mythical king of Aegina	埃阿科斯；神话中埃伊纳王	Aeacus Aeacum Aeacon
 tristis	tristis, triste	ADJ	sad, gloomy	悲伤的；阴郁的	tristior tristius
-utilis	utilis, utile	ADJ	useful	有用的	utilior utilissima utilissimi utilissimum
+utilis	utilis, utile	ADJ	useful	有用的	utilior utilissima utilissimi utilissimum utiliora utilissimam
 Theophrastus	Theophrasti	N	Theophrastus, Greek philosopher	泰奥弗拉斯托斯；希腊哲学家	Theophrastus Theophrasto Theophrastum
 Pythius	Pythia Pythium	ADJ	Pythian, of Delphi	皮提亚的；德尔斐的	Pythius
 Euripides	Euripidis	N	Euripides, Greek tragedian	欧里庇得斯；希腊悲剧诗人	Euripides Euripidem
-Numantinus	Numantina Numantinum	ADJ	Numantine, of Numantia	努曼提亚的	Numantinis
+Numantinus	Numantina Numantinum	ADJ	Numantine, of Numantia	努曼提亚的	Numantinis Numantino
 Ino	Inus	N	Ino, mythical daughter of Cadmus	伊诺；卡德摩斯之女	Ino
 LXIV	indecl.	NUM	sixty-four	六十四	LXIV
 Chimaera	Chimaerae	N	Chimaera, mythical monster	喀迈拉；神话怪物	Chimaeram Chimaera Chimaerae
@@ -740,7 +740,7 @@ Gabii	Gabiorum	N	Gabii, a town of Latium	加比伊；拉丁姆城镇	Gabios
 Lucretia	Lucretiae	N	Lucretia, Roman matron	卢克蕾提亚；罗马贵妇	Lucretiae Lucretiam Lucretia
 Porsenna	Porsennae	N	Porsenna, Etruscan king	波尔森纳；伊特鲁里亚国王	Porsenna Porsennae Porsennam
 Volscus	Volsca Volscum	ADJ	Volscian, of the Volsci	沃尔斯基的；沃尔斯基人的	Volscum Volsco
-vilis	vilis vile	ADJ	cheap, of little value, contemptible	廉价的；不值钱的；卑贱的	uilior vilissima viliorem
+vilis	vilis vile	ADJ	cheap, of little value, contemptible	廉价的；不值钱的；卑贱的	uilior vilissima viliorem vilissimus
 Troas	Troadis	N	Trojan woman	特洛伊女子	Troas Troades Troasque
 Aeacides	Aeacidae	N	Aeacides, descendant of Aeacus	埃阿基德斯；埃阿科斯后裔	Aeacidae Aeacides Aeaciden Aeacide Aeacidis
 Acestes	Acestae	N	Acestes, Sicilian king	阿刻斯特斯；西西里王	Acesten Acestae
@@ -759,7 +759,7 @@ fugito	fugitare fugitavi fugitatum	V	to avoid, shun	逃避；回避	fugitant
 facilis	facile	ADJ	easy	容易的；轻易的	facilest
 Neapolis	Neapolis	N	Neapolis, Naples	那不勒斯；坎帕尼亚城市	Neapolim Neapoli
 paterfamilias	patrisfamilias	N	head of household	家长；户主	paterfamilias patremfamilias patrifamilias
-Varenus	Vareni	N	Varenus, Roman name	瓦雷努斯；罗马人名	Vareno Varenus
+Varenus	Vareni	N	Varenus, Roman name	瓦雷努斯；罗马人名	Vareno Varenus Varenum
 Archippus	Archippi	N	Archippus, Greek personal name	阿基普斯；希腊人名	Archippus Archippi Archippo
 Danubius	Danubii	N	Danube river	多瑙河；河流	Danubium
 praecisio	praecisionis	N	cutting off	切割；截断	praecisione
@@ -912,7 +912,7 @@ Phineus	Phinei	N	Phineus, suitor of Andromeda	菲纽斯；安德洛墨达求婚�
 Tereus	Terei	N	Tereus, Thracian king	忒柔斯；色雷斯王	Tereus Terea
 Helle	Helles	N	Helle, daughter of Athamas	赫勒；阿塔玛斯之女	Helles
 Thetis	Thetidis	N	Thetis, sea goddess	忒提斯；海中女神	Thetidis Thetis Thetidi
-Hadria	Hadriae	N	Adriatic Sea	亚得里亚海	Hadriae
+Hadria	Hadriae	N	Adriatic Sea	亚得里亚海	Hadriae Hadria
 LIV	indecl.	NUM	54	五十四	LIV
 LVII	indecl.	NUM	57	五十七	LVII
 LXXII	indecl.	NUM	72	七十二	LXXII
@@ -926,37 +926,37 @@ persuasio	persuasionis	N	persuasion	说服；信念	persuasio
 religiose	indecl.	ADV	scrupulously, religiously	虔诚地；审慎地	religiosius
 Fabatus	Fabati	N	Fabatus, grandfather of Pliny's wife	法巴图斯；小普林尼妻子的祖父	FABATO
 Misenum	Miseni	N	Misenum, town near Naples	米塞努姆；那不勒斯附近城镇	Miseni
-Moesia	Moesiae	N	Moesia, Roman province	默西亚；罗马行省	Moesia
-Pannonia	Pannoniae	N	Pannonia, Roman province	潘诺尼亚；罗马行省	Pannonia Pannoniam
+Moesia	Moesiae	N	Moesia, Roman province	默西亚；罗马行省	Moesia Moesiae
+Pannonia	Pannoniae	N	Pannonia, Roman province	潘诺尼亚；罗马行省	Pannonia Pannoniam Pannoniis
 Octavia	Octaviae	N	Octavia, sister of Augustus	屋大维娅；奥古斯都之姐	Octauiam
 Ptolemaeus	Ptolemaei	N	Ptolemy, Egyptian king	托勒密；埃及国王	Ptolemaeo Ptolemaeum
 notabiliter	indecl.	ADV	notably	显著地；明显地	notabiliter
 Seleucia	Seleuciae	N	Seleucia, city in Syria	塞琉西亚；叙利亚城市	Seleuciam
-Victorinus	Victorini	N	Victorinus, Roman emperor	维克托里努斯；罗马皇帝	Victorinus
-Galerius	Galerii	N	Galerius, Roman emperor	伽列里乌斯；罗马皇帝	Galerius
+Victorinus	Victorini	N	Victorinus, Roman emperor	维克托里努斯；罗马皇帝	Victorinus Victorino Victorini
+Galerius	Galerii	N	Galerius, Roman emperor	伽列里乌斯；罗马皇帝	Galerius Galerio
 Martius	Martii	N	March	三月	Mart
 misericorditer	indecl.	ADV	mercifully	仁慈地；怜悯地	misericorditer
-Nebridius	Nebridii	N	Nebridius, friend of Augustine	内布里迪乌斯；奥古斯丁之友	Nebridius
+Nebridius	Nebridii	N	Nebridius, friend of Augustine	内布里迪乌斯；奥古斯丁之友	Nebridius Nebridium
 responsio	responsionis	N	answer	回答；答复	responsio responsione responsionibus responsionem
 quaquaversum	indecl.	ADV	in every direction	向四面八方	quaquaversum
 opificium	opificii	N	work, creation	作品；创造	opificiis opificia
-Karolus	Karoli	N	Charles, Charlemagne	查理；查理曼	KAROLI Karolus
+Karolus	Karoli	N	Charles, Charlemagne	查理；查理曼	KAROLI Karolus Karolum
 ipsemet	ipsamet, ipsummet	PRON	oneself, the very one	自身；本人	ipsamet
 noster	nostra, nostrum	ADJ	our	我们的	nostre
 Willelmus	Willelmi	N	William	威廉	Willelmi
 papa	papae	N	pope	教皇	pape
 Utopia	Utopiae	N	Utopia, imaginary island	乌托邦；理想国	UTOPIA
-delitiae	delitiarum	N	delights	享乐；乐趣	delitiis
+delitiae	delitiarum	N	delights	享乐；乐趣	delitiis delitiarum delitias delitiae
 sparsim	indecl.	ADV	scatteredly, here and there	分散地；零星地	sparsim
 haeres	haeredis	N	heir	继承人	haeredem
 undiquaque	undiquaque	ADV	from every side	从四面八方	undiquaque
-Ieremias	Ieremiae	N	Jeremiah, prophet	耶利米；先知	Ieremia
-Gilbertus	Gilberti	N	Gilbert, English scientist	吉尔伯特；英国科学家	Gilbertus
+Ieremias	Ieremiae	N	Jeremiah, prophet	耶利米；先知	Ieremia Jer
+Gilbertus	Gilberti	N	Gilbert, English scientist	吉尔伯特；英国科学家	Gilbertus Gilberti
 generalis	generalis, generale	ADJ	general	普遍的；一般的	generalissima
 semi	semi	ADV	half	半；一半	semi
 progressivus	progressiva, progressivum	ADJ	progressive	渐进的；前进的	progressivum progressivus
-exacte	indecl.	ADV	exactly	精确地	exactius
-excitatio	excitationis	N	excitation	激发；刺激	Excitationis excitationem
+exacte	indecl.	ADV	exactly; precisely	精确地；准确地	exactissime
+excitatio	excitationis	N	excitation	激发；刺激	Excitationis excitationem Excitatio
 Iacobus	Iacobi	N	James	雅各；詹姆斯	Iacobo
 stellula	stellulae	N	little star	小星星	Stellulas
 apogæum	apogæi	N	apogee	远地点	apogæum
@@ -967,7 +967,7 @@ sequentia	sequentium	N	the following (words)	下文；以下	seq
 reactio	reactionis	N	reaction	反作用；反应	reactio reactionem
 oscillans	oscillans, oscillans	ADJ	oscillating	摆动的；振动的	oscillantium
 problema	problematis	N	problem	问题；求解题	Prob
-conisectio	conisectionis	N	conic section	圆锥曲线	Conisectionem
+conisectio	conisectionis	N	conic section	圆锥曲线	Conisectionem Conisectionis Conisectione
 normalis	normalis, normale	ADJ	normal, perpendicular	法线的；垂直的	normalis normales
 trapezium	trapezii	N	trapezium	梯形	Trapezii Trapezio
 DEF	indecl.	N	the triangle DEF	三角形	DEF
@@ -1002,7 +1002,7 @@ Achobor	indecl.	N	Achbor, father of Baal-hanan	亚革波；巴勒哈南之父	Ac
 Onan	indecl.	N	Onan, son of Judah	俄南；犹大之子	Onan
 Jamin	indecl.	N	Jamin, son of Simeon	雅悯；西缅之子	Jamin
 Thola	indecl.	N	Tola, son of Issachar	陀拉；以萨迦之子	Thola
-Misaël	indecl.	N	Mishael, a Levite	米沙利；利未人	Misaël
+Misaël	indecl.	N	Mishael, a Levite	米沙利；利未人	Misaël Misaëli
 Elisaphan	indecl.	N	Elizaphan, a Levite	以利撒反；利未人	Elisaphan
 Mara	indecl.	N	Marah, a place in the wilderness	玛拉；旷野地名	Mara
 quintodecimus	quintodecima, quintodecimum	NUM	fifteenth	第十五	quintodecimo
@@ -1022,7 +1022,7 @@ Azeca	indecl.	N	Azekah, a town	亚西加；城镇	Azeca
 Othoniel	indecl.	N	Othniel, a judge of Israel	俄陀聂；士师	Othoniel
 Carmel	indecl.	N	Carmel, a town and mountain	迦密；城镇山名	Carmel
 Jezraël	indecl.	N	Jezreel, a town	耶斯列；城镇	Jezraël
-Gedor	indecl.	N	Gedor, a town	基多；城镇	Gedor
+Gedor	indecl.	N	Gedor, a town	基多；城镇	Gedor Gedorem
 Engaddi	indecl.	N	Engedi, a town	隐基底；城镇	Engaddi
 Ophni	indecl.	N	Ophni, a town	俄弗尼；城镇	Ophni
 Jebus	indecl.	N	Jebus, the Jebusite city	耶布斯；城名	Jebus
@@ -1061,7 +1061,7 @@ Mathathias	Mathathiae	N	Mattathias; father of Judas Maccabeus	玛他提亚；犹
 Pharos	indecl.	N	Parosh, ancestor of returning exiles	巴录；被掳归回者的先祖	Pharos
 Esdras	Esdrae	N	Ezra; priest and scribe	以斯拉；祭司文士	Esdræ
 Bethulia	Bethuliae	N	Bethulia; town in Judith	伯夙利亚；犹滴记之城	Bethuliam Bethulia
-Jechonias	Jechoniae	N	Jeconiah; king of Judah	耶哥尼雅；犹大王	Jechoniam Jechonias
+Jechonias	Jechoniae	N	Jeconiah; king of Judah	耶哥尼雅；犹大王	Jechoniam Jechonias Jechoniæ Jechonia
 nequam	indecl.	ADJ	wicked, worthless	邪恶的；卑劣的	nequissima nequissimis
 Heliodorus	Heliodori	N	Heliodorus; Seleucid official	赫利奥多罗斯；塞琉古官员	Heliodorus Heliodorum
 Lazarus	Lazari	N	Lazarus; beggar in Luke	拉撒路；路加福音乞丐	Lazarum
@@ -1113,7 +1113,7 @@ large	indecl.	ADV	lavishly, abundantly	大量地；奢侈地	largius
 Bomilcar	Bomilcaris	N	Bomilcar, Carthaginian officer	波米尔卡；迦太基军官	Bomilcar Bomilcarem Bomilcaris
 Libys	Libyos	N	Libyan; Libyan, son of Hercules	利比亚人；利比斯	Libys
 Ligus	Liguris	N	Ligurian	利古里亚人	Ligus
-Livius	Livii	N	Livy, Roman historian	李维；罗马历史学家	LIVI
+Livius	Livii	N	Livy, Roman historian	李维；罗马历史学家	LIVI Livii
 Helena	Helenae	N	Helen, wife of Menelaus	海伦；墨涅拉俄斯之妻	Helenae
 Creusa	Creusae	N	Creusa, wife of Aeneas	克瑞乌萨；埃涅阿斯之妻	Creusa Creusae Creusam
 Silvius	Silvi	N	Silvius, king of Alba Longa	西尔维乌斯；阿尔巴隆加国王	Silvius Silvium
@@ -1189,7 +1189,7 @@ ApEP	indecl.	N	geometric figure designation	图形标记	ApEP
 mTl	indecl.	N	geometric figure designation	图形标记	mTl
 STN	indecl.	N	geometric figure designation	图形标记	STN
 AEG	indecl.	N	geometric figure designation	图形标记	AEG
-Hevelius	Hevelii	N	Johannes Hevelius, Danzig astronomer	赫维留；波兰天文学家	Hevelius
+Hevelius	Hevelii	N	Johannes Hevelius, Danzig astronomer	赫维留；波兰天文学家	Hevelius Hevelio
 Februarius	Februarii	N	February	二月	Feb
 les	plural	ADJ	the (French)	法语复数定冠词	les
 Magog	indecl.	N	Magog, son of Japheth	玛各；雅弗之子	Magog
@@ -1345,17 +1345,17 @@ Atlanticus	Atlantica, Atlanticum	ADJ	Atlantic	大西洋的；阿特拉斯的	Atl
 Chersonesus	Chersonesi	N	Chersonese, peninsula	刻索尼苏斯；半岛	Chersonesum Chersonesi
 Lemnos	Lemni	N	Lemnos, island	利姆诺斯岛；爱琴海岛屿	Lemnum Lemni Lemnos
 Darius	Dari	N	Darius, Persian king	大流士；波斯国王	Darium Dario
-Delos	Deli	N	Delos (island)	提洛岛；阿波罗诞生地	Delum
+Delos	Deli	N	Delos (island)	提洛岛；阿波罗诞生地	Delum Delos Delon Delo
 Damon	Damonis	N	Damon (Athenian musician)	达蒙；雅典音乐家	Damon Damonis
 Mutina	Mutinae	N	Mutina (Modena)	穆蒂纳；摩德纳	Mutinam
-Philippensis	Philippensis, Philippense	ADJ	Philippian, of Philippi	腓立比的；腓立比战役的	Philippense
+Philippensis	Philippensis Philippense	ADJ	Philippian, of Philippi	腓立比的	Philippensi
 Aborigines	Aboriginum	N	Aborigines (early inhabitants of Latium)	阿波里吉涅斯；拉丁姆原住民	Aborigines
 Porcius	Porcii	N	Porcius (Roman name)	波尔基乌斯；罗马氏族名	Porcius Porcium
 Fulvia	Fulviae	N	Fulvia (Roman woman)	富尔维娅；罗马贵妇	Fulvia Fulviam Fulviae
-Micipsa	Micipsae	N	Micipsa (Numidian king)	米奇普萨；努米底亚国王	Micipsae
+Micipsa	Micipsae	N	Micipsa (Numidian king)	米奇普萨；努米底亚国王	Micipsae Micipsam
 Iugurthinus	Iugurthina, Iugurthinum	ADJ	of Jugurtha, Jugurthine	朱古达的；与朱古达有关的	Iugurthini
 suus	sua, suum	ADJ	his own, her own, their own	他自己的；她自己的；他们自己的	suomet
-Baebius	Baebii	N	Baebius (Roman name)	贝比乌斯；罗马氏族名	Baebium Baebius
+Baebius	Baebii	N	Baebius (Roman name)	贝比乌斯；罗马氏族名	Baebium Baebius Baebio
 Caere	Caeretis	N	Caere (Etruscan city)	凯雷；伊特鲁里亚城市	Caere
 Numitor	Numitoris	N	Numitor (king of Alba Longa)	努米托尔；阿尔巴隆加国王	Numitori
 Pinarius	Pinarii	N	Pinarius (Roman family name)	皮纳里乌斯；罗马氏族名	Pinarium
@@ -1383,7 +1383,7 @@ Simois	Simoentis	N	Simois (river of Troy)	西摩伊斯河；特洛伊河流	Simo
 Assaracus	Assaraci	N	Assaracus (Trojan ancestor)	阿萨拉库斯；特洛伊先祖	Assaraci
 Hebrus	Hebri	N	Hebrus (river)	赫布鲁斯河；色雷斯河流	Hebrum Hebri
 Atrides	Atridae	N	Atrides (son of Atreus)	阿特里得斯；阿特柔斯之子	Atridas
-Ilias	Iliadis	N	Trojan woman	特洛伊女子	Iliades
+Ilias	Iliadis	N	Trojan woman	特洛伊女子	Iliades Iliadum
 Argivus	Argiva, Argivum	ADJ	Argive, Greek	阿尔戈斯的；希腊的	Argivae Argiuum Argivos Argivis Argivi
 Iunonius	Iunonia, Iunonium	ADJ	of Juno	朱诺的；天后朱诺的	Iunonia
 Idalium	Idalii	N	Idalium (city of Cyprus)	伊达利乌姆；塞浦路斯城市	Idalium
@@ -1396,7 +1396,7 @@ Lacaena	ae	N	Spartan woman	拉刻代蒙女子；斯巴达女子	Lacaenae Lacaena
 Gorgo	Gorgonis	N	Gorgon	戈耳工；蛇发女妖	Gorgone Gorgonis
 Celaeno	Celaenus	N	Harpy	刻莱诺；哈耳庇厄	Celaeno
 Priamides	Priamidae	N	son of Priam	普里阿摩斯之子	Priamides Priamiden
-Idomeneus	Idomenei	N	king of Crete	伊多墨纽斯；克里特王	Idomeneus Idomenea Idomenei
+Idomeneus	Idomenei	N	king of Crete	伊多墨纽斯；克里特王	Idomeneus Idomenea Idomenei Idomeneo
 quadripes	quadripes, quadripes	ADJ	four-footed, quadrupedal	四足的；四脚的	quadripedes quadripedum quadripes
 Hesperides	Hesperidum	N	daughters of Hesperus, nymphs	赫斯珀里得斯；金苹果园仙女	Hesperidum
 Helymus	Helymi	N	Trojan companion of Aeneas	赫吕摩斯；埃涅阿斯同伴	Helymus
@@ -1406,7 +1406,7 @@ Salius	Salii	N	Acarnanian runner in the funeral games of Anchises	萨利乌斯�
 Anchisiades	Anchisiadae	N	son of Anchises, Aeneas	安喀塞斯之子；埃涅阿斯	Anchisiades Anchisiade
 Eurytion	Eurytionis	N	Trojan archer	欧律提翁；特洛伊弓手	Eurytion
 Misenus	Miseni	N	trumpeter of Aeneas	米塞努斯；埃涅阿斯号手	Misenum Misenus
-Aeolides	Aeolidae	N	son of Aeolus	埃俄罗斯之子	Aeoliden Aeolides
+Aeolides	Aeolidae	N	son of Aeolus	埃俄罗斯之子	Aeoliden Aeolides Aeolidae
 Erebus	Erebi	N	underworld, darkness	厄瑞玻斯；冥界	Erebi Ereboque Erebo
 Tisiphone	Tisiphones	N	one of the Furies	提西福涅；复仇女神	Tisiphone
 Lapitha	Lapithae	N	Lapith	拉庇泰人	Lapithas
@@ -1446,8 +1446,8 @@ Salmacis	Salmacidis	N	Salmacis, nymph of the spring that weakens men	萨尔玛�
 tecum	indecl.	PRON	with you	与你；和你	tecumque
 Abantiades	Abantiadae	N	descendant of Abas, especially Acrisius or Perseus	阿巴斯后裔；阿克里西俄斯；珀耳修斯	Abantiades
 Pandion	Pandionis	N	Pandion, king of Athens	潘狄翁；雅典王	Pandione Pandion
-Aegeus	Aegei	N	Aegeus, king of Athens	埃勾斯；雅典王	Aegeus
-Phocus	Phoci	N	Phocus, son of Aeacus	福科斯；埃阿科斯之子	Phocus
+Aegeus	Aegei	N	Aegeus, king of Athens	埃勾斯；雅典王	Aegeus Aegea
+Phocus	Phoci	N	Phocus, son of Aeacus	福科斯；埃阿科斯之子	Phocus Phoce
 Procris	Procridis	N	Procris, wife of Cephalus	普洛克里斯；刻法罗斯之妻	Procris Procrin
 Lynceus	Lyncei	N	Lynceus, one of the Argonauts	林叩斯；阿尔戈英雄之一	Lynceus
 Ixion	Ixionis	N	Ixion, king punished in Tartarus	伊克西翁；受罚的国王	Ixione Ixion Ixiona Ixionis
@@ -1462,9 +1462,9 @@ Acis	Acidis	N	Acis, Sicilian youth loved by Galatea	阿喀斯；伽拉忒亚所�
 lucidus	lucida, lucidum	ADJ	bright, clear	明亮的；清澈的	lucidior lucidiores lucidiorem lucidiori
 lusus	lusus	N	play, sport, game	游戏；娱乐	lusibus
 Glycera	Glycerae	N	Glycera, beloved of Horace	格吕刻拉；贺拉斯所爱女子	Glycerae
-Bosphorus	Bosphori	N	Bosporus; the Cimmerian Bosporus	博斯普鲁斯；海峡名	Bosphorum
+Bosphorus	Bosphori	N	Bosporus; the Cimmerian Bosporus	博斯普鲁斯；海峡名	Bosphorum Bosphoro
 Pierius	Pieria, Pierium	ADJ	Pierian; of Pieria (Muses' haunt)	皮埃里亚的；缪斯的	Pierio
-Egnatius	Egnati	N	Egnatius; Roman name	埃格纳提乌斯；罗马人名	Egnati
+Egnatius	Egnati	N	Egnatius, a man mocked by Catullus	埃格纳提乌斯；卡图卢斯讥讽的人	Egnatium
 LXII	indecl.	NUM	sixty-two; poem number	六十二；诗篇编号	LXII
 LXIII	indecl.	NUM	sixty-three; poem number	六十三；诗篇编号	LXIII
 LXVII	indecl.	NUM	sixty-seven; poem number	六十七；诗篇编号	LXVII
@@ -1491,7 +1491,7 @@ Hythlodaeus	Hythlodaei	N	Hythlodaeus, fictional traveler in Utopia	希斯拉德�
 Syphograntus	Syphogranti	N	syphogrant, Utopian official	摄护格朗特；乌托邦官员	Syphograntorum Syphogranti Syphograntis
 pronuncio	pronunciare, pronunciavi, pronunciatum	V	to pronounce, declare	宣布；宣告	pronunciant
 uicinus	uicina, uicinum	ADJ	nearby, neighboring	邻近的；附近的	uiciniora
-simplex	simplex, simplex	ADJ	simple, plain	简单的；朴素的	simplicior simplicioribus
+simplex	simplex, simplex	ADJ	simple, plain	简单的；朴素的	simplicior simplicioribus simplicissimum
 encomium	encomii	N	encomium, praise	颂词；赞颂	ENCOMIUM encomiis
 kolakia	indecl.	N	flattery	谄媚；奉承	kolakia
 undenam	indecl.	ADV	from where, whence	从何处；从哪里	undenam
@@ -1501,7 +1501,7 @@ connaturalis	connaturalis, connaturale	ADJ	connatural, innate	天生的；固有
 recens	recens, recens	ADJ	recent, fresh	新近的；新鲜的	recentiores
 superinduco	superinducere, superinduxi, superinductum	V	to superinduce, add	引入；附加	superinducere
 calendaris	calendaris, calendare	ADJ	of the calendar, relating to the measurement of time	历法的；计时的	calendare
-struthio	struthionis	N	ostrich	鸵鸟	struthiones
+struthio	struthionis	N	ostrich	鸵鸟	struthiones struthionem
 diaphanus	diaphana, diaphanum	ADJ	transparent	透明的	diaphana diaphanum
 ostensivus	ostensiva, ostensivum	ADJ	ostensive, demonstrative	显示的；示范的	ostensivae ostensivas Ostensiva
 mistura	misturae	N	mixture	混合物；混合	Mistura misturis
@@ -1553,7 +1553,7 @@ Epher	indecl.	N	Epher, a biblical personal name	以弗；人名	Epher
 Taphnes	Taphnis	N	Tahpenes, an Egyptian queen	答比匿；埃及王后	Taphnes
 Ahias	Ahiae	N	Ahijah the Shilonite, a prophet	亚希雅；示罗先知	Ahias Ahiam
 Silonites	Silonitae	N	Shilonite, inhabitant of Shiloh	示罗人；示罗居民	Silonitis
-Thesbites	Thesbitae	N	Tishbite, inhabitant of Tishbe	提斯比人；以利亚的称号	Thesbiten
+Thesbites	Thesbitae	N	Tishbite, inhabitant of Tishbe	提斯比人；以利亚的称号	Thesbiten Thesbites
 Jemla	Jemlae	N	Imlah, father of Micaiah	音拉；米该雅之父	Jemla
 Chanaana	Chanaanae	N	Chenaanah, father of Zedekiah	基拿拿；西底家之父	Chanaana
 Amelech	indecl.	N	Ammelech, a biblical person	哈米勒；人名	Amelech
@@ -1583,11 +1583,11 @@ Ahaz	indecl.	N	Ahaz, a descendant of Micah	亚哈斯；米迦后裔	Ahaz
 Hasebia	Hasebiae	N	Hashabiah, a Levite	哈沙比雅；利未人	Hasebia
 Saphatia	Saphatiae	N	Shephatiah, a Haruphite	示法提雅；哈鲁弗人	Saphatia
 Semiramoth	indecl.	N	Shemiramoth, a Levite musician	示米拉末；利未乐师	Semiramoth
-Maasias	Maasiae	N	Maaseiah, a Levite musician	玛西雅；利未乐师	Maasiam
+Maasias	Maasiae	N	Maaseiah, a Levite musician	玛西雅；利未乐师	Maasias
 Ahimelech	indecl.	N	Ahimelech, son of Abiathar	亚希米勒；亚比亚他之子	Ahimelech
 Harim	indecl.	N	Harim, a priestly course	哈琳；祭司班次	Harim
 Subaël	indecl.	N	Shubael, a Levite	书巴业；利未人	Subaël
-Hasabias	Hasabiae	N	Hashabiah, a son of Jeduthun	哈沙比雅；耶杜顿之子	Hasabias
+Hasabias	Hasabiae	N	Hashabiah, a son of Jeduthun	哈沙比雅；耶杜顿之子	Hasabias Hasabiam
 Ophel	Ophel	N	Ophel, a quarter of Jerusalem	俄斐勒；耶路撒冷城区	Ophel
 Mathanias	Mathaniae	N	Mattaniah, a descendant of Asaph	玛探雅；亚萨后裔	Mathanias
 Sassabasar	indecl.	N	Sheshbazzar, prince of Judah	设巴萨；犹大首领	Sassabasar
@@ -1600,7 +1600,7 @@ Beelteem	indecl.	N	chancellor, title of Rehum	省长；利宏的官衔	Beelteem
 Samsai	indecl.	N	Shimshai, a scribe	伸帅；书记	Samsai
 Thathanai	indecl.	N	Tattenai, governor beyond the River	达乃；河西总督	Thathanai
 Stharbuzanai	indecl.	N	Shethar-bozenai, an official	示他波斯乃；官员	Stharbuzanai
-Amarias	Amariae	N	Amariah, a priestly ancestor	亚玛利雅；祭司先祖	Amariæ
+Amarias	Amariae	N	Amariah, a priestly ancestor	亚玛利雅；祭司先祖	Amariæ Amariam
 Nathinaei	Nathinaeorum	N	Nethinim, temple servants	尼提宁；殿役	Nathinæis
 Melluch	indecl.	N	Malluch, a Levite returning from exile	玛鹿；归回的利未人	Melluch
 Hananeel	indecl.	N	Hananeel, a tower in Jerusalem's wall	哈楠业楼；耶路撒冷城楼	Hananeel
@@ -1706,7 +1706,7 @@ Ithaca	Ithacae	N	Ithaca, island of Odysseus	伊萨卡；奥德修斯的岛	Ithac
 Pomponius	Pomponii	N	Pomponius; Roman family name	庞波尼乌斯；罗马姓氏	Pomponii Pomponium Pomponio
 indoctus	indocta, indoctum	ADJ	unlearned, ignorant	无学问的；无知的	indoctior
 Cocytus	Cocyti	N	Cocytus; river of wailing in the underworld	科库托斯；冥河	Cocyti
-Sisyphus	Sisyphi	N	Sisyphus; mythical king punished in the underworld	西西弗斯；冥界受罚之王	Sisyphus Sisyphe Sisyphon
+Sisyphus	Sisyphi	N	Sisyphus; mythical king punished in the underworld	西西弗斯；冥界受罚之王	Sisyphus Sisyphe Sisyphon Sisyphi
 Rhadamanthus	Rhadamanthi	N	Rhadamanthus; mythical judge of the underworld	拉达曼提斯；冥界判官	Rhadamanthus
 Matuta	Matutae	N	Matuta; Roman goddess of dawn	马图塔；罗马黎明女神	Matuta
 Fidius	Fidii	N	Fidius; Roman god of good faith	菲狄乌斯；罗马信义之神	Fidius
@@ -1735,7 +1735,7 @@ sanatio	sanationis	N	healing, cure	治愈；治疗	sanatio
 Clastidium	Clastidii	N	Clastidium; town in Cisalpine Gaul	克拉斯蒂迪乌姆；高卢城镇	Clastidium
 poeta	poetae	N	poet	诗人	poŒtam poŒtae
 Ponticus	Pontica, Ponticum	ADJ	Pontic, of Pontus	本都的；黑海的	Ponticus Pontica Ponticae
-acer	acris, acre	ADJ	sharp, bitter, fierce	尖锐的；猛烈的	acerrumis
+acer	acris, acre	ADJ	sharp, bitter, fierce	尖锐的；猛烈的	acerrumis acerrumus
 Speusippus	Speusippi	N	Speusippus; Plato's successor	斯彪西波；柏拉图继承者	Speusippo
 Syracusanus	Syracusana, Syracusanum	ADJ	Syracusan, of Syracuse	叙拉古的；叙拉古人	Syracusanorum Syracusanis
 Anacharsis	Anacharsis	N	Anacharsis; Scythian sage	阿那卡西斯；斯基泰贤人	Anacharsis
@@ -1836,7 +1836,7 @@ Tritonis	Tritonidis	N	Tritonis, Athena	特里托尼斯；雅典娜	Tritonidis Tr
 Dardanidae	Dardanidum	N	the Dardanians, Trojans	达耳达诺斯人；特洛伊人	Dardanidum
 Sinon	Sinonis	N	Sinon, Greek	西农；希腊人	Sinon
 Rhipeus	Rhipei	N	Rhipeus, Trojan	里佩乌斯；特洛伊人	Rhipeus
-Pelias	Peliae	N	Pelias, Trojan companion of Aeneas	珀利阿斯；埃涅阿斯的特洛伊同伴	Pelias
+Pelias	Peliae	N	Pelias, Trojan companion of Aeneas	珀利阿斯；埃涅阿斯的特洛伊同伴	Pelias Pelia
 Anius	Anii	N	Anius, king and priest	阿尼乌斯；国王祭司	Anius
 Dardania	Dardaniae	N	Dardania, Troy	达耳达尼亚；特洛伊	Dardania
 Pelorus	Pelori	N	Pelorus, cape in Sicily	佩洛鲁斯；西西里海角	Pelori
@@ -1911,7 +1911,7 @@ Erycina	-ae	N	Erycina, epithet of Venus	厄律基娜；维纳斯别名	Erycina
 Sicania	-ae	N	Sicania, Sicily	西卡尼亚；西西里	Sicaniam
 Arachne	-es	N	Arachne, weaver turned to spider	阿拉克涅；化为蜘蛛的织女	Arachnes
 Cinyras	-ae	N	Cinyras, father of Myrrha	喀倪拉斯；密耳拉之父	Cinyran
-Sparte	Spartes	N	Sparta, city in Laconia	斯巴达；拉科尼亚城市	Sparte
+Sparte	Spartes	N	Sparta, city in Laconia	斯巴达；拉科尼亚城市	Sparte Sparten
 Minyae	Minyarum	N	Minyans, ancient Thessalian people	米尼亚人；米尼埃斯人	Minyae
 sanus	sana, sanum	ADJ	sound, sane	健全的；理智的	sanior
 Aesonides	Aesonidae	N	son of Aeson, Jason	埃宋之子；伊阿宋	Aesoniden Aesonides
@@ -1979,7 +1979,7 @@ creo	creare, creavi, creatum	V	to create, make	创造；产生	creatast
 percolo	percolare, percolavi, percolatum	V	to filter, strain	过滤；渗滤	percolatur
 insensilis	insensilis, insensile	ADJ	insensible, without feeling	无感觉的；无知觉的	insensilibus
 putor	putoris	N	stench, rot	臭气；腐烂	putorem
-sum	esse, fui, futurus	V	to be	是；存在	siet
+sum	esse, fui, futurus	V	to be	是；存在	siet fuat
 opus	operis	N	need, work	需要；工作	operest
 coniungo	coniungere, coniunxi, coniunctum	V	to join, unite	连接；结合	coniunctast
 intereo	interire, interii, interitum	V	to perish, die	灭亡；死亡	interiisse
@@ -1988,10 +1988,10 @@ securus	secura, securum	ADJ	free from care, safe	无忧的；安全的	securius
 lucuna	lucunae	N	a lagoon, pool	潟湖；水池	lucunas
 mirus	mira, mirum	ADJ	wonderful, strange	奇妙的；奇怪的	mirumst
 Babylonicus	Babylonica, Babylonicum	ADJ	Babylonian	巴比伦的	Babylonica
-contractus	contracta, contractum	ADJ	contracted, narrow	收缩的；狭窄的	contractior
+contractus	contracta, contractum	ADJ	contracted, narrow	收缩的；狭窄的	contractior contractiores
 duriter	indecl.	ADV	harshly, stiffly	生硬地；僵硬地	duriter
 Menander	Menandri	N	Menander, Greek comic poet	米南德；希腊喜剧诗人	Menander
-parcus	parca, parcum	ADJ	sparing, thrifty	节俭的；吝啬的	parcissimus
+parcus	parca parcum	ADJ	sparing, moderate	节俭的；适度的	parcior
 quantumlibet	indecl.	ADV	as much as you please	任意多；无论多少	quantumlibet
 ingratus	ingrata, ingratum	ADJ	ungrateful	忘恩负义的	ingratissimi
 quantuluscumque	quantulacumque, quantulumcumque	ADJ	however little	无论多么少的；无论多么小的	quantulumcumque
@@ -2017,7 +2017,7 @@ Nicaeenses	Nicaeensium	N	the Nicaeans	尼西亚人	Nicaeenses Nicaeensibus
 librator	libratoris	N	leveler; surveyor	水准测量员；测量员	libratorem
 Flavius	Flavi	N	Flavius, Roman name	弗拉维乌斯；罗马人名	Flavius Flavio
 Iuliopolitani	Iuliopolitanorum	N	the people of Juliopolis	尤利奥波利斯人	Iuliopolitanis
-Paulinus	Paulini	N	Paulinus, Roman name	保利努斯；罗马人名	Paulinus Paulino
+Paulinus	Paulini	N	Paulinus, Roman name	保利努斯；罗马人名	Paulinus Paulino PAVLINVM
 modeste	modestius	ADV	modestly; with restraint	谦逊地；节制地	modestius
 Anicius	Anicii	N	Anicius Maximus, proconsul	阿尼基乌斯；总督	Anicius
 professor	professoris	N	teacher; professor	教师；教授	professoribus
@@ -2057,7 +2057,7 @@ Adeodatus	Adeodati	N	Adeodatus, son of Augustine	阿德奥达图斯；奥古斯�
 persisto	persistere, perstiti	V	to persist, continue	坚持；持续	persistam
 scriptio	scriptionis	N	writing, composition	写作；记述	scriptione
 Welatabi	Welataborum	N	the Welatabi, a Slavic tribe	韦拉塔比人；斯拉夫部落	Welatabi
-Huni	Hunorum	N	the Huns	匈人	Hunos
+Huni	Hunorum	N	Huns	匈人	Hunis
 Scottus	Scotti	N	a Scot	苏格兰人	Scottorum
 eleimosina	eleimosinae	N	alms	施舍；救济	eleimosinae eleimosinam
 Cantuariensis	Cantuariensis, Cantuariense	ADJ	of Canterbury	坎特伯雷的	CANTUARIENSIS
@@ -2088,7 +2088,7 @@ Chymicus	Chymici	N	alchemist	炼金术士	Chymici
 palpatio	palpatiōnis	N	fumbling; groping	摸索；试探	palpatio
 penitus	indecl.	ADV	deeply; thoroughly	深入地；彻底地	penitius
 indefinitus	indefinita, indefinitum	ADJ	indefinite; vague	不确定的；模糊的	indefinitum indefinitam
-tormentarius	tormentaria, tormentarium	ADJ	of artillery; pertaining to engines of war	火炮的；攻城器械的	tormentarii
+tormentarius	tormentaria, tormentarium	ADJ	of artillery; pertaining to siege engines	火炮的；攻城器械的	tormentario
 redargutio	redargutionis	N	refutation; confutation	反驳；驳斥	redargutione
 fundamentalis	fundamentale	ADJ	fundamental	根本的；基础的	fundamentales
 similaris	similaris, similare	ADJ	similar; like	相似的；类似的	similarium similaribus similaria
@@ -2107,7 +2107,7 @@ chymicus	chymica, chymicum	ADJ	chemical; alchemical	化学的；炼金的	chymic
 dissimilaris	dissimilaris, dissimilare	ADJ	dissimilar	不相似的；不同的	dissimilares
 commisceo	commiscere, commiscui, commistum	V	mix together; blend	混合；掺和	commista
 polychrestus	polychresta, polychrestum	ADJ	of many uses; versatile	多用途的；用途广泛的	Polychrestae
-Galileus	Galilei	N	Galileo (Galileo Galilei, Italian astronomer)	伽利略；意大利天文学家	Galilei
+Galileus	Galilei	N	Galileo (Galileo Galilei, Italian astronomer)	伽利略；意大利天文学家	Galilei Galileus
 Mediceus	Medicea, Mediceum	ADJ	Medicean; of the Medici	美第奇的；美第奇家族的	MEDICEA
 dal	indecl.	PREP	from the; by the (Italian)	从该处；由该人	dal
 vigesimus	vigesima, vigesimum	NUM	twentieth	第二十	vigesimam
@@ -2123,11 +2123,11 @@ distincte	indecl.	ADV	distinctly; clearly	清晰地；分明地	distinctissime
 volo	velle, volui	V	to wish; to want	愿意；想要	volendum
 possibilitas	possibilitatis	N	possibility	可能性	possibilitatem
 partialis	partialis, partiale	ADJ	partial	部分的；局部的	partialis
-melancholia	melancholiæ	N	melancholy	忧郁；忧郁症	melancholiam
+melancholia	melancholiæ	N	melancholy	忧郁；忧郁症	melancholiam melancholia
 poenitentia	poenitentiæ	N	repentance; regret	悔改；懊悔	pônitentia pônitentiæ
 praetereo	praeterire, praeterii, praeteritum	V	to pass by; to elapse	经过；逝去	præteriisse
 eccentricus	eccentrica, eccentricum	ADJ	eccentric; having a different center	偏心的；不同心的	eccentricis
-hicce	hæcce, hocce	PRON	this very; this here	这个；此	hæcce hicce
+hicce	hæcce, hocce	PRON	this very; this here	这个；此	hæcce hicce hacce
 aliqualis	aliqualis, aliquale	ADJ	of some kind; of some degree	某种的；某种程度的	aliqualem
 sextuplus	sextupla, sextuplum	ADJ	sixfold	六倍的	sextuplo
 EAF	indecl.	N	geometric figure label (semicircle EAF)	半圆标记	EAF
@@ -2225,8 +2225,8 @@ Cetura	Ceturæ	N	Keturah, wife of Abraham	基土拉；亚伯拉罕之妻	Ceturæ
 Duma	indecl.	N	Dumah, a son of Ishmael	度玛；以实玛利之子	Duma
 Naphis	indecl.	N	Naphish, a son of Ishmael	拿非施；以实玛利之子	Naphis
 Bala	Balæ	N	Bilhah, Rachel's maid	辟拉；拉结的使女	Balam
-Ephrata	Ephratæ	N	Ephrath, a place	以法他；地名	Ephratam
-Zelpha	Zelphæ	N	Zilpah, handmaid of Leah	悉帕；利亚的婢女	Zelphæ
+Ephrata	Ephratæ	N	Ephrath, a place	以法他；地名	Ephratam Ephrata
+Zelpha	Zelphæ	N	Zilpah, handmaid of Leah	悉帕；利亚的婢女	Zelphæ Zelpham
 Ihelon	indecl.	N	Jalam, son of Oholibamah	雅兰；阿何利巴玛之子	Ihelon
 Sepho	indecl.	N	Zepho, son of Eliphaz	洗玻；以利法之子	Sepho
 Meza	indecl.	N	Meza, son of Reuel	米撒；流珥之子	Meza
@@ -2429,7 +2429,7 @@ Calvisius	-ī	N	Calvisius, Roman name	卡尔维西乌斯；罗马人名	Calvisiu
 Aliacmon	-onis	N	Aliacmon, river in Macedonia	阿里阿克蒙河；马其顿河流	Aliacmonem
 Ambracia	-ae	N	Ambracia, city in Epirus	安布拉基亚；伊庇鲁斯城市	Ambraciam
 Acarnania	-ae	N	Acarnania, region of Greece	阿卡纳尼亚；希腊地区	Acarnania
-Puteoli	-ōrum	N	Puteoli, city in Campania	普特奥利；坎帕尼亚城市	Puteolis
+Puteoli	-ōrum	N	Puteoli, city in Campania	普特奥利；坎帕尼亚城市	Puteolis Puteolos
 Genusus	-ī	N	Genusus, river in Illyria	格努苏斯河；伊利里亚河流	Genusum
 Heraclia	-ae	N	Heraclia, city in Macedonia	赫拉克利亚；马其顿城市	Heracliam
 Candavia	-ae	N	Candavia, region in Illyria	坎达维亚；伊利里亚地区	Candaviae
@@ -2445,7 +2445,7 @@ loquor	loqui, locutus sum	V	to speak	说话；谈论	locuntur loquontur
 clarus	clara, clarum	ADJ	clear; famous	清楚的；著名的	clarissumi
 Pomptinus	-ī	N	Pomptinus, Roman name	蓬普提努斯；罗马人名	Pomptinum Pomptino
 Reatinus	Reatina, Reatinum	ADJ	of Reate	雷阿特的；雷阿特地区的	Reatina
-Umbrenus	Umbreni	N	Umbrenus, Roman name	翁布雷努斯；罗马人名	Umbrenum
+Umbrenus	Umbreni	N	Umbrenus, Roman name	翁布雷努斯；罗马人名	Umbrenum Umbreno
 Neapolitanus	Neapolitana, Neapolitanum	ADJ	of Naples	那不勒斯的；那不勒斯人	Neapolitanos Neapolitanis Neapolitani
 scenicus	scenica, scenicum	ADJ	of the stage; theatrical	舞台的；戏剧的	scenicis
 quantuscumque	quantacumque, quantumcumque	ADJ	however great	无论多大；无论多少	quantacumque
@@ -2510,112 +2510,1528 @@ Leukothea	Leukotheae	N	Leucothea, sea goddess	琉科忒亚；海神	Leukothea
 procreatio	procreationis	N	procreation	生育；繁衍	procreatio
 Phidias	Phidiae	N	Phidias, Athenian sculptor	菲迪亚斯；雅典雕刻家	Phidias
 idea	ideae	N	idea, form	理念；形式	idean
+Cineas	Cineae	N	Cineas, envoy of Pyrrhus	基涅阿斯；皮洛士的使节	Cineas
+Lucanus	Lucana, Lucanum	ADJ	Lucanian	卢卡尼亚的	Lucani
 Caria	Cariae	N	Caria, region of Asia Minor	卡里亚；小亚细亚地区	Cariae
 Callimachus	Callimachi	N	Callimachus, Greek poet	卡利马科斯；希腊诗人	Callimachus
+Leonidas	Leonidae	N	Leonidas, king of Sparta	列奥尼达；斯巴达国王	Leonidas
+Leuctra	Leuctrorum	N	Leuctra, town in Boeotia	留克特拉；维奥蒂亚城镇	Leuctra
+Alcidamas	Alcidamantis	N	Alcidamas, Greek rhetorician	阿尔基达马斯；希腊修辞学家	Alcidamas
+exquisite	indecl.	ADV	carefully, elaborately	精细地；深入地	exquisitius
+Iphigenia	Iphigeniae	N	Iphigenia, daughter of Agamemnon	伊菲革涅亚；阿伽门农之女	Iphigenia
 Ariston	Aristonis	N	Ariston of Chios, Stoic philosopher	阿里斯顿；斯多葛哲学家	Aristonem Ariston
+Philoctetes	Philoctetae	N	Philoctetes, Greek hero	菲罗克忒忒斯；希腊英雄	Philoctetam Philoctetae
+inbutus	inbuta, inbutum	ADJ	imbued, soaked	浸染的；浸透的	inbutae inbuta inbutus
+extabesco	extabescere, extabui	V	waste away, decay	消瘦；衰亡	extabuit
+Nemeaeus	Nemeaea, Nemeaeum	ADJ	Nemean	涅墨亚的	Nemeaeus Nemeaeo
+vulcanius	vulcania, vulcanium	ADJ	of Vulcan	伏尔甘的；火神的	vulcaniis
+Patroclus	Patrocli	N	Patroclus, companion of Achilles	帕特洛克罗斯；阿喀琉斯之友	Patricoles
+Heracleotes	Heracleotae	N	a native of Heraclea	赫拉克利亚人	Heracleotes
+Celtiberi	Celtiberorum	N	the Celtiberians, people of Spain	凯尔特伊比利亚人；西班牙部族	Celtiberi
+perniciosus	perniciosa, perniciosum	ADJ	destructive, dangerous	有害的；危险的	perniciosiores perniciosior
+Alcmaeon	Alcmaeonis	N	Alcmaeon, legendary seer and matricide	阿尔克迈翁；传说中的先知	Alcmaeonem
+escō	escere	V	to be, come to be	是；成为	escit
+Callisthenes	Callisthenis	N	Callisthenes of Olynthus, historian and companion of Alexander	卡利斯提尼；亚历山大的史官	Callisthenem
+Oenomaus	Oenomai	N	Oenomaus, king of Pisa, father of Hippodamia	俄诺玛俄斯；希波达弥亚之父	Oenomao
+praemeditatio	praemeditationis	N	premeditation, anticipation	预先思虑；预想	praemeditationem
+productus	producta, productum	ADJ	prolonged, extended	延长的；持久的	productior
+Agamemno	Agamemnonis	N	Agamemnon, king of Mycenae	阿伽门农；迈锡尼王	Agamemno
+Homericus	Homerica, Homericum	ADJ	Homeric	荷马的；荷马式的	Homericus
+Aeschines	Aeschinis	N	Aeschines, Athenian orator	埃斯基涅斯；雅典演说家	Aeschines
+Bellerophon	Bellerophontis	N	Bellerophon, hero who slew the Chimera	柏勒洛丰；英雄	Bellerophonte
+Hecuba	Hecubae	N	Hecuba, wife of Priam	赫卡柏；普里阿摩斯之妻	Hecubam Hecuba
+gravis	gravis, grave	ADJ	weighty, serious	有分量的；严重的	gravissumus
 opinatio	opinationis	N	opinion, supposition	意见；臆断	Opinationem opinatio
+enim	—	CONJ	for, indeed	因为；确实	enirn
+breviter	indecl.	ADV	briefly	简短地；简略地	brevissume
+placatio	placationis	N	appeasement, calming	安抚；平息	placatione
+Argonauta	Argonautae	N	an Argonaut	阿尔戈英雄；阿尔戈号船员	Argonautarum
 opinabilis	opinabile	ADJ	opinable, based on opinion	意见性的；可臆断的	opinabilis opinabile
+Heraclides	Heraclidae	N	Heraclides Ponticus, philosopher and pupil of Plato	赫拉克利德斯；柏拉图弟子	Heraclides
+Leon	Leontis	N	Leon, prince of Phlius	勒翁；弗利乌斯首领	Leonte
+laudabiliter	indecl.	ADV	praiseworthily	值得称赞地；可嘉地	laudabiliter
+Antisthenes	Antisthenis	N	Antisthenes, Cynic philosopher	安提斯泰尼；犬儒派哲学家	Antisthenes
+praedicabilis	praedicabilis, praedicabile	ADJ	praiseworthy, to be boasted of	可夸耀的；值得称道的	praedicabile
+duodequadraginta	indecl.	NUM	thirty-eight	三十八	Duodequadraginta
+Damocles	Damoclis	N	Damocles, courtier of Dionysius	达摩克利斯；狄奥尼修斯之臣	Damocles
+nostras	nostratis	N	a fellow countryman	本国人；同胞	nostrates
+Scythicus	Scythica, Scythicum	ADJ	Scythian	斯基泰的；斯基泰人的	Scythicum Scythicis
 Arcesilas	Arcesilae	N	Arcesilaus, founder of the New Academy	阿尔克西拉乌斯；新学园创始人	Arcesilas
+Diodotus	Diodoti	N	Diodotus, blind Stoic philosopher	狄奥多图斯；斯多葛哲学家	Diodotus
+Tiresias	Tiresiae	N	Tiresias, blind Theban seer	提瑞西阿斯；忒拜先知	Tiresiam
+Thales	Thaletis	N	Thales, pre-Socratic philosopher	泰勒斯；古希腊哲学家	Thales Thale
+Milesius	Milesia, Milesium	ADJ	Milesian, of Miletus	米利都的；米利都人的	Milesius
+Anaximenes	Anaximenis	N	Anaximenes; pre-Socratic philosopher	阿那克西美尼；古希腊哲学家	Anaximenes
+Xenophanes	Xenophanis	N	Xenophanes; pre-Socratic philosopher	色诺芬尼；古希腊哲学家	Xenophanes
+Parmenides	Parmenidis	N	Parmenides; pre-Socratic philosopher	巴门尼德；古希腊哲学家	Parmenides Parmenidis
+prolempsis	prolempsis	N	preconception, anticipation	预想；先入之见	prolempsin
+praestans	praestans, praestans	ADJ	excellent, outstanding	卓越的；杰出的	praestantissumam
+isonomia	isonomiae	N	equal distribution; equality	均等；平等	isonomian
+Lycium	Lyciī	N	Lyceum; gymnasium of Aristotle	吕克昂；亚里士多德学园	Lycio
+Neocles	Neoclis	N	Neocles; father of Epicurus	涅俄克勒斯；伊壁鸠鲁之父	Neocles
+Hammon	Hammonis	N	Ammon; Egyptian god	阿蒙；埃及神	Hammonis
+Seriphus	Seriphī	N	Seriphus; Aegean island	塞里福斯岛；爱琴海岛屿	Seriphi Seriphon
+Euhemerus	Euhemerī	N	Euhemerus; mythographer	欧赫迈罗斯；神话作家	Euhemero
 Perses	Persae	N	Perses; Perseus, king of Macedon	珀尔修斯；马其顿王	Persem
+Locri	Locrorum	N	Locri; people of Locris	洛克里人；洛克里斯居民	Locri Locros
+reprendo	reprendere, reprendi, reprensum	V	to blame, censure	责备；谴责	reprendendum
+perlucidus	perlucida, perlucidum	ADJ	very bright; transparent	明亮的；透明的	perlucidior
+qui	quae, quod	PRON	who; which	谁；哪个	quoi
+pyramis	pyramidis	N	pyramid	金字塔；棱锥体	pyramidem pyramidum
+pulcher	pulchra, pulchrum	ADJ	beautiful; fair	美丽的；漂亮的	pulcherruma
+Portunus	Portunī	N	Portunus; god of harbours	波尔图努斯；港口神	Portunus
+Olympias	Olympiadis	N	Olympiad; four-year period	奥林匹亚德；四年周期	Olympiadis
+Bootes	Bootae	N	Boötes; constellation	牧夫座；星座	Bootes Booten
+laeuus	laeua, laeuum	ADJ	left	左的；左侧的	laeum
+Procyon	Procyonis	N	Procyon; star	南河三；恒星	Procyon
+edo	edere	V	to eat	吃；食用	east aeditis
+pina	pinae	N	pen shell; mussel	江珧；贝类	Pina
+raritas	raritatis	N	rarity; thinness	稀疏；稀薄	raritas raritatis raritatem
+Tyndarides	Tyndaridae	N	Tyndarid; son of Tyndareus	廷达里得斯；廷达瑞俄斯之子	Tyndaridas
 Siciliensis	Siciliense	ADJ	Sicilian	西西里的	Siciliensi
+Brittannicus	Brittannica, Brittannicum	ADJ	British	不列颠的；英国的	Brittannici
+quartana	quartanae	N	quartan fever	四日热；疟疾	quartanas
+sancte	indecl.	ADV	holily, reverently	神圣地；虔敬地	sanctissume
 Serapis	Serapis	N	Serapis; Egyptian god	塞拉皮斯；埃及神	Serapim
+Mnemosyne	Mnemosynēs	N	Mnemosyne; goddess of memory	谟涅摩绪涅；记忆女神	Mnemosyne
+Anteros	Anterotis	N	Anteros, god of requited love	安忒洛斯；爱神	Anteros
+Aquillius	Aquilli	N	Aquillius, Roman name	阿奎利乌斯；罗马人名	Aquillius
+meracus	meraca, meracum	ADJ	unmixed, pure	未掺水的；纯的	meracius
 apertus	aperta, apertum	ADJ	open, plain	公开的；明显的	apertissuma
+Pisistratus	Pisistrati	N	Pisistratus, tyrant of Athens	庇西特拉图；雅典僭主	Pisistratus
+Ganges	Gangis	N	Ganges, river in India	恒河；印度河流	Gangem Gange
+Thraeces	Thraecum	N	Thracians	色雷斯人；色雷斯居民	Thraeces
 Scythae	Scytharum	N	Scythians	斯基泰人；塞西亚人	Scythis
+Marathonius	Marathonia, Marathonium	ADJ	Marathonian, of Marathon	马拉松的；马拉松战役的	Marathonia
+Thucydides	Thucydidis	N	Thucydides, Athenian historian	修昔底德；雅典历史学家	Thucydides Thucydidem
+Mardonius	Mardoni	N	Mardonius, Persian general	马多尼乌斯；波斯将军	Mardonius
+Andocides	Andocidis	N	Andocides, Athenian	安多基德斯；雅典人	Andocidi
+Ionia	Ioniae	N	Ionia, region of Asia Minor	伊奥尼亚；小亚细亚地区	Ioniam
+Lycus	Lyci	N	Lycus, father of Thrasybulus	吕科斯；色拉西布洛斯之父	Lyci
+Thrasybulus	Thrasybuli	N	Thrasybulus, Athenian general	色拉西布洛斯；雅典将军	Thrasybulus
+Cyme	Cymes	N	Cyme, a city in Aeolis	居梅；埃奥利斯城镇	Cymen
+Philocles	Philoclis	N	Philocles, Athenian admiral	菲洛克勒斯；雅典海军将领	Philocles
+Pharnabazus	Pharnabazi	N	Pharnabazus, Persian satrap	法尔纳巴祖斯；波斯总督	Pharnabazum Pharnabazo
+Boeotii	Boeotiorum	N	Boeotians	维奥蒂亚人；玻俄提亚人	Boeotii
+musice	musices	N	music	音乐；音乐艺术	musicen
+Thebani	Thebanorum	N	Thebans	底比斯人；忒拜人	Thebanos
+Meneclides	Meneclidis	N	Meneclides, Theban	墨涅克利德斯；底比斯人	Meneclides
+Pelopidas	Pelopidae	N	Pelopidas, Theban general	佩洛皮达斯；底比斯将军	Pelopida
+Tamphilus	Tamphili	N	Tamphilus, Roman cognomen	坦菲卢斯；罗马姓氏	Tamphilo
+Sullanus	Sullana, Sullanum	ADJ	Sullan, of Sulla	苏拉的；苏拉派的	Sullanis Sullanae
+Volumnius	Volumni	N	Volumnius, Roman name	沃卢姆尼乌斯；罗马人名	Volumnio
+Servilia	Serviliae	N	Servilia, mother of Brutus	塞尔维利娅；布鲁图斯之母	Serviliam
+laboriosus	laboriosa, laboriosum	ADJ	laborious, toilsome	费力的；辛苦的	laboriosius
+Drusilla	Drusillae	N	Drusilla, Roman woman	德鲁西拉；罗马女子	Drusilla Drusillam
+Appius	Appia, Appium	ADJ	Appian, of Appius	阿庇乌斯的；阿庇亚的	Appiam
+parvus	parva, parvum	ADJ	small, little	小的；少的	minuma
+Orestilla	Orestillae	N	Orestilla, Roman woman	奥瑞斯提拉；罗马女子	Orestillae
 Vargunteius	Varguntei	N	Vargunteius; Roman conspirator	瓦尔贡泰乌斯；喀提林同谋	Vargunteius
+suusmet	suamet, suummet	PRON	one's very own	自己本人的；自己的	suamet
+Camers	Camertis	N	a native of Camerinum	卡梅里努姆人	Camertem
+Creticus	Cretica, Creticum	ADJ	Cretan	克里特的；克里特岛的	Creticus Creticum
 Faesulanus	Faesulana, Faesulanum	ADJ	of Faesulae	法埃苏莱的；菲耶索莱的	Faesulanum
+Cornificius	Cornificii	N	Cornificius; Roman name	科尔尼菲基乌斯；罗马人名	Cornificio
 Annius	Annii	N	Annius; Roman name	安尼乌斯；罗马氏族名	Annio
+Porcius	Porcia, Porcium	ADJ	Porcian; of Porcius	波尔基乌斯的；波尔基亚法	Porcia
+Mastanabal	Mastanabalis	N	Mastanabal; Numidian prince	马斯塔纳巴尔；努米底亚王子	Mastanabalis
+Syphax	Syphacis	N	Syphax; Numidian king	西法克斯；努米底亚王	Syphacem
+Catabathmos	Catabathmi	N	Catabathmos; region of Africa	卡塔巴特摩斯；非洲地名	Catabathmon
+Muluccha	Mulucchae	N	Muluccha; African river	穆卢卡河；非洲河流	Muluccham
 Massiva	Massivae	N	Massiva; Numidian prince	马西瓦；努米底亚王子	Massiva Massivae
+Turpilius	Turpilii	N	Turpilius; Roman prefect	图尔皮利乌斯；罗马长官	Turpilium Turpilius
+Leptis	Leptis	N	Leptis; African city	莱普提斯；非洲城市	Lepti
+Philaenus	Philaeni	N	Philaenus; Carthaginian brother	菲莱尼；迦太基兄弟	Philaenis
+Capsensis	Capsensis, Capsense	ADJ	of Capsa	卡普萨的；卡普萨人的	Capsensium
+Pylaemenes	Pylaemenis	N	Pylaemenes; Paphlagonian leader	皮莱墨涅斯；帕夫拉戈尼亚首领	Pylaemene
+Hadriaticus	Hadriatica, Hadriaticum	ADJ	Adriatic	亚得里亚海的；亚得里亚的	Hadriatici
+Faustulus	Faustuli	N	Faustulus; shepherd of Romulus	浮斯图卢斯；罗慕路斯养父	Faustulo
 Geryon	Geryonis	N	Geryon; mythical giant	革律翁；神话巨人	Geryone
+venerabilis	venerabilis, venerabile	ADJ	venerable	可敬的；受尊敬的	venerabilior
+Potitius	Potitii	N	Potitius; Roman family	波提提乌斯；罗马家族	Potitii Potitius
+Crustuminus	Crustumina, Crustuminum	ADJ	of Crustumerium	克鲁斯图梅里乌姆的；克鲁斯图梅里乌姆人的	Crustumini
+Hostius	Hostii	N	Hostius; Roman leader	霍斯提乌斯；罗马首领	Hostius
+Titienses	Titiensium	N	Titienses, a Roman tribe of Sabine origin	提提恩斯部族；萨宾人组成的罗马部族	Titienses
+Proculus	Proculi	N	Proculus; Roman senator	普罗库卢斯；罗马元老	Proculus
+Gradiuus	Gradiui	N	Gradiuus; epithet of Mars	格拉迪乌斯；玛尔斯称号	Gradiuo Gradiuumque
 Cluilius	Cluilii	N	Cluilius; king of Alba	克卢伊利乌斯；阿尔巴王	Cluilius
+Horatius	Horatia, Horatium	ADJ	Horatian; of Horatius	霍拉提乌斯的；霍拉提亚的	Horatiae
+Feronia	Feroniae	N	Feronia, an Italic goddess	费罗尼亚；意大利女神	Feroniae Feronia
+Politorium	Politori	N	Politorium, a Latin town	波利托里乌姆；拉丁城镇	Politorium
+Quirinalis	Quirinalis, Quirinale	ADJ	Quirinal, of the Quirinal hill	奎里纳尔山的	Quirinalem
+Viminalis	Viminalis, Viminale	ADJ	Viminal, of the Viminal hill	维米纳尔山的	Viminalem
+Gabini	Gabinorum	N	the inhabitants of Gabii	加比伊人；加比伊居民	Gabinorum
+Tarquinia	Tarquiniae	N	Tarquinia, sister of Tarquinius Superbus	塔奎尼娅；塔奎尼乌斯之妹	Tarquinia
+Naevia	Naeviae	N	Naevia, a gate of Rome	纳埃维亚门；罗马城门	Naeuia
+Cloelia	Cloeliae	N	Cloelia, a Roman maiden hostage	克洛埃利娅；罗马少女	Cloelia
+Opiter	Opiteris	N	Opiter, a Roman praenomen	奥皮特尔；罗马人名	Opiter
+mediusfidius	indecl.	INTERJ	by the god of good faith, indeed	凭诚信之神起誓；确实	mediusfidius
+Antias	Antias, Antias	ADJ	of Antium	安提乌姆的；安提乌姆人的	Antiates
+Polusca	Poluscae	N	Polusca, a Volscian town	波卢斯卡；沃尔斯基城镇	Poluscam
+Circeii	Circeiorum	N	Circeii, a Latin town	奇尔切伊；拉丁城镇	Circeios
+Nautius	Nauti	N	Nautius, a Roman name	瑙提乌斯；罗马人名	Nautius
+Veturia	Veturiae	N	Veturia, mother of Coriolanus	维图里娅；科里奥拉努斯之母	Veturiam Veturia
+Volumnia	Volumniae	N	Volumnia, wife of Coriolanus	沃伦尼娅；科里奥拉努斯之妻	Volumnia
+Hernici	Hernicorum	N	Hernici, an Italic people	赫尔尼奇人；意大利部族	Hernici
+Cremera	Cremerae	N	Cremera, a stream near Veii	克雷梅拉；维伊附近溪流	Cremerae Cremera
 Genucius	Genuci	N	Genucius, a Roman name	格努基乌斯；罗马人名	Genucius Genucio
 Duillius	Duilli	N	Duillius, a Roman name	杜伊利乌斯；罗马人名	Duillius
+Hermandica	Hermandicae	N	Hermandica, a Spanish town	赫尔曼迪卡；西班牙城镇	Hermandica
+Arbocala	Arbocalae	N	Arbocala, a Spanish town	阿尔博卡拉；西班牙城镇	Arbocala
+Tagus	Tagi	N	Tagus, a river in Spain	塔古斯河；西班牙河流	Tago Tagus
+Turdetani	Turdetanorum	N	Turdetani, a Spanish people	图尔德塔尼人；西班牙部族	Turdetanis
+Ilergetes	Ilergetum	N	Ilergetes, a Spanish people	伊莱尔格特人；西班牙部族	Ilergetes
 Ausetani	Ausetanorum	N	Ausetani, a Spanish people	奥塞塔尼人；西班牙部族	Ausetanos
+Insubres	Insubrium	N	Insubres, a Gallic people	因苏布雷人；高卢部族	Insubribus
+Herennius	Herenni	N	Herennius, a Roman name	赫伦尼乌斯；罗马人名	Herennium Herennius Herennio
+Tannetum	Tanneti	N	Tannetum, a village near the Po	坦内图姆；波河附近村庄	Tannetum
+ferox	ferox, ferox	ADJ	fierce, savage	凶猛的；残暴的	ferocissimas
 Eryx	Erycis	N	Mount Eryx in Sicily	埃里克斯山；西西里山名	Eryce
-Lanuvium	Lanuvii	N	Lanuvium, town in Latium	拉努维乌姆；拉丁姆城镇	Lanuuium
+Maharbal	Maharbalis	N	Maharbal, Carthaginian general	马哈尔巴；迦太基将领	Maharbalem
+Ticinus	Ticini	N	the Ticinus river	提契诺河	Ticino
+escensio	escensionis	N	landing, disembarkation	登陆；上岸	escensio
+Vibonensis	Vibonensis, Vibonense	ADJ	of Vibo	维博的；维博地区的	Vibonensem
+Emporiae	Emporiarum	N	Emporiae, town in Spain	恩波里埃；西班牙城镇	Emporias
+Lanuvium	Lanuvii	N	Lanuvium, town in Latium	拉努维乌姆；拉丁姆城镇	Lanuui Lanuuium
+Caeretes	Caeretum	N	Caeretes, people of Caere	凯雷人；凯雷居民	Caeretes
+Appia	Appiae	N	the Appian Way	阿庇亚大道	Appia
+Umbria	Umbriae	N	Umbria, region of Italy	翁布里亚；意大利地区	Vmbriam
+Erycinus	Erycina, Erycinum	ADJ	of Eryx	埃里克斯的；埃里克斯山的	Erycinae
+Ocriculum	Ocriculi	N	Ocriculum, town in Umbria	奥克里库卢姆；翁布里亚城镇	Ocriculum
+Sempronius	Semproni	N	Sempronius, Roman name	森普罗尼乌斯；罗马人名	Sempronique
 Casinum	Casini	N	Casinum, town in Latium	卡西努姆；拉丁姆城镇	Casino
+Stellas	Stellatis, Stellate	ADJ	of the Stellate district	斯特拉地区的	Stellatem
+Volturnus	Volturni	N	the Volturnus river	沃尔图诺河	Volturnum Volturno Volturnus
+Carthalo	Carthalonis	N	Carthalo, Carthaginian officer	迦太罗；迦太基军官	Carthalo
+Sinuessa	Sinuessae	N	Sinuessa, town in Campania	西努埃萨；坎帕尼亚城镇	Sinuessa
+Formianus	Formiana, Formianum	ADJ	of Formiae	福尔米埃的；福尔米埃人的	Formiana
+Liternum	Literni	N	Liternum, town in Campania	利特尔努姆；坎帕尼亚城镇	Literni
+Abelux	Abelucis	N	Abelux, Spanish nobleman	阿贝卢克斯；西班牙贵族	Abelux
+Bostar	Bostaris	N	Bostar, Carthaginian name	博斯塔尔；迦太基人名	Bostare
+Floronia	Floroniae	N	Floronia, Roman woman	弗洛罗尼亚；罗马女子	Floronia
+Heraclea	Heracleae	N	Heraclea, city in Italy	赫拉克利亚；意大利城市	Heracleam
+Samos	Sami	N	Samos, island	萨摩斯岛	Samo
+Ganymedes	Ganymedis	N	Ganymedes, Trojan youth	伽倪墨得斯；特洛伊少年	Ganymedis
+Aeolia	Aeoliae	N	Aeolia, home of the winds	埃奥利亚；风神居所	Aeoliam Aeolia
+Orontes	Orontis	N	Orontes, Lycian leader	奥龙特斯；吕基亚首领	Oronten
 Antheus	Anthei	N	Antheus, Trojan	安忒乌斯；特洛伊人	Anthea
+Amycus	Amyci	N	Amycus, Trojan	阿密库斯；特洛伊人	Amyci Amycum
+Illyricus	Illyrica, Illyricum	ADJ	Illyrian	伊利里亚的	Illyricos
+Timavus	Timavi	N	the Timavus river	蒂马乌斯河	Timavi
+Ilus	Ili	N	Ilus, Trojan king	伊卢斯；特洛伊王	Ilus
+magalia	magalium	N	huts, cottages	茅屋；棚屋	magalia
+Penthesilea	Penthesileae	N	Penthesilea, queen of the Amazons	彭忒西勒亚；亚马逊女王	Penthesilea
+Eurotas	Eurotae	N	Eurotas, river of Sparta	欧罗塔斯河；斯巴达河流	Eurotae Eurotas
 Oenotri	Oenotrorum	N	Oenotrians, ancient people of Italy	奥诺特里人；意大利古民族	Oenotri
+Idalius	Idalia Idalium	ADJ	of Idalium (in Cyprus)	伊达利乌姆的；塞浦路斯的	Idaliae
+Dolopes	Dolopum	N	Dolopes, Thessalian people	多洛佩斯人；色萨利民族	Dolopumue Dolopum
+Tenedos	Tenedi	N	Tenedos, island near Troy	忒涅多斯岛；特洛伊近岛	Tenedos Tenedo
+Thymoetes	Thymoetae	N	Thymoetes, Trojan elder	提摩忒斯；特洛伊长老	Thymoetes
+Laocoon	Laocoontis	N	Laocoon, Trojan priest	拉奥孔；特洛伊祭司	Laocoon Laocoonta
+Pelasgus	Pelasga Pelasgum	ADJ	Pelasgian, Greek	佩拉斯吉的；希腊的	Pelasgae
+Palladium	Palladii	N	Palladium, sacred image of Athena	帕拉狄昂；雅典娜神像	Palladio
+Larisaeus	Larisaea Larisaeum	ADJ	Larisaean, of Larisa	拉里萨的	Larisaeus Larisaea
+Argiuus	Argiua Argiuum	ADJ	Argive, Greek	阿尔戈斯的；希腊的	Argiua Argiuaque
+Sigeus	Sigea Sigeum	ADJ	Sigean, of Sigeum	西盖乌姆的	Sigea
+Achivus	Achiva Achivum	ADJ	Achaean, Greek	阿开亚的；希腊的	Achiuum
+Epytus	Epyti	N	Epytus, Trojan companion of Aeneas	厄皮托斯；埃涅阿斯同伴	Epytus
+Hypanis	Hypanis	N	Hypanis, Trojan companion of Aeneas	许帕尼斯；埃涅阿斯同伴	Hypanisque
+Dymas	Dymantis	N	Dymas, Trojan companion of Aeneas	迪马斯；埃涅阿斯同伴	Dymasque
+Iphitus	Iphiti	N	Iphitus, Trojan companion of Aeneas	伊菲托斯；埃涅阿斯同伴	Iphitus
+Tyndaris	Tyndaridis	N	daughter of Tyndareus (Helen)	廷达瑞俄斯之女；海伦	Tyndaridis
 Antandros	Antandri	N	Antandros, city near Troy	安坦德罗斯；特洛伊附近城市	Antandro
+Polydorus	Polydori	N	Polydorus, son of Priam	波吕多洛斯；普里阿摩斯之子	Polydorus Polydorum
+Gyaros	Gyari	N	Gyaros, island in the Aegean	吉亚罗斯岛；爱琴海岛屿	Gyaroque
+Pergameus	Pergamea Pergameum	ADJ	Pergamene, Trojan	帕加马的；特洛伊的	Pergameae
+Naxos	Naxi	N	Naxos, Aegean island	纳克索斯岛	Naxon
+Harpyia	Harpyiae	N	Harpy	哈耳庇厄；鹰身女妖	Harpyiaeque Harpyia
+Phaeaces	Phaeacum	N	Phaeacians	费阿刻斯人	Phaeacum
+Pachynus	Pachyni	N	Pachynus, cape of Sicily	帕基努斯；西西里海角	Pachyni
+Iarbas	Iarbae	N	Iarbas, African king	伊阿耳巴斯；非洲王	Iarbas
+Cresius	Cresia Cresium	ADJ	Cretan	克里特的	Cresia
+Dictaeus	Dictaea Dictaeum	ADJ	Dictaean, Cretan	狄克忒山的；克里特的	Dictaeos Dictaeo
+Agamemnonius	Agamemonia Agamemnonium	ADJ	of Agamemnon, Agamemnonian	阿伽门农的	Agamemnonius
+subeo	subīre, subiī, subitum	V	to undergo, support, submit to	承受；承担	subiisse
+Libystis	-idis	ADJ	Libyan	利比亚的	Libystidis
+gubernaculum	-ī	N	rudder, helm	舵；船舵	gubernaclo gubernaclum
+Phorcus	-ī	N	Phorcus (sea god)	福耳库斯；海神	Phorcique
+Panopea	-ae	N	Panopea (sea nymph)	帕诺佩亚；海中仙女	Panopeaque
+Phegeus	-ī	N	Phegeus (attendant of Aeneas)	斐革乌斯；埃涅阿斯侍从	Phegeus
+Panopes	-ae	N	Panopes (companion of Aeneas)	帕诺佩斯；埃涅阿斯同伴	Panopesque
 Threicius	Threicia, Threicium	ADJ	Thracian	色雷斯的	Threiciis Threicia
+Erymanthus	-ī	N	Erymanthus (mountain in Arcadia)	厄律曼托斯山	Erymantho Erymanthi
+Doryclus	-ī	N	Doryclus (husband of Beroe)	多律克卢斯；柏洛厄之夫	Dorycli
+Nautes	-ae	N	Nautes (Trojan seer)	瑙忒斯；特洛伊先知	Nautes
+Erycinus	Erycina Erycinum	ADJ	of Eryx	厄律克斯的	Erycino
+Siren	Sirenis	N	Siren, a mythical sea enchantress	塞壬；海上女妖	Sirenum
+Cecropides	-ae	N	descendant of Cecrops, Athenian	刻克洛普斯后裔；雅典人	Cecropidae
+Deiphobe	-ēs	N	Deiphobe (the Sibyl)	得伊福柏；西比拉	Deiphobe
+Euboicus	Euboica Euboicum	ADJ	Euboean	欧波亚的	Euboicae Euboica Euboicam
+Corynaeus	-ī	N	Corynaeus (Trojan priest)	科律奈乌斯；特洛伊祭司	Corynaeus
 succipio	succipere, succepi, succeptum	V	to catch, receive	承接；接取	succipiunt succepit
+Phlegethon	-ontis	N	Phlegethon (river of fire in Hades)	弗勒革同河；冥界火河	Phlegethon
+Laodamia	-ae	N	Laodamia (wife of Protesilaus)	拉俄达弥亚；普罗忒西拉俄斯之妻	Laodamia
+Marpesius	Marpesia Marpesium	ADJ	of Marpessus (Parian)	马耳佩索斯的；帕罗斯的	Marpesia
+Thersilochus	-ī	N	Thersilochus (Trojan warrior)	忒耳西洛科斯；特洛伊战士	Thersilochumque
+Deiphobus	-ī	N	Deiphobus (son of Priam)	得伊福玻斯；普里阿摩斯之子	Deiphobum Deiphobus
+Rhoeteus	Rhoetea Rhoeteum	ADJ	of Rhoeteum	罗厄忒乌姆的	Rhoeteo
 Aloidae	-ārum	N	the Aloadae, sons of Aloeus	阿洛阿代；阿洛俄斯之子	Aloidas
 Tityos	-ī	N	Tityos (giant punished in Hades)	提堤俄斯；冥界巨人	Tityon Tityos Tityosque
+Scipiades	-ae	N	descendant of Scipio	西庇阿后裔	Scipiadas
+Cisseis	-idis	N	daughter of Cisseus (Hecuba)	喀塞伊斯；赫卡柏	Cisseis
+Gorgoneus	Gorgonea Gorgoneum	ADJ	Gorgonian, of the Gorgons	戈耳工的	Gorgoneis
+Tyrrhides	-ae	N	son of Tyrrhus	提尔胡斯之子	Tyrrhidae
+Velinus	-ī	N	Velinus (lake)	维利努斯湖	Velini
+Galaesus	-ī	N	Galaesus (Italian)	伽莱苏斯；意大利人	Galaesi
+Aventinus	-ī	N	Aventinus (son of Hercules)	阿文提努斯；赫拉克勒斯之子	Auentini
+Tiburtus	-ī	N	Tiburtus (founder of Tibur)	提布尔图斯；提布尔城创建者	Tiburti
+Caeculus	-ī	N	Caeculus (founder of Praeneste)	凯库卢斯；普莱奈斯特城创建者	Caeculus
+Soracte	Soractis	N	Soracte (mountain)	索拉克忒山	Soractis Soracte
+Pallanteum	Pallantei	N	Pallanteum, city founded by Evander	帕兰提翁；埃万德所建之城	Pallanteum
+Amphitryoniades	Amphitryoniadae	N	son of Amphitryon, i.e. Hercules	安菲特律翁之子；赫拉克勒斯	Amphitryoniadae Amphitryoniades
+Atlantis	Atlantidis	N	daughter of Atlas	阿特拉斯之女	Atlantide
+Laomedontiades	Laomedontiadae	N	son of Laomedon, i.e. Priam	拉俄墨冬之子；普里阿摩斯	Laomedontiaden
 Pholus	Pholi	N	Pholus, a centaur	福罗斯；半人马	Pholumque
+Carmentis	Carmentis	N	Carmentis, prophetic nymph	卡耳门提斯；预言女神	Carmentis
+Bactra	Bactrorum	N	Bactra, city of Bactria	巴克特拉；巴克特里亚城	Bactra
+Anubis	Anubis	N	Anubis, Egyptian god	阿努比斯；埃及神	Anubis
+Leleges	Lelegum	N	Leleges, a people	勒勒格斯人；部族	Lelegas
 Thaumantias	Thaumantiadis	N	daughter of Thaumas, i.e. Iris	陶玛斯之女；伊里斯	Thaumantias
+Opheltes	Opheltae	N	Opheltes, father of Euryalus	俄斐尔忒斯；欧律阿罗斯之父	Opheltes
+Assaracus	Assaraci	N	Assaracus, Trojan ancestor	阿萨剌科斯；特洛伊先祖	Assaracique
+Remulus	Remuli	N	Remulus, a Rutulian	雷穆卢斯；鲁图利亚人	Remulo Remuli
+Caedicus	Caedici	N	Caedicus, a Latin	卡厄狄库斯；拉丁人	Caedicus
 Helenor	Helenoris	N	Helenor, a Trojan	赫勒诺尔；特洛伊人	Helenor
+Numānus	Numāni	N	Numānus, a Rutulian	努马努斯；鲁图利亚人	Numanum
+Dindyma	Dindymorum	N	Dindyma, mountain of Cybele	丁狄马山；库柏勒之山	Dindyma
+Bitias	Bitiae	N	Bitias, a Trojan	比提阿斯；特洛伊人	Bitias
+Alcandrus	Alcandri	N	Alcandrus, a Trojan	阿尔坎德罗斯；特洛伊人	Alcandrumque
+Halius	Hali	N	Halius, a Trojan	哈利乌斯；特洛伊人	Haliumque
+Noemon	Noemonis	N	Noemon, a Trojan	诺厄蒙；特洛伊人	Noemonaque
+Clytius	Clyti	N	Clytius, a Trojan	克吕提乌斯；特洛伊人	Clytium Clytio
+Cretheus	Crethei	N	Cretheus, a companion of the Muses	克瑞透斯；缪斯之友	Crethea
+Paphus	Paphi	N	Paphos, city of Cyprus	帕福斯；塞浦路斯城	Paphus
+Venilia	Veniliae	N	Venilia, mother of Turnus	维尼利亚；图尔努斯之母	Venilia
+Pisae	Pisarum	N	Pisae, Etruscan city	比萨；伊特鲁里亚城	Pisae
+Astyr	Astyris	N	Astyr, an Etruscan warrior	阿斯提尔；伊特鲁里亚战士	Astyr
+Mincius	Mincii	N	Mincius, river of Mantua	明基乌斯河；曼图亚之河	Mincius
+Cydon	Cydonis	N	Cydon, a warrior fighting against Aeneas	库冬；与埃涅阿斯交战的战士	Cydon
+Maeon	Maeonis	N	Maeon, a Trojan	迈翁；特洛伊人	Maeonis
+Ismara	Ismarorum	N	Ismara, mountains in Thrace	伊斯马罗斯山；色雷斯山地	Ismara
+Larides	Laridae	N	Larides, a son of Daucus	拉里得斯；道库斯之子	Laride
+Thoas	Thoantis	N	Thoas, a Trojan warrior	托阿斯；特洛伊战士	Thoantis
+Dardanides	Dardanidae	N	Dardanides, descendant of Dardanus	达尔达尼得斯；达尔达诺斯后裔	Dardanides Dardanidis
+Amyclae	Amyclarum	N	Amyclae, a town in Laconia	阿米克莱；拉科尼亚城镇	Amyclis
+tantus	tanta tantum	ADJ	so great, so much	如此大的；如此多的	tanton
 Latagus	Latagi	N	Latagus, a Trojan warrior	拉塔古斯；特洛伊战士	Latagum
+Mimas	Mimantis	N	Mimas, a Trojan warrior	弥马斯；特洛伊战士	Mimanta
+Orodes	Orodis	N	Orodes, a warrior fighting on Aeneas' side	奥罗得斯；埃涅阿斯一方的战士	Oroden Orodes Orodis
+Antores	Antoris	N	Antores, companion of Hercules	安托雷斯；赫拉克勒斯同伴	Antoren
 Garganus	Gargani	N	Garganus, a mountain in Apulia	加尔加努斯；阿普利亚山峰	Gargani
+Caphereus	Capherei	N	Caphereus, a promontory in Euboea	卡费柔斯；优卑亚海角	Caphereus
+Tarpeia	Tarpeiae	N	Tarpeia, a Roman maiden	塔尔佩娅；罗马少女	Tarpeia
+Hippolyte	Hippolytes	N	Hippolyte, queen of the Amazons	希波吕忒；亚马逊女王	Hippolyten
 Liris	Liris	N	Liris, a river in Italy	利里斯河；意大利河流	Lirim
+Hippotades	Hippotadae	N	Hippotades, son of Hippotas	希波塔得斯；希波塔斯之子	Hippotaden Hippotades
+Orsilochus	Orsilochi	N	Orsilochus, a Trojan warrior	奥西洛库斯；特洛伊战士	Orsilochum
+Gortynius	Gortynia Gortynium	ADJ	Gortynian, of Gortyn	戈尔廷的	Gortynia
+Atinas	Atinatis	N	Atinas, a Rutulian warrior	阿提纳斯；鲁图利亚战士	Atinas
+Idmon	Idmonis	N	Idmon, a messenger	伊德蒙；使者	Idmon
+Laurentum	Laurenti	N	Laurentum, a city of Latium	劳伦图姆；拉丁姆城市	Laurentum
+Murranus	Murrani	N	Murranus, a Latin warrior	穆拉努斯；拉丁战士	Murranum
+Athos	Atho	N	Athos, a mountain in Greece	阿索斯山；希腊山峰	Athos Athon
 coeō	coire, coii, coitum	V	to come together, meet	聚集；相遇	coiisse
+Umber	Umbra Umbrum	ADJ	Umbrian	翁布里亚的	Vmber
+Thestylis	Thestylidis	N	Thestylis, a shepherdess	忒斯提利斯；牧羊女	Thestylis
+Aegon	Aegonis	N	Aegon, a shepherd	埃贡；牧人	Aegon
+Conon	Cononis	N	Conon, an astronomer	科农；天文学家	Conon
+Alcimedon	Alcimedontis	N	Alcimedon, a craftsman	阿尔喀墨冬；工匠	Alcimedon
+Iollas	Iollae	N	Iollas, a shepherd	伊奥拉斯；牧人	Iolla
 Alphesiboeus	Alphesiboei	N	Alphesiboeus, a shepherd	阿尔斐西玻乌斯；牧人	Alphesiboeus Alphesiboei
+Aegle	Aegles	N	Aegle, a nymph	埃格勒；宁芙	Aegle
+Pyrrha	Pyrrhae	N	Pyrrha, wife of Deucalion	皮拉；丢卡利翁之妻	Pyrrhae Pyrrha
+Hylas	Hylae	N	Hylas, companion of Hercules	许拉斯；赫拉克勒斯同伴	Hylan Hyla
 Maenalus	Maenali	N	Maenalus, mountain in Arcadia	马埃纳卢斯山；阿卡狄亚山名	Maenalus
+Lycoris	is	N	Lycoris, a beloved woman; Lycoris	吕科里斯；情人	Lycoris
+Maenala	ōrum	N	Maenalus, mountain in Arcadia; Maenala	马埃纳卢斯山；阿卡迪亚	Maenala
+onerosus	a um	ADJ	burdensome; heavy	沉重的；繁重的	onerosior
+celsus	a um	ADJ	high; lofty	高的；崇高的	celsior
 Cyllene	ēs	N	Cyllene, mountain in Arcadia; Cyllene	库勒涅山；阿卡迪亚	Cyllene
-ambio	ambire, ambivi, ambitum	V	to go around, encircle	环绕；巡行	ambibat
+Oetaeus	a um	ADJ	Oetaean, of Mount Oeta	俄塔山的；俄塔的	Oetaeis
+Deucalion	is	N	Deucalion, survivor of the flood; Deucalion	丢卡利翁；洪水幸存者	Deucalion
+Peneius	a um	ADJ	Peneian, of the river Peneus	珀纽斯的；珀纽斯河的	Peneia
+Peneos	ī	N	Peneus, river in Thessaly; Peneus	珀纽斯河；忒萨利亚	Peneos
+Inachides	ae	N	Inachides, descendant of Inachus; Inachides	伊那科斯后裔；伊那科斯之子	Inachides
+Vulcanius	a um	ADJ	Vulcanian, of Vulcan	伏尔甘的；火神的	Vulcania
+Oete	ēs	N	Oeta, mountain in Greece; Oeta	俄塔山；希腊山名	Oete Oeten
+Othrys	is	N	Othrys, mountain in Thessaly; Othrys	奥特里斯山；忒萨利亚	Othrys Othryn
+Mycale	ēs	N	Mycale, mountain in Asia Minor; Mycale	米卡勒山；小亚细亚	Mycale
+Hister	Histri	N	Hister, the Danube	希斯特河；多瑙河	Hister
+Alpheos	ī	N	Alpheus, river in Greece; Alpheus	阿尔甫斯河；希腊河流	Alpheos
+Spercheis	Spercheidis	ADJ	of the Spercheus	斯佩耳刻俄斯河的	Spercheides
+inpleo	inplēre, inplēvī, inplētum	V	fill; complete	填满；完成	inplerat
+Maenalon	ī	N	Maenalus, mountain in Arcadia; Maenalon	马埃纳卢斯山；阿卡迪亚	Maenalon
+Cecrops	opis	N	Cecrops, first king of Athens; Cecrops	刻克洛普斯；雅典首王	Cecrope
+Elis	idis	N	Elis, region in Greece; Elis	厄利斯；希腊地区	Elin
+Neleus	ī	N	Neleus, father of Nestor; Neleus	涅琉斯；涅斯托耳之父	Nelei
+Balearicus	a um	ADJ	Balearic, of the Balearic Islands	巴利阿里的；巴利阿里群岛	Balearica
+Aello	ūs	N	Aello, a hound; Aello	阿厄洛；猎犬	Aello
+Actaeon	onis	N	Actaeon, hunter turned into a stag; Actaeon	阿克泰翁；化为鹿的猎人	Actaeon Actaeona
+Semele	ēs	N	Semele, mother of Bacchus; Semele	塞墨勒；巴克科斯之母	Semeles
+Rhamnusia	ae	N	Rhamnusia, epithet of Nemesis; Rhamnusia	拉姆努西亚；涅墨西斯别称	Rhamnusia
+Echionides	ae	N	Echionides, son of Echion; Echionides	厄喀翁之子；厄喀翁后裔	Echionides
+Athamas	antis	N	Athamas, king of Orchomenus; Athamas	阿塔玛斯；俄耳科墨诺斯王	Athamas Athamanta
+Medon	Medontis	N	Medon, a Tyrrhenian sailor	墨冬；第勒尼安水手	Medon
+Alcithoe	ēs	N	Alcithoe, daughter of Minyas; Alcithoe	阿尔基托厄；弥倪阿斯之女	Alcithoe
+Thyoneus	ī	N	Thyoneus, epithet of Bacchus; Thyoneus	提俄纽斯；巴克科斯别称	Thyoneus
+baccha	ae	N	bacchante, female worshipper of Bacchus	巴克科斯女信徒；酒神女祭司	bacchae
+Leuconoe	ēs	N	Leuconoe, daughter of Minyas; Leuconoe	琉科诺厄；弥倪阿斯之女	Leuconoe
+Cythereia	ae	N	Cythereia, epithet of Venus; Cythereia	库忒瑞亚；维纳斯别称	Cythereia
+Leucothoe	ēs	N	Leucothoe, beloved of Apollo; Leucothoe	琉科托厄；阿波罗所爱	Leucothoen
+Clytie	ēs	N	Clytie, a nymph in love with the Sun god	克吕提厄；爱恋太阳神的宁芙	Clytie
+Cytoriacus	Cytoriaca Cytoriacum	ADJ	of Cytorus	库托罗斯的	Cytoriaco
+Belis	Belidis	N	female descendant of Belus, a Danaid	贝洛斯的女性后裔；达那俄斯之女	Belides
+Acrisius	Acrisii	N	Acrisius, king of Argos, father of Danae	阿克里西俄斯；阿尔戈斯国王	Acrisium
+Lyncides	Lyncidae	N	Lyncides, descendant of Lynceus (Perseus)	林叩斯后裔；珀尔修斯	Lyncides
+Hodites	Hoditae	N	Hodites, a Cephenian warrior	霍狄忒斯；刻甫斯战士	Hodites
+Pelates	Pelatae	N	Pelates, a Cinyphian warrior	佩拉忒斯；战士	Pelates
+Clanis	Clanis	N	Clanis, son of a nymph	克拉尼斯；宁芙之子	Claninque
+Ethemon	Ethemonis	N	Ethemon, a Nabataean warrior	厄忒蒙；纳巴泰战士	Ethemon
+Proetus	Proeti	N	Proetus, king of Argos	普罗托斯；阿尔戈斯国王	Proetum
+Medusaeus	Medusaea Medusaeum	ADJ	of Medusa	美杜莎的	Medusaeo Medusaei
+Pyreneus	Pyrenei	N	Pyreneus, a Thracian king	皮瑞纽斯；色雷斯国王	Pyreneus
+ambio	ambire, ambivi, ambitum	V	to go around, encircle	环绕；巡行	ambibat ambeunt
+Phlegethontis	Phlegethontidis	ADJ	Phlegethontian, of Phlegethon	弗勒革同的；冥界火河的	Phlegethontide
+Europe	Europes	N	Europa, daughter of Agenor	欧罗巴；阿革诺耳之女	Europen Europe
+Hypaepa	Hypaeporum	N	Hypaepa, a Lydian town	许帕帕；吕底亚城镇	Hypaepis
+Timolus	Timoli	N	Timolus, a mountain in Lydia	提摩罗斯山；吕底亚山	Timoli
+mollio	mollire, mollivi, mollitum	V	to soften, make soft	使柔软；揉软	mollibat
+Haemus	Haemi	N	Haemus, a mountain range	海穆斯山；色雷斯山脉	Haemum Haemo
+Tirynthius	Tirynthia Tirynthium	ADJ	of Tiryns, Tirynthian	提任斯的	Tirynthia
+Pleias	Pleiadis	N	Pleiad, one of the Pleiades	普勒阿得斯；阿特拉斯之女	Pleiadum
+Titanis	Titanidis	N	Titanis, daughter of a Titan (Latona)	提坦之女；勒托	Titanida
+dryas	dryadis	N	dryad, a wood nymph	德律阿得斯；树宁芙	dryadas
+Odrysius	Odrysia Odrysium	ADJ	Odrysian, Thracian	奥德里西亚的；色雷斯的	Odrysius
+Cicones	Ciconum	N	Cicones, a Thracian people	喀科涅斯人；色雷斯部族	Ciconum
+Minyae	Minyarum	N	Minyans, the Argonauts	米尼安人；阿尔戈号英雄	Minyis
+Pagasaeus	Pagasaea Pagasaeum	ADJ	of Pagasae	帕加塞的	Pagasaea
+Phasis	Phasidos	N	Phasis, a river in Colchis	法西斯河；科尔基斯河流	Phasidos
+Aeetias	Aeetiadis	N	Aeetias, daughter of Aeetes (Medea)	埃厄忒斯之女；美狄亚	Aeetias
+Colchus	Colchi	N	Colchian, of Colchis	科尔基斯人	Colchi
+Rhodos	Rhodi	N	Rhodes, an island in the Aegean	罗得岛；爱琴海岛屿	Rhodon
+Palladius	Palladia Palladium	ADJ	of Pallas, Palladian	帕拉斯的；雅典娜的	Palladias
+celebratus	celebrata celebratum	ADJ	celebrated, renowned	著名的；闻名的	celebratior
+Lelegeius	Lelegeia Lelegeium	ADJ	Lelegian, of the Leleges	勒勒格人的	Lelegeia
 Anaphe	Anaphes	N	Anaphe, an island near Crete	阿纳费；岛名	Anaphen
+Astypalaea	Astypalaeae	N	Astypalaea, an island in the Aegean	阿斯提帕莱亚；岛名	Astypaleia
+Oenopia	Oenopiae	N	Oenopia, old name of Aegina	厄诺皮亚；埃癸娜岛旧名	Oenopiam
+Icarus	Icarī	N	Icarus, son of Daedalus	伊卡洛斯；代达罗斯之子	Icarus
+Thestiades	Thestiadae	N	son of Thestius	忒斯提俄斯之子	Thestiadae
+Ancaeus	Ancaei	N	Ancaeus, an Arcadian hero	安凯俄斯；阿耳卡狄亚英雄	Ancaeo
+Ampycides	Ampycidae	N	Ampycides, son of Ampycus (Mopsus)	安皮库斯之子；摩普索斯	Ampycides
+Thestias	Thestiadis	N	Thestias, daughter of Thestius (Althaea)	忒斯提俄斯之女；阿尔泰亚	Thestias
+Erysichthon	Erysichthonis	N	Erysichthon, punished by Ceres	厄律西克同；受刻瑞斯惩罚者	Erysicthonis
+Nessus	Nessi	N	Nessus, the centaur	涅索斯；半人马	Nessus Nesso
+Argolis	Argolidis	N	Argolis, region of Argos	阿耳戈利斯；地区	Argolis
+Andraemon	Andraemonis	N	Andraemon, husband of Dryope	安德赖蒙；德律俄佩之夫	Andraemon
+Eurytus	Euryti	N	Eurytus, grandfather of Amphissus	欧律托斯；安菲索斯之祖	Eurytus Euryte
+Iolaus	Iolai	N	Iolaus, nephew of Hercules	伊俄拉俄斯；赫拉克勒斯之侄	Iolaus
+Callirhoe	Callirhoes	N	Callirhoe, daughter of Achelous and wife of Alcmaeon	卡利罗厄；阿刻罗俄斯之女；阿尔克迈翁之妻	Calliroe
+Pallantias	Pallantiadis	N	Pallantias, daughter of Pallas (Aurora)	帕拉斯之女；奥罗拉	Pallantias
+Minoe	Minoes	N	Minoe, daughter of Minos	弥诺斯之女	Minoe
+Minoa	Minoae	N	Minoa, daughter of Minos	弥诺斯之女	Minoa
+Miletus	Mileti	N	Miletus, son of Apollo	米利都；阿波罗之子	Miletum
+Caunus	Cauni	N	Caunus, brother of Byblis	考诺斯；比布利斯之兄	Caune
+Eurydice	Eurydices	N	Eurydice, wife of Orpheus	欧律狄刻；俄耳甫斯之妻	Eurydicenque
+Heliades	Heliadum	N	Heliades, daughters of the Sun	赫利阿得斯；太阳之女	Heliadum
+Delphi	Delphorum	N	Delphi, oracle of Apollo	德尔斐；阿波罗神谕所	Delphi
+Cnidos	Cnidi	N	Cnidos, city of Caria	克尼多斯；卡里亚城	Cnidon
+Atalanta	Atalantae	N	Atalanta, swift-footed huntress	阿塔兰塔；女猎手	Atalanta Atalantae
+Midas	Midae	N	Midas, king of Phrygia	弥达斯；弗里吉亚王	Midan Midae
+Eumolpus	Eumolpi	N	Eumolpus, Thracian singer	欧摩尔波斯；色雷斯歌者	Eumolpo
+Lydus	Lydi	N	Lydian; a Lydian	吕底亚人	Lydos
+Lenaeus	Lenaei	N	Lenaean; epithet of Bacchus	利奈俄斯；酒神巴克斯的称号	Lenaee
+Sardes	Sardium	N	Sardis, city of Lydia	萨迪斯；吕底亚城市	Sardibus
+Trachinius	Trachinia, Trachinium	ADJ	Trachinian	特拉基斯的	Trachinia Trachinius
+qualiscumque	qualiscumque, qualecumque	PRON	of whatever kind	无论何种	qualiacumque
+Daedalion	Daedalionis	N	Daedalion, son of Lucifer	代达利翁；启明星之子	Daedalion
+Morpheus	Morphei	N	Morpheus, god of dreams	摩耳甫斯；梦神	Morphea
+impleo	implere, implevi, impletum	V	fill up	充满；填满	inplerunt
+Aesacus	Aesaci	N	Aesacus, son of Priam	埃萨科斯；普里阿摩斯之子	Aesacon
+Thestorides	Thestoridae	N	Thestorides, son of Thestor	忒斯托里得斯；忒斯托尔之子	Thestorides
+Lyrnesius	Lyrnesia, Lyrnesium	ADJ	of Lyrnesus; Lyrnesian	吕尔涅索斯的	Lyrnesia
+Perrhaebus	Perrhaebi	N	Perrhaebian	佩赖比人	Perrhaebum
+Hippodame	Hippodames	N	Hippodamia, wife of Pirithous	希波达弥亚；珀里托俄斯之妻	Hippodamen
+Cyllarus	Cyllari	N	Cyllarus, a Centaur	库拉罗斯；半人马	Cyllare
+Hylonome	Hylonomes	N	Hylonome, a female Centaur	希洛诺墨；女半人马	Hylonome
+Lapitheius	Lapitheia, Lapitheium	ADJ	Lapithian	拉庇泰人的	Lapitheia
+Messenia	Messeniae	N	Messenia, region of Greece	麦西尼亚；希腊地区	Messenia
+Colchus	Colcha, Colchum	ADJ	Colchian	科尔基斯的	Colcha
+Naupliades	Naupliadae	N	Naupliades, son of Nauplius	瑙普利阿得斯；瑙普利俄斯之子	Naupliades
+Dolon	Dolonis	N	Dolon, Trojan spy	多隆；特洛伊间谍	Dolona
+Thersites	Thersitae	N	Thersites, Greek warrior	忒耳西忒斯；希腊战士	Thersites
+Cythereius	Cythereia, Cythereium	ADJ	Cytherean	库忒拉的	Cythereius
+Telemus	Telemi	N	Telemus, a seer	忒勒摩斯；预言者	Telemus
+surdus	surda, surdum	ADJ	deaf	聋的	surdior
+Laestrygon	Laestrygonis	N	Laestrygonian	莱斯特律戈涅斯人	Laestrygonis
+Antiphates	Antiphatae	N	Antiphates, king of Laestrygonians	安提法忒斯；莱斯特律戈涅斯王	Antiphates
+Ilios	Ilii	N	Ilium, Troy	伊利昂；特洛伊	Ilios
+Acrota	Acrotae	N	Acrota, king of Alba	阿克罗塔；阿尔巴王	Acrota
+Helene	Helenes	N	Helen, wife of Menelaus	海伦；墨涅拉俄斯之妻	Helene
+Noricus	Norica, Noricum	ADJ	Norican	诺里库姆的	Noricus
+Hersilie	Hersilies	N	Hersilia, wife of Romulus	赫西莉亚；罗慕路斯之妻	Hersilien
+Sybaris	Sybaris	N	Sybaris, city	绪巴里斯；城市	Sybarin
+Pittheus	Pitthea, Pittheum	ADJ	of Pittheus; Pitthean	庇透斯的	Pittheam
+Pharsalia	Pharsaliae	N	Pharsalia; battle site in Thessaly	法萨卢斯；法萨利亚	Pharsalia
+Marsus	Marsa, Marsum	ADJ	Marsian	马尔西人的	Marsus
+Ilia	Iliae	N	Ilia; mother of Romulus and Remus	伊利亚；罗慕路斯之母	Iliae
+Meriones	Merionae	N	Meriones, Cretan warrior on the Greek side	墨里俄涅斯；希腊联军的克里特战士	Merionen
+Medus	Meda, Medum	ADJ	Median; Persian	米底人的；波斯的	Medo
+Damalis	Damalidis	N	Damalis; woman's name	达玛利斯	Damalis
+Delmaticus	Delmatica, Delmaticum	ADJ	Dalmatian	达尔马提亚的	Delmatico Delmaticum
+Daunius	Daunia, Daunium	ADJ	Daunian; Apulian	道尼亚的；阿普利亚的	Dauniae
+Dellius	Delli	N	Dellius; addressee of Horace	德利乌斯	Delli
+Licymnia	Licymniae	N	Licymnia; woman's name	利基姆尼亚	Licymniae
+Thyias	Thyiadis	N	Bacchante; female worshipper of Bacchus	酒神女信徒；酒神女祭司	Thyiadas
+Pacorus	Pacori	N	Pacorus; Parthian prince	帕科鲁斯；帕提亚王子	Pacori Pacoro
+Calaber	Calabra, Calabrum	ADJ	Calabrian	卡拉布里亚的	Calabrae
+Rhode	Rhodes	N	Rhode; woman's name	罗得	Rhode
+Nireus	Nirei	N	Nireus; Greek hero	尼柔斯；希腊英雄	Nireus
+Getae	Getarum	N	Getae; Thracian tribe	盖塔人；色雷斯部落	Getae
+Vindelici	Vindelicorum	N	Vindelici; Alpine tribe	温德利奇人	Vindelici Vindelicos
+Aeolius	Aeolia, Aeolium	ADJ	Aeolian	埃奥利亚的	Aeoliae
+ineptiae	ineptiarum	N	nonsense; frivolities	蠢话；无聊之事	ineptiarum
+Suffenus	Suffeni	N	Suffenus; bad poet	苏芬努斯；拙劣诗人	Suffenum SVFFENVS
+Sirmium	Sirmii	N	Sirmium; city in Pannonia	西尔米乌姆	Sirmium
+Sirmio	Sirmionis	N	Sirmio; peninsula on Lake Garda	西尔米奥	Sirmio
+Dindymus	Dindymi	N	Dindymus; mountain in Phrygia	丁迪穆斯山	Dindymi
+Golgi	Golgorum	N	Golgi; town in Cyprus	戈尔吉	Golgos
+male	indecl.	ADV	badly; ill	不好地；不适地	MALEST
+puriter	indecl.	ADV	cleanly; purely	干净地；纯洁地	puriter
 Ameana	Ameanae	N	Ameana; woman's name	阿梅阿娜	Ameanam
+disertus	diserta, disertum	ADJ	eloquent; articulate	雄辩的；口才好的	DISERTISSIME disertior
+Nonius	Nonii	N	Nonius; Roman name	诺尼乌斯	Nonius
 Attis	Attidis	N	Attis; consort of Cybele	阿提斯；西布莉之伴	Attin
+conchylium	conchylii	N	purple dye; shellfish	紫染料；贝类	conchyli
+Ariadna	Ariadnae	N	Ariadne; daughter of Minos	阿里阿德涅；米诺斯之女	Ariadna
+Chiron	Chironis	N	Chiron; centaur	喀戎；半人马	Chiron
+Ortalus	Ortali	N	Ortalus; friend of Catullus	奥尔塔卢斯	Ortale
+Battiades	Battiadae	N	Battiades; Callimachus	巴提亚得斯；卡利马科斯	Battiadae
+Ramnusia	Ramnusiae	N	Nemesis; goddess of Rhamnus	拉姆努西亚；涅墨西斯	Ramnusia
+Brixia	Brixiae	N	Brixia; city in Cisalpine Gaul	布里西亚	Brixia
+Allius	Alli	N	Allius, Roman name	阿利乌斯；罗马人名	Allius
 Laudamia	Laudamiae	N	Laodamia, wife of Protesilaus	拉奥达弥亚；普罗忒西拉俄斯之妻	Laudamia
+Harpocrates	Harpocratis	N	Harpocrates, Egyptian god of silence	哈波克拉底；埃及沉默之神	Arpocratem
+Arrius	Arri	N	Arrius, Roman name	阿里乌斯；罗马人名	Arrius
+insidiae	insidiarum	N	ambush, snare	埋伏；陷阱	hinsidias
 Aufilena	Aufilenae	N	Aufilena, Roman woman's name	奥菲莱娜；罗马女子名	Aufilenam AVFILENA
+Croesus	Croesi	N	Croesus, wealthy king of Lydia	克罗伊斯；吕底亚富王	Croesum
+Hyperboreus	Hyperborea, Hyperboreum	ADJ	northern, Hyperborean	极北的；北风之外的	Hyperboreos
+dispono	disponere disposui dispositum	V	arrange, set in order	安排；布置	disposta dispositumst
+nullus	nulla, nullum	ADJ	no, none	没有的；无	nullast
+sancio	sancire sanxi sancitum	V	ratify, ordain	批准；规定	sancitum
+quoniam	indecl.	CONJ	since, because	因为；既然	quoniamst
+homoeomeria	homoeomeriae	N	homoeomery, similarity of parts	同质；同类部分	homoeomerian
+sanguen	sanguinis	N	blood	血；血液	sanguen
+Pieris	Pieridis	N	Pierian, Muse	皮埃里得斯；缪斯	Pieridum
+finio	finire finivi finitum	V	limit, bound	限制；限定	finitumst
+similis	similis, simile	ADJ	similar, like	相似的；同样的	similest
+differo	differre, distuli, dilatum	V	put off; defer	推迟；延缓	differe
+discrepito	discrepitare	V	differ, disagree	不一致；有差异	discrepitant
+noenu	indecl.	ADV	not; not at all	不；绝不	noenu
+dominans	dominans, dominans	ADJ	dominating, ruling	支配的；主导的	dominantior
+habeo	habere habui habitum	V	have, hold	有；持有	habendast
+dispargo	dispargere disparsi disparsum	V	scatter, disperse	分散；散开	dispargitur
 soleo	solere solitus sum	V	be accustomed	习惯于；通常	solitast
+divido	dividere divisi divisum	V	divide, separate	分开；划分	divisast
+seminium	seminii	N	seed, origin	种子；起源	seminioque
 insatiabiliter	insatiabiliter	ADV	insatiably	不知足地；贪婪地	insatiabiliter
+necesse	indecl.	ADJ	necessary, inevitable	必然的；必要的	necessis
+ingratus	ingrata ingratum	ADJ	ungrateful, unpleasant	忘恩的；不快的	ingratius
+hisco	hiscere	V	open, gape	张开；裂开	hiscendist
+necessum	indecl.	ADJ	necessary	必然的；必要的	necessumst
+exesor	exesoris	N	consumer, eater	消耗者；侵蚀者	exesor
 interdo	interdare, interdidi, interdatum	V	to put between; interpose	置于其间；插入	interdatur
+nascor	nasci natus sum	V	be born, arise	出生；产生	natumst
+reduco	reducere, reduxi, reductum	V	lead back; bring back	带回；使返回	redducunt
+illic	illaec, illuc	PRON	that; those	那个；那些	illaec
+gravesco	gravescere, gravui, —	V	grow heavy; become burdensome	变重；加重	gravescit gravescunt
+invenio	invenire, inveni, inventum	V	find; discover	发现；找到	inventast
+notities	notitiei	N	knowledge; acquaintance	知识；认识	notities
 aequus	aequa, aequum	ADJ	level; fair; just	平的；公正的	aequumst
+innumerabiliter	indecl.	ADV	innumerably; countless times	无数地；不可计数地	innumerabiliter
+ecquis	ecquae, ecquid	PRON	anyone?; anything?	是否有人；是否有物	ecquae
+inutilitas	inutilitatis	N	uselessness; worthlessness	无用；无益	inutilitatem
+luscinius	luscinii	N	nightingale	夜莺	luscinii
+Particulo	Particulonis	N	Particulo, addressee of Phaedrus	帕提库洛；斐德鲁斯的受文者	Particulonem Particulo
+volutatio	volutationis	N	rolling; tossing; fluctuation	翻滚；波动	uolutatio
+impotenter	indecl.	ADV	unrestrainedly; violently	放纵地；猛烈地	impotenter
+quantuluscumque	quantulacumque, quantulumcumque	ADJ	however small	无论多么小	Quantulacumque
+sollicitus	sollicita, sollicitum	ADJ	anxious; worried	焦虑的；担忧的	sollicitior
+Hermarchus	Hermarchi	N	Hermarchus, Epicurean philosopher	赫尔马库斯；伊壁鸠鲁的门徒	Hermarchum
+Stilbon	Stilbonis	N	Stilbo, Megarian philosopher	斯提尔波；麦加拉哲学家	Stilbon Stilbonis
+Fabianus	Fabiani	N	Fabianus, Roman name	法比阿努斯；罗马人名	Fabianum
+sigillaria	sigillariorum	N	figurines; small images	小雕像；小塑像	sigillaria
+bioō	bioun, ebiōsa, bebiōka	V	live; pass one's life	生活；度过一生	bebíôtai
+Porsina	Porsinae	N	Porsenna, Etruscan king	波尔塞纳；伊特鲁里亚王	Porsina
+iuvenis	iuvenis, iuvene	ADJ	young; youthful	年轻的；青年的	Iuvenior
+Satellius	Satellii	N	Satellius, Roman name	萨特利乌斯；罗马人名	Satellius
+Graecinus	Graecini	N	Graecinus, Roman name	格拉基努斯；罗马人名	Graecinus
 tranquillus	tranquilla, tranquillum	ADJ	calm; tranquil	平静的；安宁的	tranquillissimus
+ousia	ousiae	N	Greek word for substance	希腊语词；本质	ousia
+fugax	fugax, fugax	ADJ	fleeting; fugitive	易逝的；短暂的	fugacissimam
+exsorbeo	exsorbere, exsorbui, exsorptum	V	swallow up; absorb	吞没；吸收	exsorbet
+temperans	temperans, temperans	ADJ	moderate; temperate	节制的；温和的	temperantissimum
+Nioba	Niobae	N	Niobe, mythical queen	尼俄柏；神话中的王后	Niobam
 Claranus	Clarani	N	Claranus, friend of Seneca	克拉拉努斯；塞涅卡的朋友	Claranum
+indeclinabilis	indeclinabilis, indeclinabile	ADJ	unchangeable; inflexible	不可改变的；坚定的	indeclinabilem
+imperitus	imperita, imperitum	ADJ	inexperienced; ignorant	无经验的；无知的	imperitissimus
+praecipitatio	praecipitationis	N	haste; precipitancy	仓促；鲁莽	praecipitationis
+operosus	operosa, operosum	ADJ	laborious; troublesome	费力的；麻烦的	operosior
+incitatus	incitata, incitatum	ADJ	rapid; excited	快速的；激动的	incitatior
+Ovidius	Ovidi	N	Ovid, Roman poet	奥维德；罗马诗人	Ovidius
+Quintilianus	Quintiliani	N	Quintilian, Roman rhetorician	昆体良；罗马修辞学家	Quintilianum
+Rectina	Rectinae	N	Rectina, Roman woman	雷克提娜；罗马妇女	Rectinae
+Bruttianus	Bruttiani	N	Bruttianus, Roman name	布鲁提阿努斯；罗马人名	Bruttianus Bruttiano
+kata	indecl.	PREP	according to; in the manner of	按照；依据	kata
+Cremutius	-i	N	Cremutius, a Roman name	克雷穆提乌斯；罗马人名	Cremutius
+Eurythmus	-i	N	Eurythmus, a Roman name	欧律特摩斯；罗马人名	Eurythmi
 hyper	indecl.	PREP	over; on behalf of; in defence of	在上方；为了；为之辩护	hyper
+Lucania	-ae	N	Lucania, a region of southern Italy	卢卡尼亚；意大利南部地区	Lucania
+Macrinus	-i	N	Macrinus, a Roman name	马克里努斯；罗马人名	MACRINO
+Nigrinus	-i	N	Nigrinus, a Roman name	尼格里努斯；罗马人名	Nigrinum
+recitatio	-onis	N	reading aloud; recitation	朗读；诵读	recitatio
+Fannia	-ae	N	Fannia, a Roman woman	法尼娅；罗马女子	Fannia
+Helvidius	-i	N	Helvidius, a Roman name	赫尔维狄乌斯；罗马人名	Helvidi
+modestus	-a -um	ADJ	modest; restrained	谦逊的；温和的	modestissimo modestissimi
+Narbonensis	-is	N	Narbonensis, the province of Narbonne	纳博讷高卢；纳博讷行省	Narbonensis
+ordinatio	-onis	N	arrangement; ordering	安排；秩序	ordinationem ordinatione
+October	Octobris	N	October	十月	Octob
+Gavius	-i	N	Gavius, a Roman name	加维乌斯；罗马人名	Gavius
+Prusenses	-ium	N	the Prusans, people of Prusa	普鲁萨人；普鲁萨居民	Prusenses
+Virdius	-i	N	Virdius, a Roman name	维尔狄乌斯；罗马人名	Virdio
+Caelianus	-i	N	Caelianus, a Roman name	凯利亚努斯；罗马人名	Caelianus
+Nicomedenses	-ium	N	the Nicomedians, people of Nicomedia	尼科米底亚人；尼科米底亚居民	Nicomedensium
 providentissime	-	ADV	most providently	最审慎地；极有远见地	providentissime
+Bosporus	-i	N	Bosporus, the Cimmerian Bosporus	博斯普鲁斯；黑海海峡地区	Bosporo
 Sauromatae	-arum	N	the Sauromatae, a Sarmatian people	萨尔马提亚人；萨尔马提亚部族	Sauromatae
+Avidius	-i	N	Avidius, a Roman name	阿维狄乌斯；罗马人名	Avidium
+Prusa	-ae	N	Prusa, a city of Bithynia	普鲁萨；比提尼亚城市	Prusae
+Decibalus	-i	N	Decibalus, a Dacian king	德西巴卢斯；达契亚国王	Decibalo
+Nymphidius	-i	N	Nymphidius, a Roman name	宁菲狄乌斯；罗马人名	Nymphidium
+Amiseni	-orum	N	the Amisenians, people of Amisus	阿米苏斯人；阿米苏斯居民	Amisenorum
+Amastriani	-orum	N	the Amastrians, people of Amastris	阿马斯特里斯人；阿马斯特里斯居民	Amastrianorum
+Silures	-um	N	the Silures, a British tribe	西卢尔人；不列颠部族	Silurum
+Mona	-ae	N	Mona, the island of Anglesey	莫纳岛；安格尔西岛	Monam
+Trebellius	-i	N	Trebellius, a Roman name	特雷贝利乌斯；罗马人名	Trebellius
+Brigantes	-um	N	the Brigantes, a British tribe	布里甘特人；不列颠部族	Brigantum
+Bodotria	-ae	N	Bodotria, the Firth of Forth	博多特里亚；福斯湾	Bodotriam
 Usipi	-orum	N	the Usipi, a Germanic tribe	乌西皮人；日耳曼部族	Usipi
 Chamavi	-orum	N	the Chamavi, a Germanic tribe	卡马维人；日耳曼部族	Chamavos
+Angrivarii	-orum	N	the Angrivarii, a Germanic tribe	安格里瓦里人；日耳曼部族	Angrivarios
+Chauci	-orum	N	the Chauci, a Germanic tribe	考基人；日耳曼部族	Chaucorum
+Cherusci	-orum	N	the Cherusci, a Germanic tribe	切鲁西人；日耳曼部族	Cherusci
+Langobardi	-orum	N	the Langobardi, the Lombards	伦巴第人；日耳曼部族	Langobardos
+Marcomani	Marcomanorum	N	the Marcomani, a Germanic tribe	马科曼尼人；日耳曼部落	Marcomanorum
+Marsigni	Marsignorum	N	the Marsigni, a Germanic tribe	马西格尼人；日耳曼部落	Marsigni
+Nahanarvali	Nahanarvalorum	N	the Nahanarvali, a Germanic tribe	纳哈纳瓦尔维人；日耳曼部落	Nahanarvalos
 Tanusius	Tanusii	N	Tanusius Geminus, Roman historian	塔努西乌斯；罗马史家	Tanusius
+inmoderate	indecl.	ADV	immoderately, excessively	过度地；无节制地	inmoderatius
+Vatinius	Vatinia Vatinium	ADJ	Vatinian, of Vatinius	瓦提尼乌斯的；与瓦提尼乌斯有关的	Vatinia
+Calvinus	Calvini	N	Calvinus, Roman legate	卡尔维努斯；罗马使节	Caluinus
+Hispaniensis	Hispaniensis Hispaniense	ADJ	Spanish, of Spain	西班牙的	Hispaniensem
+Velabrum	Velabri	N	the Velabrum, a district of Rome	维拉布鲁姆；罗马地名	Velabrum
+urbicus	urbica urbicum	ADJ	of the city, urban	城市的；城里的	urbicis urbici
+Tertulla	Tertullae	N	Tertulla, wife of Crassus	特尔图拉；克拉苏之妻	Tertullam
+offero	offerre obtuli oblatum	V	to offer, present	提供；献出	optulerunt
+arrogans	arrogans arrogans	ADJ	arrogant	傲慢的；自大的	arrogantius
+permodicus	permodica permodicum	ADJ	very small, modest	很小的；微薄的	permodicus
+Perusinus	Perusina Perusinum	ADJ	Perusine, of Perusia	佩鲁西亚的；佩鲁贾的	Perusinum
+indo	indere indidi inditum	V	to put in, insert	放入；注入	indidisset
+Mutinensis	Mutinensis Mutinense	ADJ	Mutinensian, of Mutina	穆蒂纳的；摩德纳的	Mutinensi
+Perusia	Perusiae	N	Perusia, town in Etruria	佩鲁西亚；伊特鲁里亚古城	Perusiam
+Bononiensis	Bononiensis Bononiense	ADJ	Bolognese, of Bononia	博洛尼亚的	Bononiensibus
+Nicopolis	Nicopolis	N	Nicopolis, city founded by Augustus	尼科波利斯；奥古斯都所建城	Nicopolim
+Cantabria	Cantabriae	N	Cantabria, region of Spain	坎塔布里亚；西班牙地区	Cantabriam
+Raetia	Raetiae	N	Raetia, Alpine province	雷蒂亚；阿尔卑斯行省	Raetiam
+Lollianus	Lolliana Lollianum	ADJ	Lollian, of Lollius	洛利乌斯的	Lollianam
+Isauricus	Isaurici	N	Isauricus, Roman consul	伊苏里库斯；罗马执政官	Isaurici
+lanificium	lanificii	N	wool-working, spinning	纺织；羊毛加工	lanificio lanificium
+venustus	venusta venustum	ADJ	beautiful, charming	美丽的；迷人的	venustissima
+Marathus	Marathi	N	Marathus, freedman of Augustus	马拉图斯；奥古斯都的获释奴	Marathus
+Eutychus	Eutychi	N	Eutychus, a man's name	欧提库斯；人名	Eutychus
+Beneventum	Beneventi	N	Beneventum, town in Italy	贝内文托；意大利城镇	Beneventum
+Masgaba	Masgabae	N	Masgaba, a favorite of Augustus	马斯加巴；奥古斯都宠臣	Masgaban
+Cottius	Cotti	N	Cottius, Alpine king	科提乌斯；阿尔卑斯王	Cottio
+Neroneus	Neronea Neroneum	ADJ	Neronian, of Nero	尼禄的	Neroneum
+pyr	pyros	N	Greek for fire	火；希腊语	pyri
+Nerwn	Nerwnos	N	Greek for Nero	尼禄；希腊语	Nerwn
+Nomentanus	Nomentana Nomentanum	ADJ	Nomentan, of Nomentum	诺门图姆的	Nomentanam
+prepw	prepein eprepsa	V	to be fitting or suitable in Greek	适宜；合宜	prepei
+Epaphroditus	Epaphroditi	N	Epaphroditus, freedman and secretary of Nero	埃帕弗罗狄图斯；尼禄的获释奴兼秘书	Epaphrodito
+Tuscia	ae	N	Etruria, Tuscany	图斯齐亚；伊特鲁里亚	Tusciae
+Brittii	Brittiorum	N	the Bruttians, inhabitants of Bruttium	布鲁提人；布鲁提亚居民	Brittiis
+Picens	Picentis	N	Picene, inhabitant of Picenum	皮凯努姆人；皮切尼人	Picentes
+CXXV	indecl.	NUM	125	一百二十五	CXXV
+Calabria	ae	N	Calabria, region of southern Italy	卡拉布里亚；意大利南部地区	Calabriam
+Gentius	ī	N	Gentius, king of Illyria	根提乌斯；伊利里亚国王	Gentius
+Famea	ae	N	Famea, Carthaginian general	法梅亚；迦太基将领	Famea
+Pseudophilippus	ī	N	Pseudophilippus, false Philip, Macedonian pretender	伪腓力；马其顿僭称者	Pseudophilippus Pseudophilippum
+Viriathus	ī	N	Viriathus, Lusitanian leader	维里亚图斯；卢西塔尼亚首领	Viriathus
+Aristonicus	ī	N	Aristonicus, son of Eumenes	阿里斯托尼库斯；欧迈尼斯之子	Aristonico
+Perperna	ae	N	Perperna, Roman consul	佩尔佩尔纳；罗马执政官	Perperna
+Mauritania	ae	N	Mauretania, region of North Africa	毛里塔尼亚；北非地区	Mauritaniae
+Teutones	um	N	Teutones, Germanic tribe	条顿人；日耳曼部落	Teutones
+Marianus	Mariana Marianum	ADJ	Marian, of Marius	马略派的；马略的	Marianae
+Pamphylia	ae	N	Pamphylia, region of Asia Minor	潘菲利亚；小亚细亚地区	Pamphylia Pamphyliæ
+Cyzicus	ī	N	Cyzicus, city of Asia Minor	基齐库斯；小亚细亚城市	Cyzicum
+Tigranes	is	N	Tigranes, king of Armenia	提格兰；亚美尼亚国王	Tigranis
+moderate	indecl.	ADV	moderately, with restraint	适度地；有节制地	moderatissime
+facundus	facunda facundum	ADJ	eloquent	雄辩的；善辩的	facundissimus
+Plutarchus	ī	N	Plutarch, Greek biographer	普鲁塔克；希腊传记作家	Plutarchi
+Marcomannicus	Marcomannica Marcomannicum	ADJ	Marcomannic, of the Marcomanni	马科曼尼人的；马科曼尼战争的	Marcomannicum
+Bassianus	ī	N	Bassianus, Caracalla	巴西安努斯；卡拉卡拉	Bassianus
 Maximinus	ī	N	Maximinus, Roman emperor	马克西米努斯；罗马皇帝	Maximinus Maximino
+Pupienus	ī	N	Pupienus, Roman emperor	普皮恩努斯；罗马皇帝	Pupienus
+Balbinus	ī	N	Balbinus, Roman emperor	巴尔比努斯；罗马皇帝	Balbinus
+Aemilianus	ī	N	Aemilianus, Roman emperor	埃米利安努斯；罗马皇帝	Aemilianus
+Mursa	ae	N	Mursa, city in Pannonia	穆尔萨；潘诺尼亚城市	Mursam
+Alamanni	ōrum	N	Alamanni, Germanic tribe	阿勒曼尼人；日耳曼部落	Alamanni Alamannorum Alamannis
+Odenathus	ī	N	Odenathus, ruler of Palmyra	奥登纳图斯；帕尔米拉统治者	Odenathum
+Zenobia	ae	N	Zenobia, queen of Palmyra	芝诺比娅；帕尔米拉女王	Zenobia
+Carausius	ī	N	Carausius, Roman usurper	卡劳修斯；罗马僭位者	Carausius
+Herculius	ī	N	Herculius, Maximian	赫库利乌斯；马克西米安	Herculii
+septennium	ī	N	period of seven years	七年；七年期	septennium
+Narseus	ī	N	Narseus, Persian king	纳尔塞斯；波斯国王	Narseum Narseo
+misericors	misericors misericors	ADJ	merciful, compassionate	仁慈的；慈悲的	misericordissime misericordissima
+praesens	praesens praesens	ADJ	present, close at hand	在场的；临在的	praesentissime
+invocatio	ōnis	N	invocation, calling upon	呼求；祈祷	invocationem
+mundatio	mundationis	N	cleansing；purification	洁净；净化	mundatio
+poenalis	poenalis poenale	ADJ	penal, punitive	惩罚的；刑罚的	poenali
+valide	indecl.	ADV	strongly, vigorously	有力地；强烈地	validissime
 aio	ais	V	say；affirm	说；断言	aisti
+germanitus	indecl.	ADV	truly；genuinely	真正地；确实	germanitus
+ubilibet	indecl.	ADV	anywhere；wherever	无论何处；到处	ubilibet
+Manichaeus	Manichaei	N	Manichaean, follower of Mani	摩尼教徒；摩尼的信徒	manichaeus Manichaeum manichaeorum
+immortaliter	indecl.	ADV	immortally	不朽地；永生地	immortaliter
+ploratio	plorationis	N	wailing；weeping	哀哭；哭泣	plorationis
+pigre	indecl.	ADV	sluggishly, lazily	懒散地；迟缓地	pigrius
+perventio	perventionis	N	arrival；reaching	到达；抵达	perventionem
+regenero	regenerare regeneravi regeneratum	V	to regenerate, beget again	使重生；使再生	regenerasti
 typhus	typhi	N	pride；vanity	傲慢；虚荣	typhum
+insero	inserere insevi insitum	V	to sow, plant, graft	播种；栽植；嫁接	insevit
+reluctatio	reluctationis	N	resistance；struggle	抗拒；挣扎	reluctatio
+inhabitatio	inhabitationis	N	dwelling；inhabiting	居住；寓居	inhabitatio
+relaxatio	relaxationis	N	relaxation；loosening	放松；松弛	relaxatione
+operator	operatoris	N	worker；maker	工作者；操作者	operatores operatorem
+simplus	simpla simplum	ADJ	simple, single	简单的；单一的	simplam
+incongruenter	indecl.	ADV	incongruously；unsuitably	不协调地；不恰当地	incongruenter
+inchoatio	inchoationis	N	beginning；commencement	开始；开端	inchoationem
+vicine	indecl.	ADV	near, close by	近地；在近旁	vicinius
+terribiliter	indecl.	ADV	terribly；fearfully	可怕地；令人畏惧地	terribiliter
 Galatae	Galatarum	N	Galatians；inhabitants of Galatia	加拉太人；加拉太居民	Galatae
+sublimiter	indecl.	ADV	sublimely；loftily	崇高地；卓越地	sublimiter
+intellegibiliter	indecl.	ADV	intelligibly	可理解地；理智地	intellegibiliter
+Epaphroditus	Epaphroditi	N	Epaphroditus；messenger of Philippians	以巴弗提；腓立比人的使者	Epaphroditum
+Philippenses	Philippensium	N	Philippians；inhabitants of Philippi	腓立比人；腓立比居民	Philippenses
+Helias	Heliae	N	Elijah；prophet	以利亚；先知	Helias
+minutus	minuta minutum	ADJ	small, minute	小的；微小的	minutissima
+Francia	Franciae	N	Francia；land of the Franks	法兰克；法兰克之地	Francia
+Hunoldus	Hunoldi	N	Hunold；Aquitanian rebel	胡诺尔德；阿基坦叛乱者	Hunoldum
+Wasconia	Wasconiae	N	Gascony；region in Aquitaine	加斯科涅；阿基坦地区	Wasconiam
+Haistulfus	Haistulfi	N	Haistulf；Lombard king	艾斯图尔夫；伦巴第国王	Haistulfum
+Wascones	Wasconum	N	Basques；Gascons	巴斯克人；加斯科涅人	Wascones
+Beneventani	Beneventanorum	N	Beneventans；inhabitants of Benevento	贝内文托人；贝内文托居民	Beneventanis
+Abodriti	Abodritorum	N	Abodrites；Slavic tribe	阿博德里特人；斯拉夫部落	Abodritos
+Nordmanni	Nordmannorum	N	Norsemen；Danes	诺曼人；丹麦人	Nordmannos Nordmannis
+Geroldus	Geroldi	N	Gerold；prefect of Bavaria	格罗尔德；巴伐利亚长官	Geroldus
+pyraticus	pyratica pyraticum	ADJ	piratical	海盗的；海盗式的	pyraticam
+Aquae Grani	Aquarum Grani	N	Aachen；Aix-la-Chapelle	亚琛；阿亨	Aquasgrani
+Hludowicus	Hludowici	N	Louis; Frankish king, son of Charlemagne	路易；查理曼之子	Hludowicum
+Hruodtrudis	Hruodtrudis	N	Hruodtrud; daughter of Charlemagne	赫鲁德特鲁德；查理曼之女	Hruodtrudem
+Theoderada	Theoderadae	N	Theoderada; daughter of Charlemagne	特奥德拉达；查理曼之女	Theoderadam
+Fastrada	Fastradae	N	Fastrada; wife of Charlemagne	法斯特拉达；查理曼之妻	Fastrada
+Saxonicus	Saxonica Saxonicum	ADJ	Saxon, of the Saxons	萨克森的；撒克逊人的	Saxonici
+Hildigarda	Hildigardae	N	Hildegard, wife of Charlemagne	希尔德加德；查理曼之妻	Hildigardae
+supellex	supellectilis	N	furniture; equipment; possessions	家具；财物	suppellectilem
+metropolis	metropoleos	N	metropolis, metropolitan see	大都会；总主教驻地	metropoleorum
+Stephanus	Stephani	N	Stephen; count in Charlemagne's service	斯蒂芬；伯爵	Stephanus
+immensitas	immensitatis	N	immensity; vastness	无限；浩瀚	immensitate
+Boethius	Boethii	N	Boethius; Roman philosopher	波爱修斯；哲学家	Boethius
+rationalitas	rationalitatis	N	rationality	理性；合理性	rationalitas
+lapideitas	lapideitatis	N	stone-ness; quality of being stone	石性；石头性质	lapideitas
+indeterminate	indecl.	ADV	indeterminately	不确定地；含糊地	indeterminate
+indeterminatio	indeterminationis	N	indetermination; indeterminacy	不确定性；无限定	indeterminatione
+praedicabilitas	praedicabilitatis	N	predicability	可述性；可谓性	praedicabilitatis
+intelligibilitas	intelligibilitatis	N	intelligibility	可理解性；可知性	intelligibilitatem
+propinquus	propinqua propinquum	ADJ	near, close, related	邻近的；亲近的；有亲属关系的	propinquissimae
+ipsemet	ipsamet ipsummet	PRON	one's very self, oneself	自己本人；自身	ipsummet
+separabilis	separabilis separabile	ADJ	separable	可分离的；可分开的	separabile
+Lincolniensis	Lincolniensis Lincolniense	ADJ	of Lincoln	林肯的；林肯教区的	Lincolniensis
+forestarius	forestarii	N	forester; forest official	林务官；森林官	forestariis
+emendatio	emendationis	N	amendment; reform	修正；改革	emendacionem
+totus	tota totum	ADJ	whole, entire	整个的；全部的	tocius
+Henricus	Henrici	N	Henry; king of England	亨利；英格兰国王	Henrici Henricum Henricus
+Dublinensis	Dublinensis Dublinense	ADJ	of Dublin	都柏林的	Dublinensis
+Pandulfus	Pandulfi	N	Pandulf; papal legate	潘道夫；教廷使节	Pandulfi
+Mariscallus	Mariscalli	N	Marshal; William Marshal	马歇尔；威廉·马歇尔	Mariscalli
+Alanus	Alani	N	Alan; English baron	艾伦；男爵	Alani
+Herebertus	Hereberti	N	Herbert; English baron	赫伯特；男爵	Hereberti
+Basset	indecl.	N	Basset, English baron	巴塞特；英格兰男爵	Basset
+presens	presens presens	ADJ	present, current	现在的；当前的	presenti
+racionabilis	racionabilis racionabile	ADJ	reasonable, lawful	合理的；合法的	racionabiles racionabile
+Londonia	Londoniae	N	London	伦敦；英格兰城市	London
+summonicio	summonicionis	N	summons	传唤；召集	summonicionis summonicione
+duo	duae duo	NUM	two	二；两个	due
+feodifirma	feodifirmae	N	fee-farm; hereditary lease	永佃权；封地租佃	feodifirme
+sokagium	sokagii	N	socage; tenure by service	索卡奇；自由租佃	sokagii
+preterquam	indecl.	CONJ	except; besides	除了；除…之外	preterquam
+riparia	ripariae	N	river, riverbank	河流；河岸	ripariis
+Cygony	indecl.	N	Cygony; place in France	西戈尼；法国地名	Cygony
+Gio	Gionis	N	Guy, member of the family of Cigogné	居伊；西戈尼家族成员	Gionem
+Galfridus	Galfridi	N	Geoffrey; English baron	杰弗里；男爵	Galfridum
+contentio	contentionis	N	contention; dispute	争执；争论	contencio
+mentio	mentionis	N	mention	提及；提到	mencio
+Ricardus	Ricardi	N	Richard (king of England)	理查；英格兰国王	Ricardum
+praeceptum	praecepti	N	order, command	命令；训令	preceptum
+susceptio	susceptionis	N	taking possession, seisin	占有；接管	suscepcionem
+peregrinatio	peregrinationis	N	journey, pilgrimage	旅行；朝圣	peregrinacione
+Walenses	Walensium	N	the Welsh	威尔士人	Walenses Walensium
 Wallia	Walliae	N	Wales	威尔士	Wallia Wallie
+Marchia	Marchiae	N	the Marches (border region)	边区；边境	Marchie
+discordia	discordiae	N	discord, strife	不和；纷争	discordie
+serenus	serena serenum	ADJ	serene, illustrious	安宁的；尊贵的	serenissimo Serenissime Serenissimis
+Amerigo	indecl.	N	Amerigo (Vespucci, Italian navigator)	亚美利哥；韦斯普奇	Amerigo
+Vespucius	Vespucii	N	Vespucci (Amerigo Vespucci)	韦斯普奇；亚美利哥	Vespucio
+pestilens	pestilens pestilens	ADJ	pestilential, harmful	引起瘟疫的；有害的	pestilentior
+ineptus	inepta ineptum	ADJ	inept, foolish, unsuitable	愚蠢的；不恰当的	ineptius
+omnis	omne	ADJ	all, every	所有的；每个	onmia
+illibenter	indecl.	ADV	unwillingly, grudgingly	不情愿地；勉强地	illibenter
+Helizeus	Helizei	N	Elisha (biblical prophet)	以利沙；先知	Helizei
+Londinensis	Londinensis Londinense	ADJ	of London	伦敦的	Londinensem
 Traniborus	Tranibori	N	tranibore (Utopian official)	特拉尼博尔；乌托邦官员	Tranibori Tranibororum
+opificium	opificii	N	work, workshop, craft	工作；作坊	opificio
+syphograntia	syphograntiae	N	syphogranty, group of thirty households	叙福格兰特区；三十户组成的行政单位	syphograntia
+largus	larga largum	ADJ	abundant, ample, generous	丰富的；充裕的；慷慨的	largiores
+solerter	indecl.	ADV	skillfully; ingeniously	熟练地；巧妙地	solerter solertissime
+impostura	imposturae	N	deception, imposture	欺骗；骗术	imposturam imposturae impostura
+mellitus	mellita, mellitum	ADJ	honeyed; sweet as honey	蜜甜的；甜美的	mellitius
+Utopianus	Utopiana, Utopianum	ADJ	Utopian	乌托邦的	Utopiani
+Alaopolitae	Alaopolitarum	N	Alaopolitans (a people)	阿拉奥波利人	Alaopolitas Alaopolitarum
+Nephelogetae	Nephelogetarum	N	Nephelogetans (a people)	涅斐洛格特人	Nephelogetarum
+finifestus	finifesta, finifestum	ADJ	of the last day of the year	年末最后一天的	finifestis
+Utopiensis	Utopiense	ADJ	Utopian	乌托邦的	Utopiensis
+Erasmus	Erasmi	N	Erasmus (Desiderius Erasmus, humanist)	伊拉斯谟；人文主义者	ERASMVS ERASMI
+Thomas	Thomae	N	Thomas (Thomas More)	托马斯·莫尔	THOMAE
+Lucianus	Luciani	N	Lucian (Greek satirist)	琉善；讽刺作家	Lucianus
+Turca	Turcae	N	Turk	土耳其人	Turcas
+ingratitudo	ingratitudinis	N	ingratitude	忘恩负义	ingratitudinem ingratitudo
+adspernor	adspernari, adspernatus sum	V	to despise; reject	鄙视；拒绝	adspernantur
+aei	indecl.	ADV	always; forever	总是；永远	aei
+Aphrodite	es	N	Aphrodite, Greek goddess of love	阿佛洛狄忒；爱与美之神	Aphroditê
+Momus	i	N	Momus, god of blame and mockery	摩摩斯；嘲弄之神	Momo
+Ate	es	N	Ate, goddess of ruin and infatuation	阿忒；毁灭女神	Ate
+gelotopoios	gelotopoiou	N	jester; one who raises laughter	逗笑者；小丑	gelôtopoion
+semiuncia	semiunciae	N	half an ounce	半盎司	semiunciam
+silva	ae	N	wood; forest; thick growth	森林；树林；丛	sylua sylvas
+Scytha	ae	N	Scythian	斯基泰人	Scytha
+nepios	nepia, nepion	ADJ	foolish; senseless	愚蠢的；糊涂的	nêpios
+iuvencula	ae	N	young woman; girl	年轻女子；少女	iuvenculam
+sessor	sessoris	N	rider; sitter	骑手；乘坐者	sessorem
+calamitosus	a um	ADJ	disastrous; wretched	灾难性的；不幸的	calamitosius
+Christophorus	i	N	Christopher, saint and martyr	克里斯托弗；圣徒	Christophorum
+Georgius	i	N	George, saint and martyr	乔治；圣徒	Georgium
+onos	onou	N	ass; donkey	驴	ônos
+Messias	ae	N	Messiah	弥赛亚；救世主	Messiam
+afflictus	a um	ADJ	afflicted; distressed	受折磨的；痛苦的	afflictius
 loquax	acis	ADJ	talkative; garrulous	健谈的；饶舌的	loquacius
+magistralis	e	ADJ	magisterial; scholastic	教师的；学究的	magistralium
+synaxis	is	N	synaxis; assembly	集会；圣餐礼	synaxi
+Scotista	ae	N	Scotist, follower of Duns Scotus	司各脱派学者	Scotistarum
+idemtidem	indecl.	ADV	repeatedly; constantly	反复地；不断地	Idemtidem
+pertinax	acis	ADJ	stubborn; obstinate	顽固的；执拗的	pertinacissimos
+Syn	indecl.	N	Syn, Hebrew letter name	辛；希伯来字母名	Syn
+oute	indecl.	CONJ	neither; nor	既不；也不	oute
+osor	oris	N	hater; one who hates	憎恨者；仇视者	osorem
+mnamon	mnamonos	ADJ	mindful; remembering	记性好的；牢记的	mnamona
+adoperatio	onis	N	operation; working	操作；作用	adoperatio
+malesanus	a um	ADJ	unsound; insane	不健全的；疯狂的	malesana
+prehensio	onis	N	grasping; apprehension	把握；领会	prehensionum
+subordinatus	a um	ADJ	subordinate	从属的；次要的	subordinata
+alchymista	ae	N	alchemist	炼金术士	alchymistarum
+prolongatio	onis	N	prolongation; extension	延长；延期	prolongationem
+repraesentatio	onis	N	representation; image	表象；表现	repraesentationes
+probatus	a um	ADJ	approved; proven	经检验的；可靠的	probatissimum
+politia	politiae	N	constitution; government; civil administration	政体；治理；行政	politia
+seriatim	indecl.	ADV	one after another; in order	依次；逐一	seriatim
+literatus	-a -um	ADJ	learned; lettered	有学问的；通晓文字的	literata Literatam
+quamplurimus	-a -um	ADJ	very many	极多的；大量的	quamplurima quamplurimis
+resupino	-are -avi -atum	V	to bend back; lay on the back	使仰卧；翻转	resupinatis
+indicatio	-onis	N	indication; pointing out	指示；表明	indicationem
+incitatus	-a -um	ADJ	swift; rapid	迅速的；激烈的	incitatius
+praesuppono	-ere -posui -positum	V	to presuppose	预设；预先假定	praesupponit
+eructatio	-onis	N	eruption; belching forth	喷发；喷出	Eructationes
 reverberatorius	-a -um	ADJ	of a reverberatory furnace	反射炉的	reverberatoriis
+hiems	hiemis	N	winter	冬天；冬季	hyeme hyemem
+Tenariph	indecl.	N	Tenerife, the island	特内里费岛；加那利群岛之一	Tenariph
+Andi	Andorum	N	the Andes mountains	安第斯山脉	Andis
+Peruvia	-ae	N	Peru	秘鲁；南美国家	Peruviae
+proportionatus	-a -um	ADJ	proportioned; proportionate	成比例的；相称的	proportionatae proportionata proportionatum
+simulacrum	-i	N	image; apparition	影像；幻象	simulachra
+practico	-are -avi -atum	V	to practice; apply	实行；操作	Practicetur
+excerno	-ere -crevi -cretum	V	to separate out; secrete	分泌；排出	excernuntur
+cuprum	-i	N	copper	铜	cuprum
+ebullitio	-onis	N	boiling; ebullition	沸腾；煮沸	ebullitionem
+impinguatio	-onis	N	fattening; manuring	施肥；增肥	impinguatione
+obliquitas	-atis	N	obliquity; slant	倾斜；斜度	obliquitate obliquitas
+caphura	-ae	N	camphor	樟脑	caphura
+accensio	-onis	N	kindling; ignition	点燃；点火	accensionem
+incarceratio	-onis	N	imprisonment; confinement	禁锢；封闭	incarceratio
 praeinexistens	praeinexistentis	ADJ	preexisting in something	预先存在于其中的	praeinexistente
+susceptivus	-a -um	ADJ	susceptible; receptive	易受影响的；可感受的	susceptiva
+respectivus	-a -um	ADJ	relative	相对的；相关的	respectiva
+comparentia	comparentiae	N	appearance; presence	出现；在场	Comparentiam
+perspicuitas	-atis	N	clearness; perspicuity	明晰；清楚	perspicuitatis
+inditio	-onis	N	introduction; infusion	引入；掺入	inditionem
+ignitio	-onis	N	ignition; burning	点燃；灼热	ignitionem
+contractivus	-a -um	ADJ	contractive	收缩的	contractivum
+vindemiatio	-onis	N	vintage; gathering	收获；采摘	Vindemiatio
+elucescentia	-ae	N	first gleam; dawning	初现；闪光	elucescentias
+calefactivus	-a -um	ADJ	heat-producing; heating	生热的；加热的	calefactivum
+approximatio	-onis	N	approach; approximation	接近；近似	approximationem
+infrigidatio	-onis	N	cooling	冷却；变冷	infrigidationem
+renitentia	-ae	N	resistance; reluctance	抵抗；阻力	renitentiam
+praedominans	-antis	ADJ	predominant	占优势的；主要的	Praedominantes
+heteroclitus	-a -um	ADJ	irregular; anomalous	不规则的；变格的	Heteroclitas
+commistus	-a -um	ADJ	mixed; hybrid	混合的；杂种的	commisti commistae
+sequacitas	-atis	N	following; adherence	追随；依附	sequacitate
+sublatio	-onis	N	lifting; removal	提升；移除	sublatio
+speciatim	indecl.	ADV	specifically; in particular	特别地；具体地	speciatim
+versorium	versorii	N	versorium; magnetic needle	磁针；验磁器	versorium
+pyramidalis	pyramidalis, pyramidale	ADJ	pyramidal	金字塔形的；锥形的	pyramidalis
+and	indecl.	CONJ	and	和；与	and
+spongiosus	spongiosa, spongiosum	ADJ	spongy	海绵状的；多孔的	spongiosa
+pinta	pintae	N	pint	品脱	pintas
+latitantia	latitantiae	N	latency; hiding	潜伏；隐匿	latitantiae
+apogaeus	apogaea, apogaeum	ADJ	apogean	远地点的	apogaea
+progressivus	progressiva, progressivum	ADJ	progressive	前进的；渐进的	progressivos progressivo
+ejaculatio	ejaculationis	N	ejaculation; emission	射出；放射	ejaculationis
+imbibitio	imbibitionis	N	imbibition	吸收；浸润	imbibitio
+qualiscumque	qualiscumque, qualecumque	ADJ	of whatever kind	任何的；无论何种的	qualicunque
+fraenum	fraeni	N	bridle; restraint	缰绳；约束	fraeno
+ligatio	ligationis	N	ligation; binding	束缚；结合	Ligatio
+durabilis	durabilis, durabile	ADJ	lasting; durable	持久的；耐久的	durabile durabilis
+induratio	indurationis	N	hardening	硬化；变硬	induratio
+unisonus	unisona, unisonum	ADJ	unisonous	同音的；一致的	unisonum
+diffusivus	diffusiva, diffusivum	ADJ	diffusive	扩散的；弥漫的	diffusivus
+transitivus	transitiva, transitivum	ADJ	transitive	传递的；过渡的	transitivus
+farinarius	farinaria, farinarium	ADJ	of flour; pertaining to meal	面粉的；谷粉的	farinaria
+successivus	successiva, successivum	ADJ	successive	连续的；相继的	successivum successivos
+exhorrentia	exhorrentiae	N	recoiling; shrinking	退缩；畏避	Exhorrentiae
+polychrestus	polychresta, polychrestum	ADJ	of many uses	多用的；万能的	polychresti
+evolatio	evolationis	N	evolation; flying away	飞散；挥发	evolationem
+obturatio	obturationis	N	obturation; stopping	封闭；堵塞	obturatio
+opiatum	opiati	N	opiate	鸦片制剂；安眠药	opiata
+percolatio	percolationis	N	percolation; straining	过滤；渗滤	percolatio
+Galileo	indecl.	N	Galileo Galilei	伽利略；意大利天文学家	Galileo
+Signore	Signore	N	lord; gentleman	大人；先生	Signori
+dell'	indecl.	PREP	of the	的；属于	dell
+Eccellentissimo	Eccellentissima	ADJ	most excellent	最尊贵的；最杰出的	Ecc
+del	indecl.	PREP	of the	的；属于	del
+che	indecl.	CONJ	that	即；那	che
 Ant	abbr.	N	Antonius	安东尼；人名缩写	Ant
+Ioannes	Ioannis	N	John	约翰	Ioan
+sphaerice	indecl.	ADV	spherically	球状地；球形地	sphærice
+ECF	indecl.	N	line ECF	线段；图中标记	ECF
+nigricans	nigricantis	ADJ	blackish	发黑的；黑色的	nigricantem
 inconspicuus	inconspicua, inconspicuum	ADJ	inconspicuous	不显眼的；不明显的	inconspicuas
 asterismus	asterismi	N	asterism	星群；星宿	Asterismos
+Pleiades	Pleiadum	N	Pleiades	昴星团；普勒阿得斯	PLEIADAS
+decimustertius	decimatertia, decimumtertium	NUM	thirteenth	第十三	decimatertia
+decimusnonus	decimanona, decimumnonum	NUM	nineteenth	第十九	decimanona
+nivula	nivulae	N	little snowflake	小雪片；雪花	nivulae
+quadrilaterus	quadrilatera, quadrilaterum	ADJ	four-sided; quadrilateral	四边的；四边形的	quadrilateris quadrilateras
+foliolum	folioli	N	little leaf, leaflet	小叶；小叶片	foliola
+quadrangularis	quadrangulare	ADJ	quadrangular	四角的；四边形的	quadrangulari
+dodecaedron	dodecaedri	N	dodecahedron	十二面体	dodecaedron
+formatio	formationis	N	formation	形成；构造	formatione
+longiusculus	longiuscula, longiusculum	ADJ	rather long	稍长的	longiusculae
+chiliogonum	chiliogoni	N	thousand-sided figure	千边形	chiliogonum
+enunciatum	enunciati	N	proposition, statement	命题；陈述	enunciatum
+immanens	immanentis	ADJ	immanent, indwelling	内在的；内蕴的	immanens
 exstiturus	exstitura, exstiturum	ADJ	about to exist	将要存在的	exstitura
+ubicunque	indecl.	ADV	wherever	无论何处；到处	ubicunque
+inadæquate	indecl.	ADV	inadequately	不充分地；不恰当地	inadæquate
 regenerare	regenero, regeneravi, regeneratum	V	to regenerate, renew	再生；更新	regeneratur
+nolo	nolle, nolui	V	to be unwilling; refuse	不愿；拒绝	nolendi
+somnambulus	somnambuli	N	sleepwalker, somnambulist	梦游者	somnambuli
+pervolo	pervelle, pervolui	V	to wish greatly	非常希望；极愿	pervelim
+acquiescentia	acquiescentiae	N	acquiescence, complacency	自满；满足感	acquiescentiam
+imperfectus	imperfecta, imperfectum	ADJ	imperfect	不完美的；有缺陷的	imperfectior
+pinealis	pineale	ADJ	pineal	松果体的；松果状的	pineali
+impenetrabilitas	impenetrabilitatis	N	impenetrability	不可入性；不可穿透性	impenetrabilitas impenetrabilitate
+sensatio	sensationis	N	sensation	感觉；感知	sensatio
+title	indecl.	N	title	标题；书名	title
+royal	indecl.	ADJ	royal	王室的；皇家的	Royal
+Edmundus	Edmundi	N	Edmund (name; here Edmond Halley)	埃德蒙；哈雷之名	Edmundus
+Niliacus	Niliaca, Niliacum	ADJ	Nilotic, of the Nile	尼罗河的；尼罗河畔的	Niliaca
+permansio	permansionis	N	remaining, permanence	停留；持续	permansio
 tensio	tensionis	N	tension	张力；拉力	tensione tensionem
+Wallisius	Wallisii	N	Wallis (John Wallis, English mathematician)	沃利斯；英国数学家	Wallisius
+rotula	rotulae	N	small wheel, roller	小轮；滚轮	rotularum
+PprT	indecl.	N	figure label PprT	图形标记；四边形	PprT
+dAb	indecl.	N	angle label dAb	角标记；角	dAb
+ARB	indecl.	N	triangle label ARB	三角形标记；三角形	ARB
+SAB	indecl.	N	triangle label SAB	三角形标记；三角形	SAB
+SDE	indecl.	N	triangle label SDE	三角形标记；三角形	SDE
+SADS	indecl.	N	area label SADS	面积标记；面积	SADS
+SAFS	indecl.	N	area label SAFS	面积标记；面积	SAFS
+perimeter	perimetri	N	perimeter	周长；周边	perimeter
+QRL	indecl.	N	rectangle label QRL	矩形标记；矩形	QRL
+PMq	indecl.	N	square of PM	平方标记；线段平方	PMq
 PvG	indecl.	N	product label PvG	乘积标记；线段积	PvG
+IPR	indecl.	N	figure label IPR	图形标记；线段	IPR
+HPZ	indecl.	N	figure label HPZ	图形标记；线段	HPZ
+semiaxis	semiaxis	N	semiaxis	半轴；半轴长	semiaxe semiaxibus semiaxium
+BHq	indecl.	N	square of BH	平方标记；线段平方	BHq
 PQK	indecl.	N	rectangle label PQK	矩形标记；矩形	PQK
+ANB	indecl.	N	rectangle label ANB	矩形标记；矩形	ANB
+SPt	indecl.	N	rectangle label SPt	矩形标记；矩形	SPt
+æquiangulus	æquiangula, æquiangulum	ADJ	equiangular	等角的	æquiangula
+BGq	indecl.	N	square of BG	平方标记；线段平方	BGq
+AGH	indecl.	N	triangle label AGH	三角形标记；三角形	AGH
+MBD	indecl.	N	angle label MBD	角标记；角	MBD
+MCD	indecl.	N	angle label MCD	角标记；角	MCD
+MCP	indecl.	N	angle label MCP	角标记；角	MCP
+NBM	indecl.	N	angle label NBM	角标记；角	NBM
+PBT	indecl.	N	angle label PBT	角标记；角	PBT
+NCM	indecl.	N	angle label NCM	角标记；角	NCM
+PCR	indecl.	N	angle label PCR	角标记；角	PCR
 TPS	indecl.	N	line label TPS	直线标记；线段	TPS
+utervis	utrīusvis	PRON	either of two	两者之一；任一	utrovis
+XIY	indecl.	N	line label XIY	直线标记；线段	XIY
+HGI	indecl.	N	figure label HGI	图形标记；图形	HGI
+BCF	indecl.	N	tangent label BCF	切线标记；切线	BCF
+FDE	indecl.	N	tangent label FDE	切线标记；切线	FDE
+BAC	indecl.	N	angle label BAC	角标记；角	BAC
+anc	indecl.	N	triangle label anc	三角形标记；三角形	anc
 GPQ	indecl.	N	angle label GPQ	角标记；角	GPQ
+LPK	indecl.	N	angle label LPK	角标记；角	LPK
+FaG	indecl.	N	angle label FaG	角标记；角	FaG
+FbH	indecl.	N	angle label FbH	角标记；角	FbH
+FcI	indecl.	N	angle label FcI	角标记；角	FcI
+FGHIF	indecl.	N	figure label FGHIF	图形标记；图形	FGHIF
+OQS	indecl.	N	triangle label OQS	三角形标记；三角形	OQS
+OCF	indecl.	N	sector label OCF	扇形标记；扇形	OCF
+ODq	indecl.	N	square of OD	平方标记；线段平方	ODq
+CGq	indecl.	N	square of CG	平方标记；线段平方	CGq
+GTO	indecl.	N	arc label GTO	弧标记；弧	GTO
+Analysis	Analysis	N	analysis	分析；解析	Analysin
+semicyclois	semicycloidis	N	semicycloid	半摆线	semicycloides
+semiperiferia	semiperiferiæ	N	semiperiphery	半圆周	semiperiferiam
 trochois	trochoidis	N	trochoid	摆线	Trochoide
+oscillo	oscillare, oscillavi, oscillatum	V	to oscillate, swing	振动；摆动	Oscillari
+acceleratrix	acceleratrix, acceleratrix	ADJ	accelerating	使加速的；加速的	acceleratricum
+insignis	insignis, insigne	ADJ	notable	显著的；重要的	insigniores
+incurvatio	incurvationis	N	curvature, bending	弯曲；曲率	incurvatio
+divergo	divergere, divergi, —	V	to diverge	发散；分开	divergunt
+fluxio	fluxionis	N	fluxion, rate of change	流数；变化率	fluxiones
+praeterpropter	indecl.	ADV	approximately	大约；近似地	præterpropter
+fluiditas	fluiditatis	N	fluidity	流动性	Fluiditatis
+funependulus	funependula, funependulum	ADJ	suspended by a cord, pendulous	悬绳的；摆的	Funependula
+reflexivus	reflexiva, reflexivum	ADJ	reflected, reflective	反射的	reflexiva
+hallucinor	hallucinari, hallucinatus sum	V	to err, be mistaken	弄错；迷惑	Hallucinantur
+chalybeus	chalybea, chalybeum	ADJ	of steel, steel	钢制的	chalybeo
+Robervallius	Robervallii	N	Roberval, French mathematician	罗贝瓦尔；法国数学家	Robervalli
+invariatus	invariata, invariatum	ADJ	unchanged, invariant	不变的；恒定的	invariatam
+phasis	phasis	N	phase	相位；月相	phasibus
+parallaxis	parallaxis	N	parallax	视差	Parallaxin parallaxeos
+circumsolaris	circumsolaris, circumsolare	ADJ	circumsolar	绕日的；太阳周围的	circumsolares
+Saturnius	Saturnia, Saturnium	ADJ	of Saturn, Saturnian	土星的；萨图恩的	Saturnii
+Horroxius	Horroxii	N	Horrocks, English astronomer	霍罗克斯；英国天文学家	Horroxii
+Sturmius	Sturmii	N	Sturm, German mathematician	施图姆；德国数学家	Sturmio
 Sinensis	Sinensis, Sinense	ADJ	Chinese	中国的；中华的	Sinensi
+synodicus	synodica, synodicum	ADJ	synodic	会合的；朔望的	Synodicæ
 octans	octantis	N	octant	八分圆；八分仪	Octantem
+Tropicus	Tropici	N	tropic	回归线；热带	Tropico
+September	Septembris	N	September	九月	Sept
+penultimus	penultima, penultimum	ADJ	penultimate, next to last	倒数第二的	penultimum
+Phison	Phisonis	N	Pishon, one of the rivers of Eden	比逊；伊甸四河之一	Phison
+Gehon	Gehonis	N	Gihon, one of the rivers of Eden	基训；伊甸四河之一	Gehon
+Maviaël	indecl.	N	Mehujael, descendant of Cain	米户雅利；该隐后裔	Maviaël
+Mathusaël	indecl.	N	Methushael, descendant of Cain	玛土撒利；该隐后裔	Mathusaël
+Mathusalam	indecl.	N	Methuselah, son of Enoch	玛土撒拉；以诺之子	Mathusalam
+septimodecimus	septimadecima, septimumdecimum	NUM	seventeenth	第十七	septimodecimo
+Madai	indecl.	N	Madai, son of Japheth, ancestor of Medes	玛代；雅弗之子	Madai
+Thiras	indecl.	N	Tiras, son of Japheth	提拉；雅弗之子	Thiras
+Riphath	indecl.	N	Riphath, son of Gomer	利法；歌篾之子	Riphath
+scintillatio	scintillationis	N	sparkling, twinkling	闪烁；闪光	scintillatio
 gravitatio	gravitationis	N	gravitation	引力；重力	gravitationem
+resp	indecl.	ADV	respectively	分别；各自	resp
+log	indecl.	N	logarithm	对数	log
+resolubilis	resolubilis, resolubile	ADJ	resolvable	可分解的；可解的	resolubilem
+quarré	indecl.	N	square (French)	平方	quarré
+ppqqrr	indecl.	N	product p²q²r²	平方乘积	ppqqrr
+étant	indecl.	V	being (French participle)	是；存在	étant
+sauroit	indecl.	V	would know (French)	知道；能够	sauroit
+lieu	indecl.	N	place (French)	地方；场合	lieu
 savoir	sais, sait, su	V	to know (French)	知道	sait
+doit	indecl.	V	must, owes (French)	应当；必须	doit
+addigito	addigitare, addigitavi, addigitatum	V	to indicate, point out	指出；指示	addigitare
+luculenter	indecl.	ADV	clearly, lucidly	清楚地；明晰地	luculentissime
 comm	abbr.	N	commentary	评注；注释	comm
+praec	indecl.	ADJ	preceding	前述的；前面的	praec
+vid	indecl.	V	see, vide	见；参见	vid
+vet	indecl.	ADJ	old, veteran	老的；旧的	vet
 Storer	indecl.	N	Arthur Storer, astronomer in Maryland	阿瑟·斯托勒；马里兰天文学家	Storer
+Mary	indecl.	N	Mary, in Maryland place name	玛丽；地名部分	Mary
+Land	indecl.	N	land, in Maryland place name	兰；地名部分	Land
+Recherches	indecl.	N	Recherches, French title word	研究；探究	Recherches
+calcul	indecl.	N	calculus, calculation (French)	计算；微积分	calcul
+intégral	indecl.	ADJ	integral (French)	积分的	intégral
+Foncenex	indecl.	N	de Foncenex, mathematician	丰瑟内；数学家	Foncenex
 Lrcosφ	indecl.	N	term Lr cos φ in equation	项；表达式	Lrcosφ
+Lrsinφ	indecl.	N	term Lr sin φ in equation	项；表达式	Lrsinφ
+Bsin	indecl.	N	term B sin in equation	项；表达式	Bsin
+Ksinφ	indecl.	N	term K sin φ in equation	项；表达式	Ksinφ
+rxx	indecl.	N	term rxx in equation	项；表达式	rxx
+Lsinφ	indecl.	N	term L sin φ in equation	项；表达式	Lsinφ
+Dodanim	indecl.	N	Dodanim, son of Javan	多单；雅完之子	Dodanim
+Sabatha	indecl.	N	Sabatha, son of Cush	撒巴他；古实之子	Sabatha
+Chale	indecl.	N	Calah, city of Assyria	迦拉；亚述城市	Chale
+Ludim	indecl.	N	Ludim, people descended from Mizraim	路低人；麦西之子民	Ludim
 Anamim	indecl.	N	Anamim, people descended from Mizraim	亚拿米人；麦西之子民	Anamim
+Laabim	indecl.	N	Lehabim, people descended from Mizraim	利哈比人；麦西之子民	Laabim
+Phetrusim	indecl.	N	Pathrusim, people descended from Mizraim	帕斯鲁细人；麦西后裔	Phetrusim
+Caphtorim	indecl.	N	Caphtorim, people of Caphtor	迦斐托人；非利士人之源	Caphtorim
+Aracæus	Aracæi	N	Arkite, member of a Canaanite clan	亚基人；迦南族裔	Aracæum
+Sinæus	Sinæi	N	Sinite, member of a Canaanite clan	西尼人；迦南族裔	Sinæum
+Aradius	Aradii	N	Arvadite, member of a Canaanite clan	亚瓦底人；迦南族裔	Aradium
+Samaræus	Samaræi	N	Zemarite, member of a Canaanite clan	洗玛利人；迦南族裔	Samaræum
+Hul	indecl.	N	Hul, son of Aram	户勒；亚兰之子	Hul
+Gether	indecl.	N	Gether, son of Aram	基帖；亚兰之子	Gether
+Elmodad	indecl.	N	Almodad, son of Joktan	亚摩答；约坍之子	Elmodad
+Saleph	indecl.	N	Sheleph, son of Joktan	沙列；约坍之子	Saleph
+Asarmoth	indecl.	N	Hazarmaveth, son of Joktan	哈萨玛非；约坍之子	Asarmoth
+Decla	indecl.	N	Diklah, son of Joktan	底克拉；约坍之子	Decla
+Abimaël	indecl.	N	Abimael, son of Joktan	亚比玛利；约坍之子	Abimaël
 Amraphel	indecl.	N	Amraphel, king of Shinar	暗拉非；示拿王	Amraphel
+Elamitæ	Elamitarum	N	Elamites, people of Elam	以拦人；以拦之民	Elamitarum
+Thadal	indecl.	N	Tidal, king of nations	提达；列国之王	Thadal
+Bara	indecl.	N	Bera, king of Sodom	比拉；所多玛王	Bara
+Save	indecl.	N	Shaveh, place near Kiriathaim	沙微；基列亭附近	Save
+Amalecitæ	Amalecitarum	N	Amalekites, people of Amalek	亚玛力人；亚玛力之民	Amalecitarum
+Asasonthamar	indecl.	N	Hazazon-tamar, place near the Dead Sea	哈洗逊他玛；死海附近	Asasonthamar
+Escol	indecl.	N	Eshcol, Amorite ally of Abram	以实各；亚伯兰盟友	Escol
+emptitius	emptitia, emptitium	ADJ	bought, purchased	买来的；购得的	emptitius
+Arbee	indecl.	N	Arba, city of Hebron	亚巴；希伯仑城	Arbee
+Seor	indecl.	N	Zohar, father of Ephron	琐辖；以弗仑之父	Seor
+Zamran	indecl.	N	Zimran, son of Abraham and Keturah	心兰；亚伯拉罕之子	Zamran
+Madan	indecl.	N	Medan, son of Abraham and Keturah	米但；亚伯拉罕之子	Madan
+Jesboc	indecl.	N	Ishbak, son of Abraham and Keturah	伊施巴；亚伯拉罕之子	Jesboc
+Assurim	indecl.	N	Asshurim, descendants of Dedan	亚书利人；底但后裔	Assurim
+Abida	indecl.	N	Abida, son of Midian	亚比大；米甸之子	Abida
+Eldaa	indecl.	N	Eldaah, son of Midian	以勒大；米甸之子	Eldaa
+Adbeel	indecl.	N	Adbeel, son of Ishmael	亚德别；以实玛利之子	Adbeel
 Mabsam	indecl.	N	Mibsam, son of Ishmael	米比衫；以实玛利之子	Mabsam
+Cedma	indecl.	N	Kedemah, son of Ishmael	基底玛；以实玛利之子	Cedma
+Beeri	indecl.	N	Beeri, Hittite father of Judith	比利；赫人	Beeri
+Omar	indecl.	N	Omar, son of Eliphaz	阿抹；以利法之子	Omar
+Amalech	indecl.	N	Amalek, son of Eliphaz	亚玛力；以利法之子	Amalech
+Gathan	indecl.	N	Gatam, son of Eliphaz	迦坦；以利法之子	Gathan
+Horræus	Horræi	N	Horite, inhabitant of Seir	何利人；西珥居民	Horræi Horræorum
+Hori	indecl.	N	Hori, son of Lotan	何利；罗坍之子	Hori
+Balaan	indecl.	N	Bilhan, son of Ezer	比勒罕；以察之子	Balaan
+Zavan	indecl.	N	Zaavan, son of Ezer	撒番；以察之子	Zavan
+Denaba	indecl.	N	Dinhabah, city of Edom	底拿巴；以东城市	Denaba
+Themani	Themanorum	N	Temanites, people of Teman	提幔人；提幔之民	Themanorum
+Badad	indecl.	N	Bedad, father of Hadad	比达；哈达之父	Badad
+Avith	indecl.	N	Avith, city of Edom	亚未得；以东城市	Avith
 Masreca	indecl.	N	Masrekah, city of Edom	玛士利加；以东城市	Masreca
+Rohoboth	indecl.	N	Rehoboth, city by the Euphrates	利河伯；幼发拉底河旁	Rohoboth
+obeo	obire, obii, obitum	V	to die, pass away	死去；去世	obiisset
+Balanan	indecl.	N	Baal-hanan, king of Edom	巴勒哈南；以东王	Balanan
+Phau	indecl.	N	Pau, city of Edom	帕乌；以东城邑	Phau
+Meetabel	indecl.	N	Mehetabel, wife of Hadar	米希他别；哈达之妻	Meetabel
+Matred	indecl.	N	Matred, parent of Mehetabel	玛特列；米希他别的亲长	Matred
+Mezaab	indecl.	N	Mezahab, parent of Matred	米萨合；玛特列的亲长	Mezaab
+Alva	indecl.	N	Alvah, Edomite chief	亚勒瓦；以东族长	Alva
+Jetheth	indecl.	N	Jetheth, Edomite chief	耶帖；以东族长	Jetheth
+Phinon	indecl.	N	Pinon, Edomite chief	比嫩；以东族长	Phinon
+Mabsar	indecl.	N	Mibzar, Edomite chief	米比萨；以东族长	Mabsar
+Magdiel	indecl.	N	Magdiel, Edomite chief	玛基叠；以东族长	Magdiel
 Ismaëlitæ	Ismaëlitarum	N	Ishmaelites, descendants of Ishmael	以实玛利人；以实玛利后裔	Ismaëlitis
+Thamnas	Thamnatis	N	Timnah, town in Judah	亭拿；犹大城邑	Thamnas
+Jamuel	indecl.	N	Jemuel, son of Simeon	耶母利；西缅之子	Jamuel
+Suni	indecl.	N	Shuni, son of Gad	书尼；迦得之子	Suni
+Husim	indecl.	N	Hushim, son of Dan	户伸；但之子	Husim
+Ramesses	indecl.	N	Rameses, city in Egypt	兰塞；埃及城邑	Ramesses
+Sephora	Sephoræ	N	Zipporah, wife of Moses	西坡拉；摩西之妻	Sephora Sephoram
+Jochabed	indecl.	N	Jochebed, mother of Moses	约基别；摩西之母	Jochabed
+introeo	introire, introii, introitum	V	to enter, go into	进入；走入	introieritis
+Ramesse	indecl.	N	Rameses, city in Egypt	兰塞；埃及城邑	Ramesse
+Magdalum	indecl.	N	Migdol, place near the sea	密夺；海边之地	Magdalum
+prophetissa	prophetissæ	N	prophetess	女先知；女预言者	prophetissa
 lucidissimus	lucidissima, lucidissimum	ADJ	brightest; clearest	最明亮的；最清澈的	lucidissimum
+gryps	gryphis	N	griffin, a bird of prey in biblical usage	狮鹫；圣经所列猛禽	gryphem
+Meraritæ	Meraritarum	N	Merarites, descendants of Merari	米拉利人；米拉利后裔	Meraritarum
+lustratio	lustrationis	N	purification, cleansing	洁净礼；洗涤	lustrationis
+Hobab	indecl.	N	Hobab, brother-in-law of Moses	何巴；摩西的妻兄弟	Hobab
+Eldad	indecl.	N	Eldad, Israelite prophet	伊利达；以色列先知	Eldad
+Medad	indecl.	N	Medad, Israelite prophet	米达；以色列先知	Medad
+Sammua	indecl.	N	Shammua, son of Zaccur	沙母亚；撒刻之子	Sammua
+Zechur	indecl.	N	Zaccur, father of Shammua	撒刻；沙母亚之父	Zechur
+Huri	indecl.	N	Huri, father of Shaphat	户利；沙法之父	Huri
+Sodi	indecl.	N	Sodi, father of Gaddiel	梭底；迦叠之父	Sodi
+Gaddi	indecl.	N	Gaddi, son of Susi	迦底；苏西之子	Gaddi
+Sisai	indecl.	N	Sheshai, son of Anak	示筛；亚衲之子	Sisai
+prætereo	præterire, præterii, præteritum	V	to pass over, neglect	越过；忽略	præterieritis
+Matthana	indecl.	N	Mattanah, place in the wilderness	玛他拿；旷野之地	Matthana
+Nahaliel	indecl.	N	Nahaliel, place in the wilderness	拿哈列；旷野之地	Nahaliel
+Bamoth	indecl.	N	Bamoth, place in the wilderness	巴末；旷野之地	Bamoth
+trieris	trieris	N	trireme, warship	三列桨战船；战船	trieribus
+Cozbi	indecl.	N	Cozbi, Midianite woman	哥斯比；米甸女子	Cozbi
+Hesronitæ	Hesronitarum	N	Hezronites, descendants of Hezron	希斯伦人；希斯伦后裔	Hesronitarum
 Zareitæ	Zareitarum	N	Zerahites, descendants of Zerah	谢拉人；谢拉后裔	Zareitarum
+Arod	indecl.	N	Arod, son of Gad	亚罗底；迦得之子	Arod
+Galaaditæ	Galaaditarum	N	Gileadites, descendants of Gilead	基列人；基列后裔	Galaaditarum
+Jezer	indecl.	N	Iezer, son of Gilead	伊以谢；基列之子	Jezer
+Helec	indecl.	N	Helek, son of Gilead	希勒；基列之子	Helec
+Noëman	indecl.	N	Naaman, son of Bela	乃缦；比拉之子	Noëman
+Brie	indecl.	N	Beriah, son of Asher	比利亚；亚设之子	Brie
+Rebe	indecl.	N	Reba, Midianite chief	利巴；米甸族长	Rebe
+Jegbaa	indecl.	N	Jogbehah, city in Gad	约比哈；迦得城邑	Jegbaa
+Bethnemra	indecl.	N	Beth-nimrah, city in Gad	伯宁拉；迦得城邑	Bethnemra
+Betharan	indecl.	N	Beth-haran, city in Gad	伯哈兰；迦得城邑	Betharan
+Machmethath	indecl.	N	Michmethath, boundary landmark of Manasseh	密米他；玛拿西边界地名	Machmethath
+Esriel	indecl.	N	Asriel, a descendant of Manasseh	亚斯烈；玛拿西后裔	Esriel
+Taphua	Taphuæ	N	Tappuah, a town on the border of Manasseh	他普亚；玛拿西边界城邑	Taphuæ
+Gabee	indecl.	N	Geba, a town in the territory of Benjamin	迦巴；便雅悯境内城镇	Gabee
+Rogelim	indecl.	N	Rogelim; place in Gilead	罗基琳；基列地名	Rogelim
+Bethmaacha	indecl.	N	Beth-maachah; town in northern Israel	伯玛迦；以色列城镇	Bethmaacha
+Abela	Abelae	N	Abel; town in northern Israel	亚比拉；以色列城镇	Abela
+messio	messionis	N	harvest; reaping	收割；收获	messione
+Gob	indecl.	N	Gob; place of battles with Philistines	歌伯；非利士战场	Gob
+Husati	indecl.	N	Hushathite; inhabitant of Hushah	户沙人	Husati
+Bethlehemites	Bethlehemitae	N	Bethlehemite; inhabitant of Bethlehem	伯利恒人	Bethlehemites
+Harodi	indecl.	N	Harodite; inhabitant of Harod	哈律人	Harodi
+Hira	indecl.	N	Ira; one of David's mighty men	以拉；大卫勇士	Hira
+Maharai	indecl.	N	Maharai; one of David's mighty men	玛哈莱；大卫勇士	Maharai
+Heled	indecl.	N	Heled; one of David's mighty men	希立；大卫勇士	Heled
+Ribai	indecl.	N	Ribai; father of Ithai	利拜；以太之父	Ribai
+Arbathites	Arbathitae	N	Arbathite; inhabitant of Arabah	亚拉巴人	Arbathites
+Eliaba	indecl.	N	Eliaba; one of David's mighty men	以利雅巴；大卫勇士	Eliaba
+Eliphelet	indecl.	N	Eliphelet; one of David's mighty men	以利法列；大卫勇士	Eliphelet
+Selec	indecl.	N	Zelek; Ammonite, one of David's mighty men	洗勒；亚扪人大卫勇士	Selec
 Naharai	indecl.	N	Naharai; Berothite, armor-bearer of Joab	拿哈莱；约押的拿兵器者	Naharai
+Berothites	Berothitae	N	Beerothite; inhabitant of Beeroth	比录人	Berothites
+Jethrites	Jethritae	N	Ithrite; member of a clan of Kiriath-jearim	以帖人	Jethrites
+Adonias	Adoniae	N	Adonijah; son of David	亚多尼雅；大卫之子	Adoniam
+Adoniram	indecl.	N	Adoniram; official over forced labor	亚多尼兰；掌管劳役的官员	Adoniram
+Abda	indecl.	N	Abda; father of Adoniram	押大；亚多尼兰之父	Abda
+Jecmaan	indecl.	N	Jokmeam; town in Ephraim	约缅；以法莲城镇	Jecmaan
+Giblius	Giblii	N	Gebalite; inhabitant of Gebal	迦巴勒人	Giblii
+Ammonitis	Ammonitidis	N	Ammonite woman	亚扪女子	Ammonitidas
+Astarthe	Astarthes	N	Astarte; Phoenician goddess	亚斯他录；西顿女神	Astarthen
+Genubath	indecl.	N	Genubath; son of Hadad	基努拔；哈达之子	Genubath
+Abessalom	indecl.	N	Absalom; son of David	押沙龙；大卫之子	Abessalom
+Ahion	indecl.	N	Ijon; town in northern Israel	以云；以色列城镇	Ahion
+Gineth	indecl.	N	Ginath; father of Tibni	基纳；提比尼之父	Gineth
+Carith	indecl.	N	Cherith; brook east of Jordan	基立；约旦河东溪流	Carith
+Sarephta	indecl.	N	Zarephath; town in Sidon	撒勒法；西顿城镇	Sarephta
+Michæa	indecl.	N	Micaiah; prophet of the Lord	米该雅；耶和华先知	Michæa
+mutatorium	mutatorii	N	change of garments; spare clothing	换洗衣物	mutatoria
 nutritius	nutritii	N	guardian; tutor; foster-father	监护人；养育者	nutritii nutritius
+Semaath	indecl.	N	Shimeath; mother of Jozacar	示米押；约撒甲之母	Semaath
+Joadan	indecl.	N	Joaddan; mother of Amaziah	约耶但；亚玛谢之母	Joadan
+Amathi	indecl.	N	Amittai; father of Jonah	亚米太；约拿之父	Amathi
+Jechelia	indecl.	N	Jecoliah; mother of Azariah	耶可利雅；亚撒利雅之母	Jechelia
+Jerusa	indecl.	N	Jerusha; mother of Jotham	耶路沙；约坦之母	Jerusa
+Ailam	indecl.	N	Elath; port on Red Sea	以拉他；红海港口	Ailam
+Tharaca	indecl.	N	Tirhakah; king of Ethiopia	特哈加；埃塞俄比亚王	Tharaca
+Nesroch	indecl.	N	Nisroch; Assyrian god	尼斯洛；亚述神	Nesroch
+Asarhaddon	indecl.	N	Esarhaddon; king of Assyria	以撒哈顿；亚述王	Asarhaddon
+lapicidina	lapicidinae	N	quarry; stone-pit	采石场	lapicidinis
+prophetis	prophetidis	N	prophetess	女先知	prophetidem
+nonusdecimus	nonadecima, nonumdecimum	NUM	nineteenth	第十九	nonusdecimus
+tyro	tyronis	N	recruit, young soldier	新兵；年轻士兵	tyrones
+Thanehumeth	indecl.	N	Tanhumeth, father of Seraiah	单户篾；西莱雅之父	Thanehumeth
+Maachathi	indecl.	N	Maachathite, inhabitant of Maacah	玛迦人；玛迦居民	Maachathi
+Evilmerodach	indecl.	N	Evil-merodach, king of Babylon	以未米罗达；巴比伦王	Evilmerodach
+Adoram	indecl.	N	Hadoram, son of Joktan	哈多兰；约坍之子	Adoram
+Sephi	indecl.	N	Shephi, son of Shobal	示非；朔巴之子	Sephi
+Manahath	indecl.	N	Manahath, a descendant of Seir	玛拿辖；西珥后裔	Manahath
+Jethran	indecl.	N	Ithran, a descendant of Seir	益兰；西珥后裔	Jethran
+Achar	indecl.	N	Achar, the troubler of Israel	亚干；使以色列遭灾者	Achar
+Simmaa	indecl.	N	Shimea, son of Jesse	示米亚；耶西之子	Simmaa
+Ismahelites	Ismahelitae	N	Ishmaelite, descendant of Ishmael	以实玛利人；以实玛利后裔	Ismahelites
+Achia	indecl.	N	Ahijah, a descendant of Jerahmeel	亚希雅；耶拉篾后裔	Achia
+Jada	indecl.	N	Jada, son of Onam	雅大；阿南之子	Jada
+Abisur	indecl.	N	Abishur, son of Shammai	亚比书；沙买之子	Abisur
+Saled	indecl.	N	Saled, son of Nadab	西列；拿答之子	Saled
+Apphaim	indecl.	N	Appaim, son of Nadab	亚遍；拿答之子	Apphaim
+Ethei	indecl.	N	Ether, son of Jada	益帖；雅大之子	Ethei
+Ophlal	indecl.	N	Ephlal, descendant of Jerahmeel	以弗拉；耶拉篾后裔	Ophlal
+Sisamoi	indecl.	N	Sisamoi, descendant of Jerahmeel	西西买；耶拉篾后裔	Sisamoi
+Gezez	indecl.	N	Gezez, son of Caleb	基薛；迦勒之子	Gezez
+Saaph	indecl.	N	Shaaph, son of Jahdai	沙亚弗；雅代之子	Saaph
+Netophathi	indecl.	N	Netophathite, inhabitant of Netophah	尼陀法人；尼陀法居民	Netophathi
+Elipheleth	indecl.	N	Eliphelet, son of David	以利法列；大卫之子	Elipheleth
+Oduia	indecl.	N	Hodaviah, son of Elioenai	何达威雅；以利约乃之子	Oduia
+Halaa	indecl.	N	Helah, wife of Ashhur	希拉；亚施户之妻	Halaa
+Esthon	indecl.	N	Eshton, son of Mehir	伊施屯；米黑之子	Esthon
+Maonathi	indecl.	N	Maonathi, son of Othniel	玛俄拿提；俄陀聂之子	Maonathi
+Hir	indecl.	N	Iru, son of Caleb	以路；迦勒之子	Hir
+Naham	indecl.	N	Naam, son of Caleb	拿安；迦勒之子	Naham
+Mered	indecl.	N	Mered, son of Ezra	米列；以斯拉之子	Mered
+Semri	indecl.	N	Shimri, ancestor of Ziza	申利；细撒先祖	Semri
+Beelmeon	indecl.	N	Baal-meon, a place in Moab	巴力免；摩押地名	Beelmeon
+Agareus	Agarei	N	Hagrite, member of an Arabian people	夏甲人	Agareos
+Ezriel	indecl.	N	Azriel, a chief of Manasseh	亚斯列；玛拿西族长	Ezriel
+Zamma	indecl.	N	Zimmah, son of Jahath	薪玛；雅哈之子	Zamma
+Johel	indecl.	N	Johel, father of Heman	约珥；希幔之父	Johel
+Maloch	indecl.	N	Malluch, ancestor of Ethan	玛鹿；以探先祖	Maloch
+Almath	indecl.	N	Almath, a city of Benjamin	亚勒默；便雅悯城邑	Almath
+Jecmaam	indecl.	N	Jokmeam, a city of Ephraim	约缅；以法莲城邑	Jecmaam
+Balan	indecl.	N	Bilhan, son of Jediael	比勒罕；耶叠之子	Balan
+Zethan	indecl.	N	Zethan, son of Bilhan	细坦；比勒罕之子	Zethan
+Hotham	indecl.	N	Hotham, son of Heber	何坦；希别之子	Hotham
+Helem	indecl.	N	Helem, brother of Heber	希连；希别之兄弟	Helem
+Supha	indecl.	N	Supha, son of Helem	书巴；希连之子	Supha
+Jacim	indecl.	N	Jacim, a Benjaminite	雅金；便雅悯人	Jacim
+Esbaal	indecl.	N	Eshbaal, son of Saul	伊施巴力；扫罗之子	Esbaal
+Phithon	indecl.	N	Pithon, son of Micah	毗敦；米迦之子	Phithon
+Melech	indecl.	N	Melech, son of Micah	米勒；米迦之子	Melech
+Tharaa	indecl.	N	Tarea, son of Micah	他利亚；米迦之子	Tharaa
+Joada	indecl.	N	Joada, son of Ahaz	约亚大；亚哈斯之子	Joada
+Alamath	indecl.	N	Alemeth, son of Jehoaddah	亚拉篾；约亚大之子	Alamath
+Banaa	indecl.	N	Banaa, son of Mosa	巴拿；摩撒之子	Banaa
+Bocru	indecl.	N	Bocheru, son of Azel	波基路；亚悉之子	Bocru
+Saria	indecl.	N	Saria, son of Asel	沙利雅；亚悉之子	Saria
+Jedaia	indecl.	N	Jedaia, a priest	耶大雅；祭司	Jedaia
+Adaias	Adaiae	N	Adaiah, son of Jeroham, a priest	亚大雅；耶罗罕之子；祭司	Adaias Adaiæ
+Corita	Coritae	N	Korahite, descendant of Korah	可拉族人；可拉后裔	Coritæ
+Jesbaam	indecl.	N	Jashobeam, one of David's mighty warriors	雅朔班；大卫的勇士	Jesbaam
+Hachamoni	indecl.	N	Hachmoni, father of Jashobeam	哈革摩尼；雅朔班之父	Hachamoni
+Asahel	indecl.	N	Asahel, brother of Joab	亚撒黑；约押之弟	Asahel
+Thecuites	Thecuitae	N	Tekoite, inhabitant of Tekoa	提哥亚人；提哥亚居民	Thecuites
+Anathothites	Anathothitae	N	Anathothite, inhabitant of Anathoth	亚拿突人；亚拿突居民	Anathothites
+Ararites	Araritae	N	Hararite, inhabitant of Harar	哈拉人；哈拉居民	Ararites
 Sachar	indecl.	N	Sachar, father of Ahiam	沙甲；亚希暗之父	Sachar
 Jethræus	Jethræi	N	Ithrite	以帖人	Jethræus
+Ozia	indecl.	N	Uzziah, an Astarothite warrior	乌西亚；亚斯他录人	Ozia
 Jedihel	indecl.	N	Jediael, son of Shimri	耶叠；沙米之子	Jedihel
+Samri	indecl.	N	Shimri, father of Jediael	沙米；耶叠之父	Samri
+Samaias	Samaiae	N	Shemaiah, a Gibeonite warrior	示玛雅；基遍人	Samaias
+Gabaonites	Gabaonitae	N	Gibeonite, inhabitant of Gibeon	基遍人；基遍居民	Gabaonites
+Obdias	Obdiae	N	Obadiah, second among the Gadites who joined David	俄巴底亚；投奔大卫的迦得勇士中排行第二	Obdias
+palatha	palathae	N	cake of dried fruit	干果饼	palathas
+Baalpharasim	indecl.	N	Baal-perazim, place where David defeated the Philistines	巴力毗拉心；地名	Baalpharasim
+Mathathias	Mathathiae	N	Mattithiah, a Levite musician	玛他提雅；利未乐师	Mathathiam
+Eliphalu	indecl.	N	Eliphelehu, a Levite musician	以利非列户；利未乐师	Eliphalu
+Ozaziu	indecl.	N	Azaziah, a Levite musician	亚萨细雅；利未乐师	Ozaziu
+Sebenias	Sebeniae	N	Shebaniah, a priest	示巴尼；祭司	Sebenias
+Hemath	indecl.	N	Hamath, a region in Syria	哈马；叙利亚地区	Hemath
+Sophach	indecl.	N	Shophach, commander of Hadadezer's army	朔法；亚兰军长	Sophach
+Leheth	indecl.	N	Lahath, son of Shimei	拉哈；示每之子	Leheth
+Jaus	indecl.	N	Jeush, son of Shimei	耶乌施；示每之子	Jaus
+Subuel	indecl.	N	Shubael, son of Gershom	书巴业；革舜之子	Subuel
+Rohobia	indecl.	N	Rehabiah, son of Eliezer	利哈比雅；以利以谢之子	Rohobia
 Jeriau	indecl.	N	Jeriah, son of Hebron	耶利雅；希伯伦之子	Jeriau
+Salemoth	indecl.	N	Shelomoth, son of Izhar	示罗密；以斯哈之子	Salemoth
+Oziau	indecl.	N	Jaaziah, father of Beno	雅西雅；比挪之父	Oziau
+Bocciau	indecl.	N	Bukkiah, son of Heman	布基雅；希幔之子	Bocciau
+Eliatha	indecl.	N	Eliathah, son of Heman	以利雅他；希幔之子	Eliatha
+Geddelthi	indecl.	N	Giddalti, son of Heman	基大利提；希幔之子	Geddelthi
+Romemthiezer	indecl.	N	Romamti-ezer, son of Heman	罗幔提以谢；希幔之子	Romemthiezer
+Mellothi	indecl.	N	Mallothi, son of Heman	玛罗提；希幔之子	Mellothi
+Othir	indecl.	N	Hothir, son of Heman	何提；希幔之子	Othir
+Mahazioth	indecl.	N	Mahazioth, son of Heman	玛哈秀；希幔之子	Mahazioth
 sextusdecimus	sextadecima, sextumdecimum	NUM	sixteenth	第十六	Sextadecima
+octavusdecimus	octavadecima, octavumdecimum	NUM	eighteenth	第十八	Octavadecima
+Meselemias	Meselemiae	N	Meshelemiah, a Korahite gatekeeper	米施利米雅；可拉族守门者	Meselemiæ
+Gersonni	indecl.	N	Gershonite, descendant of Gershon	革顺族人；革顺后裔	Gersonni
+Jehieli	indecl.	N	Jehieli, a Gershonite Levite	耶希伊利；革顺族利未人	Jehieli
+Isaarita	Isaaritae	N	Izharite, descendant of Izhar	以斯哈族人；以斯哈后裔	Isaaritis
+Hebronita	Hebronitae	N	Hebronite, descendant of Hebron	希伯伦族人；希伯伦后裔	Hebronitis
+Holdai	indecl.	N	Heldai, a Netophathite warrior	黑玳；尼陀法人	Holdai
+Gothoniel	indecl.	N	Othniel, ancestor of Heldai	俄陀聂；黑玳之祖	Gothoniel
+Saphatias	Saphatiae	N	Shephatiah, prince of Simeon	示法提雅；西缅首领	Saphatias
+Abdias	Abdiae	N	Obadiah, father of Ishmaiah	俄巴底亚；伊施玛雅之父	Abdiæ
+Meronathites	Meronathitae	N	Meronothite, inhabitant of Meronoth	米仑人；米仑居民	Meronathites
+quæro	quærere, quæsivi, quæsitum	V	seek; search for	寻找；寻求	quæsieritis
+impius	impia, impium	ADJ	impious; wicked	不敬的；邪恶的	impiissima
 Josabeth	indecl.	N	Jehoshabeath, daughter of King Jehoram	约示巴；约兰王之女	Josabeth
+Benennom	indecl.	N	Ben-hinnom, valley near Jerusalem	欣嫩子谷；地名	Benennom
+Mosollamoth	indecl.	N	Meshillemoth, father of Berechiah	米实利末；比利家之父	Mosollamoth
+Eliakim	indecl.	N	Eliakim, brother of Jehoahaz	以利亚敬；约哈斯之兄	Eliakim
+Netupha	indecl.	N	Netophah, a town of Judah	尼陀法；犹大城镇	Netupha
+Cephira	indecl.	N	Chephirah, a town of Benjamin	基非拉；便雅悯城镇	Cephira
+Senaa	indecl.	N	Senaah, a place in Benjamin	西拿；便雅悯地名	Senaa
+Sobai	indecl.	N	Sobai, ancestor of temple gatekeepers	梭拜；守门人之祖	Sobai
+Hasupha	indecl.	N	Hasupha, ancestor of temple servants	哈苏巴；殿役之祖	Hasupha
+Ceros	indecl.	N	Keros, ancestor of temple servants	基绿；殿役之祖	Ceros
+Siaa	indecl.	N	Siaa, ancestor of temple servants	西亚；殿役之祖	Siaa
+Phadon	indecl.	N	Padon, ancestor of temple servants	巴顿；殿役之祖	Phadon
+Lebana	indecl.	N	Lebana, ancestor of temple servants	利巴拿；殿役之祖	Lebana
+Hagaba	indecl.	N	Hagaba, ancestor of temple servants	哈迦巴；殿役之祖	Hagaba
+Gaher	indecl.	N	Gahar, ancestor of temple servants	迦哈；殿役之祖	Gaher
+Raaia	indecl.	N	Reaiah, ancestor of temple servants	利亚雅；殿役之祖	Raaia
+Munim	indecl.	N	Meunim, a group of temple servants	米乌宁族；殿役	Munim
+Bacbuc	indecl.	N	Bakbuk, ancestor of temple servants	巴卜；殿役之祖	Bacbuc
+Hacupha	indecl.	N	Hakupha, ancestor of temple servants	哈古巴；殿役之祖	Hacupha
+Harhur	indecl.	N	Harhur, ancestor of temple servants	哈忽；殿役之祖	Harhur
+Mahida	indecl.	N	Mahida, ancestor of temple servants	米希大；殿役之祖	Mahida
+Harsa	indecl.	N	Harsha, ancestor of temple servants	哈沙；殿役之祖	Harsa
+Bercos	indecl.	N	Barkos, ancestor of temple servants	巴柯；殿役之祖	Bercos
+Nasia	indecl.	N	Neziah, ancestor of temple servants	尼细亚；殿役之祖	Nasia
+Hatipha	indecl.	N	Hatipha, ancestor of temple servants	哈提法；殿役之祖	Hatipha
+Sophereth	indecl.	N	Sophereth, ancestor of Solomon's servants	琐斐列；所罗门仆人之祖	Sophereth
+Geddel	indecl.	N	Giddel, ancestor of Solomon's servants	吉德；所罗门仆人之祖	Geddel
+Hatil	indecl.	N	Hatil, ancestor of Solomon's servants	哈提；所罗门仆人之祖	Hatil
+Phochereth	indecl.	N	Pokereth, ancestor of Solomon's servants	波黑列；所罗门仆人之祖	Phochereth
+Thelharsa	indecl.	N	Tel-harsha, a place in Babylonia	提拉撒；巴比伦地名	Thelharsa
+Ælamita	Ælamitae	N	Elamite, inhabitant of Elam	以拦人；以拦居民	Ælamitæ
+Zebedia	indecl.	N	Zebadiah, a returning exile	西巴第雅；归回者	Zebedia
 Obedia	indecl.	N	Obadiah, a returning exile	俄巴底亚；归回者	Obedia
+Eddo	indecl.	N	Iddo, a chief in Casiphia	易多；迦西斐雅首领	Eddo
+Chasphia	Chasphiae	N	Casiphia, a place in Babylonia	迦西斐雅；巴比伦地名	Chasphiæ
+Nathinæi	Nathinæorum	N	temple servants, Nethinim	殿役；尼提宁	Nathinæos
+Sarabias	Sarabiae	N	Sherebiah, a Levite	示利比；利未人	Sarabiam
+Edna	indecl.	N	Edna, a returning exile	以得拿；归回者	Edna
+Herem	indecl.	N	Harim, ancestor of a priestly family	哈琳；祭司家族之祖	Herem
+Mathatha	indecl.	N	Mattathah, a returning exile	玛他他；归回者	Mathatha
+Marimuth	indecl.	N	Meremoth, a priest	米利末；祭司	Marimuth
+Amaria	indecl.	N	Amariah, a priest	亚玛利雅；祭司	Amaria
+Mesezebel	indecl.	N	Meshezabel, ancestor of Meshullam	米示萨别；米书兰之祖	Mesezebel
+Thecuenus	Thecueni	N	Tekoite, inhabitant of Tekoa	提哥亚人；提哥亚居民	Thecueni
+Alohes	indecl.	N	Hallohesh, father of Shallum	哈罗黑；沙龙之父	Alohes
+Hanun	indecl.	N	Hanun, rebuilder of the Valley Gate	哈嫩；修谷门者	Hanun
+Cholhoza	indecl.	N	Col-hozeh, father of Shallum	各荷西；沙仑之父	Cholhoza
+Semaias	Semaiae	N	Shemaiah, son of Delaiah	示玛雅；第来雅之子	Semaiæ
+Begoai	indecl.	N	Bigvai, a returning exile	比革瓦伊；归回者	Begoai
+Phahathmoab	indecl.	N	Pahath-moab, ancestor of a returning family	巴哈摩押；归回家族之祖	Phahathmoab
+Hareph	indecl.	N	Hariph, ancestor of a returning family	哈律；归回家族之祖	Hareph
+Harem	indecl.	N	Harim, ancestor of a returning family	哈琳；归回家族之祖	Harem
 Sabaim	indecl.	N	Sabaim, father of a returning exile	萨拜；归回者之父	Sabaim
+Celita	indecl.	N	Kelita, a Levite	基利他；利未人	Celita
+Phalaia	indecl.	N	Pelaiah, a Levite	毗莱雅；利未人	Phalaia
+Sabania	indecl.	N	Shebaniah, a Levite	示巴尼；利未人	Sabania
+Sebenia	indecl.	N	Shebaniah, a Levite	示巴尼；利未人	Sebenia
+Isaia	Isaiae	N	Isaiah, ancestor of a Benjamite	耶筛亚；便雅悯人之祖	Isaia
+Joarib	indecl.	N	Joiarib, a priest	约雅立；祭司	Joarib
+Amoc	indecl.	N	Amok, a priest	亚木；祭司	Amoc
+Jeddoa	Jeddoae	N	Jaddua, a high priest	押杜亚；大祭司	Jeddoa
+Idaia	Idaiae	N	Jedaiah, a priest	耶大雅；祭司	Idaiæ
+fundibularius	-i	N	slinger	投石手	fundibularii
+Harbona	-ae	N	Harbona, eunuch of Ahasuerus	哈波拿；亚哈随鲁王的太监	Harbona
+Bagatha	Bagathae	N	Bagatha, eunuch of Ahasuerus	比革他；亚哈随鲁王的太监	Bagatha
+Bagathan	indecl.	N	Bigthan, eunuch of Ahasuerus	辟探；亚哈随鲁王的太监	Bagathan
+Thares	indecl.	N	Teresh, eunuch of Ahasuerus	提列；亚哈随鲁王的太监	Thares
+Agagita	-ae	N	Agagite, descendant of Agag	亚甲人；亚甲族	Agagitæ
+squallens	squallens, squallens	ADJ	filthy, squalid	肮脏的；凄惨的	squallentes
+Barachel	indecl.	N	Barachel, father of Elihu	巴拉迦；以利户之父	Barachel
+Buzites	Buzitae	N	Buzite, of the family of Buz	布西人；布西族	Buzites
+hæredito	hæreditare, hæreditavi, hæreditatus	V	to inherit	继承；承受	hæreditabis
+Ezrahita	Ezrahitae	N	Ezrahite	以斯拉人	Ezrahitæ
+effloreo	efflorere, efflorui	V	to blossom forth	开花；绽放	efflorebit
+perstillans	perstillans, perstillans	ADJ	leaking, dripping	渗漏的；滴水的	perstillantia
+murenula	-ae	N	small necklace, chain	小项链；金链	Murenulas
+perlinio	perlinire, perlinivi, perlinitus	V	to smear over	涂抹；涂饰	perliniens
+redditio	-onis	N	giving back, return	回报；归还	redditio
+Laisa	Laisae	N	Laishah, town in Benjamin	莱煞；便雅悯城镇	Laisa
+Philisthæa	-ae	N	Philistia, land of the Philistines	非利士；非利士地	Philisthæa
+medullatus	medullata, medullatum	ADJ	full of marrow, rich	肥美的；多髓的	medullatorum
+eradicatio	-onis	N	uprooting, destruction	根除；毁灭	eradicationem
+hæres	-edis	N	heir	继承人；后嗣	hæredibus
+somniator	-oris	N	dreamer	做梦者；梦想家	somniatores
+Dalaias	-ae	N	Delaiah, son of Shemaiah	第莱雅；示玛雅之子	Dalaias
+Gamarias	-ae	N	Gemariah, son of Shaphan	基玛利雅；沙番之子	Gamarias
+Elisama	-ae	N	Elishama, scribe	以利沙玛；书记	Elisamæ
+Jerias	-ae	N	Irijah, son of Shelemiah	伊利雅；示利米雅之子	Jerias
 Osaias	-ae	N	Hoshaiah, father of Jezaniah	何沙雅；耶撒尼亚之父	Osaiæ
+Lydius	-i	N	Lydian	吕底亚人	Lydii
+Cethæa	-ae	N	Hittite woman	赫人女子；赫族	Cethæa
+Palæstinus	Palæstina, Palæstinum	ADJ	Philistine	非利士人的	Palæstinarum
+Oolla	-ae	N	Oholah, symbolic name for Samaria	阿荷拉；撒玛利亚的代称	Oollam
+Aradius	-i	N	Aradian, inhabitant of Arvad	亚发人；亚瓦底人	Aradii
 Syene	-es	N	Syene, city of Egypt	色弗尼；埃及城市	Syenes
+Auran	indecl.	N	Hauran, a region east of the Jordan	豪兰；约旦河东地区	Auran
+Malasar	indecl.	N	steward appointed over Daniel and his companions	委办；但以理和同伴的监管人	Malasar
+Ananias	Ananiae	N	Hananiah, companion of Daniel	哈拿尼雅；但以理的同伴	Ananiam
+quæso	quæsere	V	to beg, beseech	恳求；祈求	quæsumus
+superlaudabilis	superlaudabilis, superlaudabile	ADJ	praiseworthy above all	极可赞美的；超乎赞美的	superlaudabilis
+Thecel	indecl.	N	Thekel, a word written on the wall	提客勒；墙上文字	Thecel
+Ulai	indecl.	N	Ulai, a river at Susa	乌莱河；书珊的河流	Ulai
+Maozim	indecl.	N	god of fortresses	保障的神	Maozim
+Jamnia	Jamniae	N	Jamnia, a town in Palestine	雅尼亚；巴勒斯坦城镇	Jamniæ
+Josephus	Josephi	N	Joseph, son of Zacharias	约瑟；撒迦利亚之子	Josephum Josephus
+Galaaditis	Galaaditidis	N	Gileaditis, the region of Gilead	基列地；基列地区	Galaaditide Galaaditidis
 Mageth	indecl.	N	Mageth, a fortified town	玛革特；坚固城	Mageth
+Bethzacharam	indecl.	N	Bethzacharam, a place near Jerusalem	伯撒迦利亚；耶路撒冷附近地点	Bethzacharam
+Bethsura	Bethsurae	N	Bethsura, a fortress in Judea	伯夙；犹大要塞	Bethsura
+Assidæi	-orum	N	Hasideans, pious Jews	哈西德人；虔诚犹太人	Assidæi
+Jambri	indecl.	N	Jambri, a family of Madaba	扬布里；马达巴家族	Jambri
+Madaba	Madabae	N	Medeba, a town in Moab	米底巴；摩押城镇	Madaba
+Bethbessen	indecl.	N	Bethbessen, a place in the desert	伯贝森；旷野地点	Bethbessen
+Lasthenes	Lasthenis	N	Lasthenes, a royal official under Demetrius	拉斯提尼；底米丢王的官员	Lastheni
+Genesar	indecl.	N	Genesar, the lake of Galilee	革尼撒勒；加利利湖	Genesar
+Spartiata	Spartiatae	N	Spartan, inhabitant of Sparta	斯巴达人；斯巴达居民	Spartiatas
+Numenius	Numenii	N	Numenius, son of Antiochus	努米尼乌斯；安提阿古之子	Numenium Numenius
 Ptolemenses	-ium	N	Ptolemaeans, people of Ptolemais	托勒密人；托勒密居民	Ptolemenses
+Gazara	Gazarorum	N	Gazara, a town in Judea	基色；犹大城镇	Gazaris
+Gnidus	Gnidi	N	Cnidus, a city of Caria	革尼土；卡里亚城市	Gnidum
+Athenobius	-i	N	Athenobius, a friend of the king	雅典诺比乌斯；国王之友	Athenobius
+Cendebæus	Cendebæi	N	Cendebaeus, a Syrian commander	肯德贝乌斯；叙利亚将领	Cendebæum
+Abobus	Abobi	N	Abobus, father of Ptolemy	阿波布斯；托勒密之父	Abobi
+agredior	agredi, agressus sum	V	to approach, attack, undertake	走近；进攻；着手	agressus
+Ammanitem	-itis	N	Ammanitis, the region of Ammon	亚扪地；亚扪地区	Ammanitem
+Sostratus	-i	N	Sostratus, commander of the citadel	索斯特拉图斯；卫城指挥官	Sostratus
+Andronicus	Andronici	N	Andronicus, a companion of the king	安德洛尼库斯；国王随从	Andronico
+Dositheus	-i	N	Dositheus, a Jewish commander	多西修斯；犹太将领	Dositheus
+Sosipater	Sosipatri	N	Sosipater, a Jewish commander	索西帕特；犹太将领	Sosipater
+Carnion	-i	N	Carnion, a fortress	迦尼翁；要塞	Carnion
+Josophat	indecl.	N	Jehoshaphat, king of Judah	约沙法；犹大王	Josophat
+Azor	indecl.	N	Azor, ancestor of Jesus	亚所；耶稣先祖	Azor
+Achim	indecl.	N	Achim, ancestor of Jesus	亚金；耶稣先祖	Achim
+Eliud	indecl.	N	Eliud, ancestor of Jesus	以律；耶稣先祖	Eliud
+Nephthalim	indecl.	N	Naphtali, a tribe and region	拿弗他利；以色列支派	Nephthalim
+Decapolis	Decapolis	N	Decapolis, a region of ten cities	低加波利；十城地区	Decapoli
+Bartholomæus	-i	N	Bartholomew, an apostle	巴多罗买；使徒	Bartholomæus
+Gomorrhæi	Gomorrhæorum	N	Gomorrahites, inhabitants of Gomorrah	蛾摩拉人；蛾摩拉居民	Gomorrhæorum
+Corozain	indecl.	N	Chorazin, a town in Galilee	哥拉汛；加利利城镇	Corozain
+Herodias	Herodiadis	N	Herodias, wife of Herod	希罗底；希律之妻	Herodiadem Herodiadis
+Bethphage	indecl.	N	Bethphage, a village near Jerusalem	伯法其；耶路撒冷附近村庄	Bethphage
+superscriptio	-onis	N	inscription, superscription	铭文；题字	superscriptio
+Gethsemani	indecl.	N	Gethsemane, a garden near Jerusalem	客西马尼；耶路撒冷附近园子	Gethsemani
+Barabbas	Barabbae	N	Barabbas, prisoner released at Passover	巴拉巴；获释囚犯	Barabbas
+reaedifico	reaedificare, reaedificavi, reaedificatus	V	rebuild	重建；再建	reædificas
+Bartholomaeus	Bartholomaei	N	Bartholomew, apostle	巴多罗买；使徒	Bartholomæum
+Jairus	Jairi	N	Jairus, ruler of the synagogue	睚鲁；会堂主管	Jairus
+Salome	Salomes	N	Salome, woman at the crucifixion	撒罗米；十字架旁的妇女	Salome
+Theophilus	Theophili	N	Theophilus, addressee of Luke's Gospel	提阿非罗；路加福音受书人	Theophile
+Zachaeus	Zachaei	N	Zacchaeus, chief tax collector	撒该；税吏长	Zachæus
 Tiberias	Tiberiadis	N	Tiberias, city on the Sea of Galilee	提比哩亚；加利利城市	Tiberiadis
+natatoria	natatoriae	N	pool, bathing place	水池；沐浴池	natatoria
+tumetipse	tuimetipsius	PRON	you yourself	你自己	temetipso
+Barsabas	Barsabae	N	Barsabbas, surname of Joseph Justus	巴撒巴；约瑟的别号	Barsabas
+Mathias	Mathiae	N	Matthias, apostle chosen in place of Judas	马提亚；使徒	Mathiam
+Lydda	Lyddae	N	Lydda, town in Palestine	吕大；巴勒斯坦城镇	Lyddæ
+Tabitha	Tabithae	N	Tabitha, disciple also called Dorcas	大比大；女门徒	Tabitha
 Agabus	Agabi	N	Agabus, prophet	亚迦布；先知	Agabus
 Perge	Perges	N	Perge, city of Pamphylia	别加；旁非利亚城市	Pergen
+Iconium	Iconii	N	Iconium, city of Lycaonia	以哥念；吕高尼城市	Iconii Iconio
+Mysia	Mysiae	N	Mysia, region of Asia Minor	每西亚；小亚细亚地区	Mysiam
+Aristarchus	Aristarchi	N	Aristarchus, companion of Paul	亚里达古；保罗同伴	Aristarcho
+Trophimus	Trophimi	N	Trophimus, companion of Paul	特罗非摩；保罗同伴	Trophimum
+obeditio	obeditionis	N	obedience	顺从；服从	obeditionem
+Erastus	Erasti	N	Erastus, city treasurer	以拉都；城市司库	Erastus
+Achaicus	Achaici	N	Achaicus, Christian of Corinth	亚该古；哥林多信徒	Achaici
+Onesimus	Onesimi	N	Onesimus, runaway slave	阿尼西母；逃奴	Onesimo
+Epaphras	Epaphrae	N	Epaphras, companion of Paul	以巴弗；保罗同伴	Epaphras
+Laodicenses	Laodicensium	N	Laodiceans, people of Laodicea	老底嘉人；老底嘉居民	Laodicensium
+Onesiphorus	Onesiphori	N	Onesiphorus, Christian of Ephesus	阿尼色弗；以弗所信徒	Onesiphori
+Tychicus	Tychici	N	Tychicus, companion of Paul	推基古；保罗同伴	Tychicum
+superscribo	superscribere, superscripsi, superscriptus	V	write above, inscribe	写在上面；铭刻	superscribam
+Philadelphia	Philadelphiae	N	Philadelphia, city of Asia Minor	非拉铁非；小亚细亚城市	Philadelphiæ
+Nicolaitae	Nicolaitarum	N	Nicolaitans, sect at Pergamum	尼哥拉党人；别迦摩异端	Nicolaitarum

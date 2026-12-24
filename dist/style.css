@@ -179,8 +179,6 @@ kbd { font: 13px var(--sans); color: var(--muted); border: 1px solid var(--line)
 .panel .plain, .panel .primary { min-height: 42px; padding: 0 16px; margin: 6px 6px 6px 0; font-size: 15px; }
 .translation { margin: 10px 0; font-size: 17px; }
 .tip { background: var(--paper); border-radius: 10px; padding: 10px 14px; margin-bottom: 14px; font-size: 15px; }
-.gloss-list > div { display: grid; grid-template-columns: 110px 1fr; gap: 10px; border-top: 1px solid var(--line); padding: 6px 0; font-size: 14px; }
-.gloss-list dt { font: 17px/1.4 var(--serif); overflow-wrap: anywhere; }
 .pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 26px; }
 .pager a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; text-decoration: none; font-weight: 600; }
 
@@ -254,3 +252,21 @@ kbd { font: 13px var(--sans); color: var(--muted); border: 1px solid var(--line)
 #voice progress { width: 100%; accent-color: var(--green); }
 #voice .row { display: flex; gap: 10px; margin-top: 16px; }
 #voice .row[hidden] { display: none; }
+/* Sentence study */
+.tap { cursor: pointer; border-radius: 4px; }
+.tap:hover { background: var(--sage); }
+.csubj { --role: #2f6f8f; } .cverb { --role: #a03d32; } .cobj, .cdat { --role: #a8691c; } .ccomp { --role: #6d5aa0; } .cadv, .cabs { --role: #4d7a4f; }
+.crel, .csub { --role: #8a4a78; } .cinf, .cpart { --role: #33777a; }
+.chunk { text-decoration: underline 2px var(--role, #66736a); text-underline-offset: 5px; }
+.panel h4 { margin: 18px 0 6px; }
+.build { padding: 0; margin: 0; list-style: none; }
+.build li { display: grid; grid-template-columns: 5.5em 1fr; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.build .role { color: var(--role, #66736a); font-size: 13px; line-height: 1.7; }
+.build b { font: 17px/1.4 var(--serif); }
+.build .part { display: block; font-size: 15px; }
+#attempt { width: 100%; margin: 14px 0 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--white); font-size: 16px; resize: vertical; }
+.panel .row { display: flex; flex-wrap: wrap; gap: 10px; }
+.mine { color: var(--muted); font-size: 15px; }
+.source, .tapnote { color: var(--muted); font-size: 13px; margin-top: 12px; }
+.looked { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 8px; }
+[data-lang="en"] small.zh { display: none; }

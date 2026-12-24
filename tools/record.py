@@ -13,7 +13,7 @@ at = lambda name: os.path.join(folder, name)
 vocab = json.load(open(at("kconfig.json")))["vocab"]
 styles = np.load(at("voices-v1.0.bin"))["if_sara"]
 options = ort.SessionOptions()
-options.intra_op_num_threads = 1
+options.intra_op_num_threads = max(1, os.cpu_count() // workers)
 voice = ort.InferenceSession(at("kokoro-v1.0.onnx"), options)
 
 def trim(a, before=0.05, after=0.12, floor=0.012):

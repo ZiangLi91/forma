@@ -69,6 +69,7 @@ export const NOUNS = [
 NOUNS.push({
   ...noun("res", "rēs", "r", "5", "f", "事物", "thing"),
   genitive: "reī",
+  endings: NOUN_ENDINGS["5"].map((r) => r.replaceAll("ēī", "eī").split(" ")),
   forms: { sg: ["rēs", "rem", "reī", "reī", "rē"], pl: ["rēs", "rēs", "rērum", "rēbus", "rēbus"] },
 });
 

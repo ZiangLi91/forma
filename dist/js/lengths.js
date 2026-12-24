@@ -9,7 +9,7 @@ export function setLengths(text) {
     if (at > 0) table.set(line.slice(0, at), line.slice(at + 1).split("/")[0]);
   }
 }
-const ENCLITIC = /^(.{2,})(que|ne|ue)$/;
+const ENCLITIC = /^(.{2,}?)(que|ne|ue)$/;
 function marksFor(form) {
   if (table.has(form)) return table.get(form);
   const m = form.match(ENCLITIC);

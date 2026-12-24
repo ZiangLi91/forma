@@ -4,13 +4,13 @@
 
 *A free, open-source site for learning Latin: practice, reading and a dictionary, in Chinese, English or both. [English below](#english).*
 
-- **练习**　1,700 多道题：名词变格、动词时态与语气、主动与被动、代词、从句引导词。提交后立即看到讲解和完整变化表。
-- **阅读**　20 篇标长音的精读选段，每句有中英译文和语法说明；另有 43 部公版原著，约 179 万词，包括恺撒、西塞罗、维吉尔、笛卡尔、牛顿《原理》全本和拉丁文圣经全本。
-- **逐字、逐句**　点一个词，看原形、变化、释义、古典与教会发音、词源和衍生词；切换到逐句，先自己想，再看译文。
+- **练习**　1,760 多道题：名词变格、动词时态与语气、主动与被动、代词、从句引导词。提交后立即看到讲解和完整变化表。
+- **阅读**　20 篇标长音的精读选段，每句都有整句译文、句子结构和语法说明；另有 43 部公版原著，约 179 万词，包括恺撒、西塞罗、维吉尔、笛卡尔、牛顿《原理》全本和拉丁文圣经全本。
+- **逐字、逐句**　点一个词，看原形、变化、释义、古典与教会发音、词源和衍生词；切换到逐句，听整句、自己先想、看句子怎么搭起来，再对照整句译文。圣经全本配有和合本与 Douay-Rheims 译文；其他原著的机器翻译正在逐部补上，页面会注明。
 - **词典**　输入任何变化后的词形、词的开头、英文或中文意思。数据来自 Whitaker's Words 和 Lewis & Short，另有约 1.8 万词的词源来自英文维基词典。
 - **复习**　错题连续独立答对两次才移出；收藏的生词按间隔复习。
 
-朗读使用设备自带的语音，优先拉丁语，其次意大利语。
+朗读不依赖设备自带的语音：常用词和精读句子是预先录好的，其余词句由浏览器里的语音引擎（Kokoro，首次使用时下载约 105 MB）按音标合成。
 
 ## 本地运行
 
@@ -37,7 +37,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 ## English
 
-Forma has more than 1,700 questions on noun cases, verb tenses and moods, active and passive, pronouns and clause words; 20 guided passages with translations; 43 works in the public domain, among them the complete Clementine Vulgate and Newton’s Principia; and a dictionary that understands inflected forms. Tap a word for its meaning, forms, pronunciation, origin and English derivatives. Everything runs in the browser and your records stay there.
+Forma has more than 1,760 questions on noun cases, verb tenses and moods, active and passive, pronouns and clause words; 20 guided passages with translations and sentence structure; 43 works in the public domain, among them the complete Clementine Vulgate and Newton’s Principia; and a dictionary that understands inflected forms. Tap a word for its meaning, forms, pronunciation, origin and English derivatives. Everything runs in the browser and your records stay there.
 
 Serve `dist/` with any static server. Run `npm test` with Node.js 22 or later.
 

@@ -72,3 +72,5 @@ export async function etymology(lemma, pos) {
 
 export const openLibrary = once(() => load("library.json"));
 export const openText = (file) => load(`texts/${file}.json`);
+/** Translations of a text: { sentence id: [zh, en, groups, note] }. Not every text has them yet. */
+export const openTranslations = (file) => load(`tr/${file}.json`).catch(() => ({}));

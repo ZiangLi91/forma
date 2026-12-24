@@ -210,8 +210,16 @@ export function createAnalyzer(data) {
     return [];
   }
 
+  // Common forms whose likeliest headword the scores alone get wrong.
+  const PREFER = Object.fromEntries(`caelum,caeli,caelo:caelum N;suus,suum,suam,suos,suas,suo,sua,suorum,suarum,suis:suus ADJ;statum,statu,status:status N
+motus,motum,motu,motibus:motus N;leges,legem,legi,lege:lex N;genere,genus,generis,genera:genus N;patientia,patientiam,patientiae:patientia N
+audacia,audaciam,audaciae:audacia N;prudentia,prudentiam,prudentiae:prudentia N;potentia,potentiam,potentiae:potentia N;cultu,cultus,cultum:cultus N
+haustus:haustus N;sitis,siti,sitim:sitis N;passus:patior V;eam,eo,ea,eos,eas:is PRON;uero:vero ADV;certe:certe ADV;plane:plane ADV;subito:subito ADV
+foris:foris ADV;quintus,quinte,quintum:Quintus N;iactura,iacturam:jactura N;odi:odi V;quis:quis PRON;audi:audio V;amor,amori:amor N;dolor,doloris:dolor N`
+    .split(/[;\n]/).flatMap((row) => { const [forms, target] = row.split(":"); return forms.split(",").map((f) => [f, target]); }));
   /** Small nudges towards the reading a teacher would mention first. */
   function bias({ e, inf }, w) {
+    if (PREFER[w] === `${e.lemma} ${e.pos}`) return -20;
     if (e.pos === "PACK") return w === "quoque" ? 12 : 0;
     if (w === "est" && e.lemma !== "sum") return 12;
     if (inf?.pos === "VPAR") return 2;

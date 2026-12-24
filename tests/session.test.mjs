@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { addAttempt, statistics } from "../dist/core.js";
+import { addAttempt, statistics } from "../dist/js/exercises.js";
 import {
   emptyPracticeSession,
   restorePracticeSession,
@@ -8,7 +8,7 @@ import {
   togglePracticeSession,
   recordPracticeAttempt,
   practiceSessionEvents,
-} from "../dist/session.js";
+} from "../dist/js/session.js";
 const start = "2026-11-23T15:59:00.000Z";
 const attempt = (id, answer = "puellam", assisted = false, at = start) => ({
   id,

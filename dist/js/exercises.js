@@ -277,7 +277,7 @@ export function statistics(events) {
   const group = (ids) => Object.fromEntries(ids.map((id) => [id, bucket()]));
   const result = {
     ...bucket(), streak: 0, bestStreak: 0, byTopic: group(TOPICS.map((t) => t.id)),
-    byCase: group(CASES.map((c) => c.id)), byDecl: group([1, 2, 3, 4, 5]),
+    byCase: group(CASES.map((c) => c.id)), byNumber: group(NUMBERS.map((n) => n.id)), byDecl: group([1, 2, 3, 4, 5]),
   };
   for (const e of events) {
     const q = QUESTION_MAP.get(e.qid);
@@ -291,6 +291,7 @@ export function statistics(events) {
     if (q.topic === "noun") {
       apply(result.byDecl[q.scope.slice(1)]);
       for (const c of new Set(q.targets.map((p) => p.split("-")[0]))) apply(result.byCase[c]);
+      for (const n of new Set(q.targets.map((p) => p.split("-")[1]))) apply(result.byNumber[n]);
     }
     result.streak = e.correct && !e.assisted ? result.streak + 1 : 0;
     result.bestStreak = Math.max(result.bestStreak, result.streak);

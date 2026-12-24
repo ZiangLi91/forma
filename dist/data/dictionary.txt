@@ -314,15 +314,15 @@ acanthus	acanthi	N	2	1	M	T	C	acanth,acanth	bear's-foot, (black) hellbore (plant)
 acanthos	acanthi	N	2	6	M	T	C	acanth,acanth	bear's-foot, (black) hellbore (plant); gum arabic tree/wood	
 acanthion	acanthii	N	2	8	N	T	N	acanthi,acanthi	species of cotton plant or thistle; cotton thistle	
 acanthius	acanthia, acanthium	ADJ	1	1		POS	F	acanthi,acanthi	made from some species of cotton plant	
-	gen. 	ADJ	2	6		POS	N	acanthic,acanthic	from pine-thistle; [only ~e mastiche => gum/mastich from pine-thistle/helxine]	
-	gen. 	ADJ	2	8		POS	N	acanthic,acanthic	from pine-thistle; [only ~e mastiche => gum/mastich from pine-thistle/helxine]	
+acanthicos		ADJ	2	6		POS	N	acanthic,acanthic	from pine-thistle; [only ~e mastiche => gum/mastich from pine-thistle/helxine]	
+acanthicon		ADJ	2	8		POS	N	acanthic,acanthic	from pine-thistle; [only ~e mastiche => gum/mastich from pine-thistle/helxine]	
 acanthillis	acanthillidis	N	3	1	F	T	F	acanthillis,acanthillid	wild asparagus	
 acanthinus	acanthina, acanthinum	ADJ	1	1		POS	D	acanthin,acanthin	of/resembling bear's-foot/hellbore plant; (gum) arabic; of/made of cotton	
 acanthis	acanthidis	N	3	1	F	T	C	acanthis,acanthid	small song-bird (thistle/gold finch L+S); groundsel (plant Senecio vulgaris)	
 acanthyllis	acanthyllidis	N	3	1	F	T	N	acanthyllis,acanthyllid	small song-bird	
 acapnus	acapna, acapnum	ADJ	1	1		POS	E	acapn,acapn	obtained without smoke (honey); burning without smoke (wood); smokeless	
-	gen. 	ADJ	2	6		POS	E	acapn,acapn	obtained without smoke (honey); burning without smoke (wood); smokeless	
-	gen. 	ADJ	2	8		POS	F	acapn,acapn	obtained without smoke (honey); burning without smoke (wood); smokeless	
+acapnos		ADJ	2	6		POS	E	acapn,acapn	obtained without smoke (honey); burning without smoke (wood); smokeless	
+acapnon		ADJ	2	8		POS	F	acapn,acapn	obtained without smoke (honey); burning without smoke (wood); smokeless	
 acarus	acari	N	2	1	M	T	E	acar,acar	mite	
 acarna	acarnae	N	1	1	F	T	F	acarn,acarn	edible sea fish	
 acarne	acarnes	N	1	6	F	T	F	acarn,acarn	edible sea fish	acarnē
@@ -336,8 +336,8 @@ acatium	acatii	N	2	2	N	T	E	acati,acati	kind of light Greek sailing boat; large s
 acation	acatii	N	2	8	N	T	E	acati,acati	kind of light Greek sailing boat; large sail	
 acaunumarga	acaunumargae	N	1	1	F	T	N	acaunumarg,acaunumarg	red marl (clayey limestone); (fertilizer used by Celts in Gaul/Britain)	
 acaustus	acausta, acaustum	ADJ	1	1		POS	N	acaust,acaust	incombustible	
-	gen. 	ADJ	2	6		POS	N	acaust,acaust	incombustible	
-	gen. 	ADJ	2	8		POS	F	acaust,acaust	incombustible	
+acaustos		ADJ	2	6		POS	N	acaust,acaust	incombustible	
+acauston		ADJ	2	8		POS	F	acaust,acaust	incombustible	
 acceo	accere	V	2	1		TRANS	E	acc,acc	send for, summon (forth), fetch; invite; (w/mortum) commit suicide	acceō
 accano	accanere	V	3	1		X	F	accan,accan	sing to/with	accanō
 accantus	accantus	N	4	1	M	T	F	accant,accant	accent, intonation, accentuation, intensity, tone; signal, blast	
@@ -479,8 +479,8 @@ acedior	acediari, acediatus sum	V	1	1		DEP	F	acedi,acedi,-,acediat	be morose/pee
 acediosus	acediosa, acediosum	ADJ	1	1		POS	F	acedios,acedios	wearied; listless	
 acentetus	acenteta, acentetum	ADJ	1	1		POS	E	acentet,acentet	flawless; without points or spots; (used in connection with crystals/gems L+S)	
 acephalus	acephala, acephalum	ADJ	1	1		POS	F	acephal,acephal	lacking the first syllable; beginning w/short syllable; lacking head/leader	
-	gen. 	ADJ	2	6		POS	F	acephal,acephal	lacking the first syllable	
-	gen. 	ADJ	2	8		POS	F	acephal,acephal	lacking the first syllable	
+acephalos		ADJ	2	6		POS	F	acephal,acephal	lacking the first syllable	
+acephalon		ADJ	2	8		POS	F	acephal,acephal	lacking the first syllable	
 acer	aceris	N	3	2	N	T	C	acer,acer	maple tree; wood of the maple tree; maple	ācer
 acerus	acera, acerum	ADJ	1	1		POS	F	acer,acer	without wax; [mel ~ => honey flowing spontaneously from the comb]	
 acer	acris, acre	ADJ	3	3		X	A	acer,acr,acri,acerri	sharp, bitter, pointed, piercing, shrill; sagacious, keen; severe, vigorous	ācer
@@ -518,8 +518,8 @@ achanum	achani	N	2	2	N	T	F	achan,achan	mute, stupid; disease of animals
 achantum	achanti	N	2	2	N	T	F	achant,achant	kind of frankincense	
 acharis	achare	ADJ	3	2		POS	E	achar,achar	unpleasant, disagreeable; ungrateful	
 acharistum	acharisti	N	2	2	N	T	E	acharist,acharist	eye salve	
-	gen. 	ADJ	2	6		POS	E	acharist,acharist	unpleasant, disagreeable; ungrateful	
-	gen. 	ADJ	2	8		POS	E	acharist,acharist	unpleasant, disagreeable; ungrateful	
+acharistos		ADJ	2	6		POS	E	acharist,acharist	unpleasant, disagreeable; ungrateful	
+achariston		ADJ	2	8		POS	E	acharist,acharist	unpleasant, disagreeable; ungrateful	
 achariter		ADV	0	0		POS	E	achariter	unpleasantly, disagreeably	
 acharna	acharnae	N	1	1	F	T	E	acharn,acharn	edible sea fish	
 acharne	acharnes	N	1	6	F	T	E	acharn,acharn	edible sea fish	acharnē
@@ -583,8 +583,8 @@ acoron	acori	N	2	8	N	T	D	acor,acor	sweet/yellow flag/iris or its root; butchers'
 acor	acoris	N	3	1	M	T	C	acor,acor	bitter or tart flavor; sourness; tart/sour substance	
 acorion	acorii	N	2	8	N	T	D	acori,acori	sweet/yellow flag/iris or its root; butchers's broom/reed/rush or its root	
 acorna	acornae	N	1	1	F	T	N	acorn,acorn	kind of thistle	
-	gen. 	ADJ	2	6		POS	F	acosm,acosm	unadorned, careless	
-	gen. 	ADJ	2	8		POS	F	acosm,acosm	unadorned, careless	
+acosmos		ADJ	2	6		POS	F	acosm,acosm	unadorned, careless	
+acosmon		ADJ	2	8		POS	F	acosm,acosm	unadorned, careless	
 acquiesco	acquiescere, acquiei, acquietus	V	3	1		INTRANS	B	acquiesc,acquiesc,acquie,acquiet	lie with (w/cum), rest/relax; repose (death); acquiesce/assent/submit; subside	acquiescō
 acquiesco	acquiescere, acquievi, acquietus	V	3	1		INTRANS	B	acquiesc,acquiesc,acquiev,acquiet	lie with (w/cum), rest/relax; repose (death); acquiesce/assent/submit; subside	acquiescō
 acquiro	acquirere, acquisivi, acquisitus	V	3	1		TRANS	B	acquir,acquir,acquisiv,acquisit	acquire (goods/money/adherents), obtain, gain, get; add to stock; accrue	acquīrō
@@ -616,8 +616,8 @@ acrochordon	acrochordonos	N	3	7	F	T	F	acrochordon,acrochordon	type of wart
 acrocolefium	acrocolefii	N	2	2	N	T	F	acrocolefi,acrocolefi	upper part of the foot of a swine	
 acrocorium	acrocorii	N	2	2	N	T	N	acrocori,acrocori	kind of onion	
 acrolithus	acrolitha, acrolithum	ADJ	1	1		POS	E	acrolith,acrolith	having extremities of marble (statues - the rest in wood L+S)	
-	gen. 	ADJ	2	6		POS	E	acrolith,acrolith	having extremities of marble (statues - the rest in wood L+S)	
-	gen. 	ADJ	2	8		POS	F	acrolith,acrolith	having extremities of marble (statues - the rest in wood L+S)	
+acrolithos		ADJ	2	6		POS	E	acrolith,acrolith	having extremities of marble (statues - the rest in wood L+S)	
+acrolithon		ADJ	2	8		POS	F	acrolith,acrolith	having extremities of marble (statues - the rest in wood L+S)	
 acron	acronis	N	3	1	M	T	F	acron,acron	extremity; member of the body; stem of a plant	Ācron
 acropodium	acropodii	N	2	2	N	T	F	acropodi,acropodi	base/pedestal of a statue	
 acror	acroris	N	3	1	M	T	E	acror,acror	pungency, bitterness; keenness, energy, vigor; harshness, cruelty, fierceness	ācror
@@ -1000,8 +1000,8 @@ adhospito	adhospitare, adhospitavi, adhospitatus	V	1	1		TRANS	E	adhospit,adhospi
 adhuc		ADV	0	0		POS	A	adhuc	thus far, till now, to this point; hitherto; yet, as yet; still; besides	
 adhucine		ADV	0	0		POS	F	adhucine	still? yet? (interog.) (adhuc ne)	adhūcine
 adiantum	adianti	N	2	2	N	T	N	adiant,adiant	maidenhair (Capillus Veneris), type of fern; (also called callitrichos/on L+S)	
-	gen. 	ADJ	2	6		POS	F	adiaphor,adiaphor	indifferent; (-os, -os, -on, Greek)	
-	gen. 	ADJ	2	8		POS	F	adiaphor,adisphor	indifferent; (-os, -os, -on, Greek)	
+adiaphoros		ADJ	2	6		POS	F	adiaphor,adiaphor	indifferent; (-os, -os, -on, Greek)	
+adiaphoron		ADJ	2	8		POS	F	adiaphor,adisphor	indifferent; (-os, -os, -on, Greek)	
 adibilis	adibile	ADJ	3	2		POS	E	adibil,adibil	accessible	
 adicio	adicere, adjeci, adjectus	V	3	1		TRANS	A	adici,adic,adjec,adject	add, increase, raise; add to (DAT/ad+ACC); suggest; hurl (weapon); throw to/at	adiciō
 adigo	adigere, adegi, adactus	V	3	1		TRANS	A	adig,adig,adeg,adact	drive in/to (cattle), force, impel; cast, hurl; consign (curse); bind (oath)	adigō
@@ -1795,8 +1795,8 @@ advorsum		PREP	0	0		ACC	A	advorsum	facing, opposite, against, towards; contrary 
 advorsus		ADV	0	0		POS	D	advorsus	opposite, against, in opposite direction; in opposition; (w/ire go to meet)	
 advorsus		PREP	0	0		ACC	A	advorsus	facing, opposite, against, towards; contrary to; face to face, in presence of	
 advorto	advortere, advorti, advorsus	V	3	1		X	D	advort,advort,advort,advors	turn/face to/towards; direct/draw one's attention to; steer/pilot (ship)	advortō
-	gen. 	ADJ	2	6		POS	N	adynam,adynam	weakened, diluted (like wine)	
-	gen. 	ADJ	2	8		POS	E	adynam,adynam	weakened, diluted (like wine)	
+adynamos		ADJ	2	6		POS	N	adynam,adynam	weakened, diluted (like wine)	
+adynamon		ADJ	2	8		POS	E	adynam,adynam	weakened, diluted (like wine)	
 adytum	adyti	N	2	2	N	W	C	adyt,adyt	innermost part of a temple, sanctuary, shrine; innermost recesses/chamber	
 adzelor	adzelari, adzelatus sum	V	1	1		DEP	F	adzel,adzel,-,adzelat	be zealous against one; be angry with	adzēlor
 aecum	aeci	N	2	2	N	T	B	aec,aec	level ground; equal footing/terms; what is right/fair/equitable, equity	
@@ -2010,7 +2010,7 @@ aero	aeronis	N	3	1	M	T	E	aero,aeron	kind of basket made with plaited reeds; hamp
 aerodromus	aerodromi	N	2	1	M	T	E	aerodrom,aerodrom	airfield	
 aerodynamicus	aerodynamica, aerodynamicum	ADJ	1	1		POS	E	aerodynamic,aerodynamic	aerodynamic	
 aeroides	aeroidae	N	1	7	M	T	N	aeroid,aeroid	sky-blue; the color of air; (may only be ADJ)	
-	gen. 	ADJ	2	3		POS	N	aeroid,aeroid	cloudy; sky-blue (L+S); [beryllus aeroides => sapphire]	
+aeroides		ADJ	2	3		POS	N	aeroid,aeroid	cloudy; sky-blue (L+S); [beryllus aeroides => sapphire]	
 aerolithus	aerolithi	N	2	1	M	T	E	aerolith,aerolith	aerolithe	
 aeromantia	aeromantiae	N	1	1	F	T	F	aeromanti,aeromanti	aeromancy, divination from the state of the air	
 aeronauticus	aeronautici	N	2	1	M	T	E	aeronautic,aeronautic	aircrew	
@@ -2264,9 +2264,9 @@ aggressivitas	aggressivitatis	N	3	1	F	T	E	aggressivitas,aggressivitat	aggressive
 aggressor	aggressoris	N	3	1	M	P	E	aggressor,aggressor	attacker, assailant	
 aggressura	aggressurae	N	1	1	F	T	E	aggressur,aggressur	attack, assault	aggressūra
 agguberno	aggubernare, aggubernavi, aggubernatus	V	1	1		X	E	aggubern,aggubern,aggubernav,aggubernat	steer (one's course)	aggubernō
-	gen. agiae	ADJ	2	2		POS	F	agi,agi	holy (Greek)	
-	gen. 	ADJ	2	7		POS	F	agi,agi	holy (Greek)	
-	gen. 	ADJ	2	8		POS	F	agi,agi	holy (Greek)	
+agia		ADJ	2	2		POS	F	agi,agi	holy (Greek)	
+agie		ADJ	2	7		POS	F	agi,agi	holy (Greek)	
+agion		ADJ	2	8		POS	F	agi,agi	holy (Greek)	
 agiaspis	agiaspidis	N	3	1	M	P	F	agiaspis,agiaspid	soldiers with glittering/bright (brazen?) shields	
 agilis	agile	ADJ	3	2		X	B	agil,agil,agili,agilissi	agile, nimble, quick, swift; alert (mind), active; energetic, busy; rousing	
 agilitas	agilitatis	N	3	1	F	T	C	agilitas,agilitat	activity, quickness (mind/body), nimbleness, ease of movement	agilitās
@@ -2485,8 +2485,8 @@ alebre	alebris	N	3	4	N	T	F	alebre,alebr	nourishing food (pl.)
 alec	alecis	N	3	2	N	T	F	alec,alec	herrings; a fish sauce; pickle	ālec
 alectoria	alectoriae	N	1	1	F	T	N	alectori,alectori	precious stone, said to be found in gizzards of cocks	
 alectorius	alectoria, alectorium	ADJ	1	1		POS	N	alectori,alectori	of/pertaining to a cock; [alectoros lophos => cock's comb., yellow rattle]	
-	gen. 	ADJ	2	6		POS	N	alectori,alectori	of/pertaining to a cock/fowl; [alectoros lophos => cock's comb, yellow rattle]	
-	gen. 	ADJ	2	8		POS	N	alectori,alectori	of/pertaining to a cock/fowl; [alectoros lophos => cock's comb, yellow rattle]	
+alectorios		ADJ	2	6		POS	N	alectori,alectori	of/pertaining to a cock/fowl; [alectoros lophos => cock's comb, yellow rattle]	
+alectorion		ADJ	2	8		POS	N	alectori,alectori	of/pertaining to a cock/fowl; [alectoros lophos => cock's comb, yellow rattle]	
 alecula	aleculae	N	1	1	F	T	E	alecul,alecul	fish sauce	ālēcula
 alembicum	alembici	N	2	2	N	T	E	alembic,alembic	still	
 aleo	aleonis	N	3	1	M	P	E	aleo,aleon	gambler	āleō
@@ -3139,8 +3139,8 @@ ampeloeuce	ampeloeuces	N	1	6	F	T	N	ampeloeuc,ampeloeuc	bryony (white vine) (Bryo
 ampeloprason	ampeloprasi	N	2	8	N	T	N	ampelopras,ampelopras	species of wild leek, vine-leek? field-garlic?	
 ampendix	ampendicis	N	3	1	M	T	F	ampendix,ampendic	appendix, supplement, annex; appendage, adjunct; hanger on; barberry bush/fruit	
 amperium	amperii	N	2	2	N	T	E	amperi,amperi	ampere	
-	gen. 	ADJ	2	6		POS	N	amphemerin,amphemerin	recurring every day, daily, quotidian, pertaining to everyday	
-	gen. 	ADJ	2	8		POS	E	amphemerin,amphemerin	recurring every day, daily, quotidian, pertaining to everyday	
+amphemerinos		ADJ	2	6		POS	N	amphemerin,amphemerin	recurring every day, daily, quotidian, pertaining to everyday	
+amphemerinon		ADJ	2	8		POS	E	amphemerin,amphemerin	recurring every day, daily, quotidian, pertaining to everyday	
 amphibalus	amphibali	N	2	1	M	T	E	amphibal,amphibal	chasuble; (sleeveless mantle worn over alb and stole by priest at Mass)	
 amphibius	amphibia, amphibium	ADJ	1	1		POS	F	amphibi,amphibi	amphibious	
 amphibolus	amphibola, amphibolum	ADJ	1	1		POS	F	amphibol,amphibol	amphibious	
@@ -3209,8 +3209,8 @@ amuletum	amuleti	N	2	2	N	T	N	amulet,amulet	amulet/charm (to avert evil); act whi
 amurca	amurcae	N	1	1	F	T	C	amurc,amurc	watery fluid contained in the olive in addition to oil (vs. solid residue)	
 amurcarius	amurcaria, amurcarium	ADJ	1	1		POS	F	amurcari,amurcari	designed for holding amurca (watery fluid from olive)	amurcārius
 amurga	amurgae	N	1	1	F	T	C	amurg,amurg	watery fluid contained in the olive in addition to oil (vs. solid residue)	
-	gen. 	ADJ	2	6		POS	F	amus,amus	ignorant of music	
-	gen. 	ADJ	2	8		POS	F	amus,amus	ignorant of music	
+amusos		ADJ	2	6		POS	F	amus,amus	ignorant of music	
+amuson		ADJ	2	8		POS	F	amus,amus	ignorant of music	
 amusia	amusiae	N	1	1	F	T	F	amusi,amusi	boorishness, lack of refinement; ignorance of music (L+S)	
 amusium	amusii	N	2	2	N	T	E	amusi,amusi	leveled slab for testing flat surface; horizontal wheel to show wind direction	
 amussium	amussii	N	2	2	N	T	E	amussi,amussi	leveled slab for testing flat surface; horizontal wheel to show wind direction	
@@ -3294,8 +3294,8 @@ anaphora	anaphorae	N	1	1	F	T	N	anaphor,anaphor	rising/ascension of star measured
 anaphoricus	anaphorica, anaphoricum	ADJ	1	1		POS	F	anaphoric,anaphoric	adjusted according to the rising/ascension of the stars	
 anaphysema	anaphysematos	N	3	7	N	T	F	anaphysema,anaphysemat	upward blast	
 anapleroticus	anaplerotica, anapleroticum	ADJ	1	1		POS	F	anaplerotic,anaplerotic	suitable for filling up	
-	gen. 	ADJ	2	6		POS	E	anarch,anarch	without beginning; without a leader	
-	gen. 	ADJ	2	8		POS	E	anarch,anarch	without beginning; without a leader	
+anarchos		ADJ	2	6		POS	E	anarch,anarch	without beginning; without a leader	
+anarchon		ADJ	2	8		POS	E	anarch,anarch	without beginning; without a leader	
 anarchia	anarchiae	N	1	1	F	T	E	anarchi,anarchi	anarchy; lawlessness; lack of a leader/commander	
 anarchista	anarchistae	N	1	1	M	P	E	anarchist,anarchist	anarchist	
 anarrinon	anarrini	N	2	8	N	T	N	anarrin,anarrin	snapdragon, antirrhinum	
@@ -3359,8 +3359,8 @@ ancula	anculae	N	1	1	F	P	F	ancul,ancul	maid servant
 anculus	anculi	N	2	1	M	P	F	ancul,ancul	man servant	
 anculo	anculare, anculavi, anculatus	V	1	1		TRANS	E	ancul,ancul,anculav,anculat	serve (wine); bring as a servant; have the care of (L+S)	anculō
 ancyla	ancylae	N	1	1	F	T	F	ancyl,ancyl	joint stiffened by an injury	
-	gen. 	ADJ	2	6		POS	F	ancyloblephar,ancyloblephar	having eyelid adhering to eye	
-	gen. 	ADJ	2	8		POS	F	ancyloblephar,ancyloblephar	having eyelid adhering to eye	
+ancyloblepharos		ADJ	2	6		POS	F	ancyloblephar,ancyloblephar	having eyelid adhering to eye	
+ancyloblepharon		ADJ	2	8		POS	F	ancyloblephar,ancyloblephar	having eyelid adhering to eye	
 andabata	andabatae	N	1	1	M	P	E	andabat,andabat	gladiator who fought blindfolded	andābata
 andena	andenae	N	1	1	F	T	E	anden,anden	firedog	
 andrachle	andrachles	N	1	6	F	T	E	andrachl,andrachl	tree resembling the arbutus (strawberry tree/shrub) (Arbustus enedo)	
@@ -3572,14 +3572,14 @@ annutrio	annutrire	V	3	4		TRANS	N	annutri,annutr	train (on)	annūtriō
 anodynum	anodyni	N	2	2	N	T	E	anodyn,anodyn	painkiller, anodyne, that which soothes	
 anodynon	anodyni	N	2	8	N	T	E	anodyn,anodyn	painkiller, anodyne, that which soothes	
 anodynus	anodyna, anodynum	ADJ	1	1		POS	E	anodyn,anodyn	that allays pain, anodyne	
-	gen. anodynae	ADJ	2	2		POS	E	anodyn,anodyn	that allays pain, anodyne	
-	gen. 	ADJ	2	7		POS	E	anodyn,anodyn	that allays pain, anodyne	
-	gen. 	ADJ	2	8		POS	E	anodyn,anodyn	that allays pain, anodyne	
+anodyna		ADJ	2	2		POS	E	anodyn,anodyn	that allays pain, anodyne	
+anodyne		ADJ	2	7		POS	E	anodyn,anodyn	that allays pain, anodyne	
+anodynon		ADJ	2	8		POS	E	anodyn,anodyn	that allays pain, anodyne	
 anomalus	anomala, anomalum	ADJ	1	1		POS	F	anomal,anomal	irregular, anomalous, deviating from the general rule	
 anomalia	anomaliae	N	1	1	F	T	E	anomali,anomali	irregularity, anomaly; (gram.)	
 anonis	anonidis	N	3	1	F	T	N	anonis,anonid	rest-hollow plant (Ononis antiquorum)	anōnis
-	gen. 	ADJ	2	6		POS	E	anonomast,anonomast	designation of one of the aeons (unnamed)	
-	gen. 	ADJ	2	8		POS	E	anonomast,anonomast	designation of one of the aeons (unnamed)	
+anonomastos		ADJ	2	6		POS	E	anonomast,anonomast	designation of one of the aeons (unnamed)	
+anonomaston		ADJ	2	8		POS	E	anonomast,anonomast	designation of one of the aeons (unnamed)	
 anonymos	anonymi	N	2	6	F	T	N	anonym,anonym	Scythian plant	
 anonymus	anonyma, anonymum	ADJ	1	1		POS	E	anonym,anonym	anonymous, name unknown; without a name	
 anonymia	anonymiae	N	1	1	F	T	E	anonymi,anonymi	anonymity	
@@ -3701,8 +3701,8 @@ anthericos	antherici	N	2	6	M	T	N	antheric,antheric	flowering stem of the asphode
 anthias	anthiae	N	1	8	M	T	N	anthi,anthi	sea fish (difficult to catch L+S)	
 anthinus	anthina, anthinum	ADJ	1	1		POS	N	anthin,anthin	made from flowers, flower-	
 anthologicon	anthologici	N	2	8	N	T	N	anthologic,anthologic	writings (pl.) on flowers; anthology; collected thoughts/proverbs/poems (L+S)	
-	gen. 	ADJ	2	6		POS	N	anthophor,anthophor	flowering	
-	gen. 	ADJ	2	8		POS	F	anthophor,anthophor	flowering	
+anthophoros		ADJ	2	6		POS	N	anthophor,anthophor	flowering	
+anthophoron		ADJ	2	8		POS	F	anthophor,anthophor	flowering	
 anthracia	anthraciae	N	1	8	F	T	F	anthraci,anthraci	kind of carbuncle, the coal-carbuncle; (garnet?)	
 anthracinum	anthracini	N	2	2	N	T	F	anthracin,anthracin	coal-black garments (pl.)	
 anthracinus	anthracina, anthracinum	ADJ	1	1		POS	F	anthracin,anthracin	coal-black	
@@ -3917,7 +3917,7 @@ aphorisma	aphorismae	N	1	1	F	T	F	aphorism,aphorism	aphorism; pithy sentence
 aphorismus	aphorismi	N	2	1	M	T	F	aphorism,aphorism	aphorism	
 aphractus	aphracti	N	2	1	F	T	E	aphract,aphract	undecked boat; open ship	
 aphractum	aphracti	N	2	2	N	T	E	aphract,aphract	undecked boat; open ship	
-	gen. 	ADJ	2	3		POS	N	aphrod,aphrod	foaming, like foam; [~ mecon => wild poppy]	
+aphrodes		ADJ	2	3		POS	N	aphrod,aphrod	foaming, like foam; [~ mecon => wild poppy]	
 aphrodisa	aphrodisae	N	1	8	F	T	F	aphrodis,aphrodis	sweet flag/iris?; calamus?	
 aphrodisiaca	aphrodisiacae	N	1	1	F	T	N	aphrodisiac,aphrodisiac	unknown precious stone (reddish-white L+S)	
 aphrodisiace	aphrodisiaces	N	1	6	F	T	N	aphrodisiac,aphrodisiac	unknown precious stone (reddish-white L+S)	
@@ -3948,7 +3948,7 @@ apina	apinae	N	1	1	F	T	F	apin,apin	trifles (pl.), nonsense
 apirocalus	apirocali	N	2	1	M	P	F	apirocal,apirocal	one lacking in taste	
 apis	apis	N	3	3	F	T	C	apis,ap	bee; swarm regarded as a portent; Apis, sacred bull worshiped in Egypt	Āpis
 apiscor	apisci, aptus sum	V	3	1		DEP	C	apisc,apisc,-,apt	reach, obtain, win (lawsuit); grasp; catch (person); attack (infection); pursue	
-	gen. 	ADJ	2	3		POS	F	aplan,aplan	standing firm, not moving about	
+aplanes		ADJ	2	3		POS	F	aplan,aplan	standing firm, not moving about	
 aplestia	aplestiae	N	1	1	F	T	E	aplesti,aplesti	surfeit, excess; excessive amount/supply/indulgence/consumption/gluttony	
 apluda	apludae	N	1	1	F	T	D	aplud,aplud	chaff; bran (L+S); kind of drink?	aplūda
 aplustrum	aplustri	N	2	2	N	T	C	aplustr,aplustr	ornamented stern-post of a ship; (also plural for a single) ship (pl.)	
@@ -4273,8 +4273,8 @@ apud		PREP	0	0		ACC	A	apud	at, by, near, among; at the house of; before, in the 
 apulsus	apulsi	N	2	1	M	P	F	apuls,apuls	one drawn/pushed/driven aside/away (from)	
 apus	apodis	N	3	1	F	T	N	apus,apod	bird (the swift?); kind of swallow (said to have no feet), black martin (L+S)	
 aput		PREP	0	0		ACC	A	aput	at, by, near, among; at the house of; before, in presence/writings/view/eyes of	
-	gen. 	ADJ	2	6		POS	E	apyr,apyr	that has not been treated with fire; unsmelted (gold); native (sulfur)	
-	gen. 	ADJ	2	8		POS	E	apyr,apyr	that has not been treated with fire; unsmelted (gold); native (sulfur)	
+apyros		ADJ	2	6		POS	E	apyr,apyr	that has not been treated with fire; unsmelted (gold); native (sulfur)	
+apyron		ADJ	2	8		POS	E	apyr,apyr	that has not been treated with fire; unsmelted (gold); native (sulfur)	
 apyrenum	apyreni	N	2	2	N	T	D	apyren,apyren	pomegranate (kind with soft kernels)	
 apyrenus	apyrena, apyrenum	ADJ	1	1		POS	D	apyren,apyren	lacking a hard kernel (of fruit); with soft kernel/seeds	
 apyretus	apyreta, apyretum	ADJ	1	1		POS	E	apyret,apyret	without fever	apȳretus
@@ -4359,10 +4359,10 @@ aracos	araci	N	2	6	M	T	N	arac,arac	kind of leguminous plant
 arachidna	arachidnae	N	1	1	F	T	N	arachidn,arachidn	leguminous plant (kind), (ground peas, Lathyrus amphicarpus?); checking vetch	
 arachidne	arachidnes	N	1	6	F	T	N	arachidn,arachidn	leguminous plant (kind), (ground peas, Lathyrus amphicarpus?); checking vetch	
 arachis	arachidis	N	3	1	F	T	E	arachis,arachid	peanut	
-	gen. 	ADJ	2	3		POS	F	arachnoid,arachnoid	web-like; [tunica arachnoides => retina of the eye]	
+arachnoides		ADJ	2	3		POS	F	arachnoid,arachnoid	web-like; [tunica arachnoides => retina of the eye]	
 aracia	araciae	N	1	1	F	T	N	araci,araci	kind of white fig tree; island in the Persian Gulf now called Karek	
-	gen. 	ADJ	2	6		POS	F	aracostyl,aracostyl	with columns widely spaced (archit.)	
-	gen. 	ADJ	2	8		POS	F	aracostyl,aracostyl	with columns widely spaced (archit.)	
+aracostylos		ADJ	2	6		POS	F	aracostyl,aracostyl	with columns widely spaced (archit.)	
+aracostylon		ADJ	2	8		POS	F	aracostyl,aracostyl	with columns widely spaced (archit.)	
 arale	aralis	N	3	4	N	T	I	arale,aral	structure/base/foundation on which an altar could be set up	
 arancium	arancii	N	2	2	N	T	E	aranci,aranci	orange (fruit)	
 aranciata	aranciatae	N	1	1	F	T	E	aranciat,aranciat	orange drink	
@@ -4537,9 +4537,9 @@ arcte		ADV	0	0		X	B	arcte,arctius,arctissime	closely/tightly (bound/filled/holdi
 arction	arctii	N	2	8	N	T	N	arcti,arcti	plant; (also called arcturus)	
 arcticus	arctica, arcticum	ADJ	1	1		POS	E	arctic,arctic	arctic, northern; pertaining to the constellation of the Bear/Dipper (L+S)	
 arcticus	arctica, arcticum	ADJ	1	1		POS	F	arctic,arctic	initial, that constitutes the beginning (of a syllable, etc.)	
-	gen. 	ADJ	2	1		POS	F	arctic,arctic	initial, that constitutes/placed at the beginning (of syllable/sentence/etc.)	
-	gen. 	ADJ	2	7		POS	F	arctic,arctic	initial, that constitutes/placed at the beginning (of syllable/sentence/etc.)	
-	gen. 	ADJ	2	8		POS	F	arctic,arctic	initial, that constitutes/placed at the beginning (of syllable/sentence/etc.)	
+arctice		ADJ	2	1		POS	F	arctic,arctic	initial, that constitutes/placed at the beginning (of syllable/sentence/etc.)	
+arctice		ADJ	2	7		POS	F	arctic,arctic	initial, that constitutes/placed at the beginning (of syllable/sentence/etc.)	
+arcticon		ADJ	2	8		POS	F	arctic,arctic	initial, that constitutes/placed at the beginning (of syllable/sentence/etc.)	
 Arctous	Arctoa, Arctoum	ADJ	1	1		POS	C	Arcto,Arcto	northern, arctic, of the far north; occurring in/connected with the far north	
 arctous	arctoa, arctoum	ADJ	1	1		POS	F	arcto,arcto	pertaining to the Big/Little Dipper/Bear; northern	
 arctophyllum	arctophylli	N	2	2	N	T	F	arctophyll,arctophyll	chervil	
@@ -4803,8 +4803,8 @@ arrha	arrhae	N	1	1	F	T	E	arrh,arrh	deposit, down payment, earnest money; pledge;
 arrhabo	arrhabonis	N	3	1	F	T	E	arrhabo,arrhabon	deposit, down payment, earnest money; pledge; (of love); wedding gift (Ecc)	arrhabō
 arrhalis	arrhale	ADJ	3	2		POS	F	arrhal,arrhal	of a pledge/security	arrhālis
 arrhenicum	arrhenici	N	2	2	N	T	N	arrhenic,arrhenic	yellow arsenic, orpiment (arsenic trisulphide)	
-	gen. 	ADJ	2	6		POS	N	arrhenogon,arrhenogon	of species of plant (crataegis) that when taken promotes male children	
-	gen. 	ADJ	2	8		POS	F	arrhenogon,arrhenogon	of a species of plant (crataegis) that when taken promotes male children	
+arrhenogonos		ADJ	2	6		POS	N	arrhenogon,arrhenogon	of species of plant (crataegis) that when taken promotes male children	
+arrhenogonon		ADJ	2	8		POS	F	arrhenogon,arrhenogon	of a species of plant (crataegis) that when taken promotes male children	
 arrhetos	arrheti	N	2	6	M	T	F	arrhet,arrhet	one of Aeons of Valentinus	
 arrideo	arridere, arrisi, arrisus	V	2	1		X	C	arrid,arrid,arris,arris	smile at/upon; please, be pleasing/satisfactory (to); be/seem familiar (to)	arrīdeō
 arrigo	arrigere, arrexi, arrectus	V	3	1		TRANS	B	arrig,arrig,arrex,arrect	set upright, tilt upwards, stand on end, raise; become sexually excited/aroused	arrigō
@@ -4846,9 +4846,9 @@ arteria	arteriae	N	1	1	F	T	C	arteri,arteri	windpipe, trachea, breathing tubes/pa
 arterium	arteri	N	2	4	N	T	C	arteri,arteri	windpipe, trachea, breathing tubes/passages; artery; ureter/other ducts	
 arteriace	arteriaces	N	1	6	F	T	D	arteriac,arteriac	medicine for the air passages/windpipe/trachea/bronchi	
 arteriacus	arteriaca, arteriacum	ADJ	1	1		POS	E	arteriac,arteriac	of/affecting the air passages/windpipe/trachea/bronchi	
-	gen. 	ADJ	2	1		POS	D	arteriac,arteriac	of/affecting the air passages/windpipe/trachea/bronchi	
-	gen. 	ADJ	2	7		POS	D	arteriac,arteriac	of/affecting the air passages/windpipe/trachea/bronchi	
-	gen. 	ADJ	2	8		POS	D	arteriac,arteriac	of/affecting the air passages/windpipe/trachea/bronchi	
+arteriace		ADJ	2	1		POS	D	arteriac,arteriac	of/affecting the air passages/windpipe/trachea/bronchi	
+arteriace		ADJ	2	7		POS	D	arteriac,arteriac	of/affecting the air passages/windpipe/trachea/bronchi	
+arteriacon		ADJ	2	8		POS	D	arteriac,arteriac	of/affecting the air passages/windpipe/trachea/bronchi	
 arteriotomia	arteriotomiae	N	1	1	F	T	F	arteriotomi,arteriotomi	opening/incision in an artery/windpipe; tracheotomy (Whitaker)	
 arteriotonia	arteriotoniae	N	1	1	F	T	E	arteriotoni,arteriotoni	arterial tension	
 arthriticus	arthritica, arthriticum	ADJ	1	1		POS	E	arthritic,arthritic	gouty; arthritic; affected with rheumatism	
@@ -4916,8 +4916,8 @@ as	assis	N	3	3	M	T	A	as,ass	penny, copper coin; a pound; one, whole, unit; circu
 asarum	asari	N	2	2	N	T	E	asar,asar	asarabacca or hazelwort (Asarum europeaum); wild-spikenard (L+S)	
 asarotum	asaroti	N	2	2	N	T	F	asarot,asarot	floor laid/paved in mosaic; (imitating refuse from the table OLD)	
 asarotus	asarota, asarotum	ADJ	1	1		POS	F	asarot,asarot	of/pertaining to mosaic	
-	gen. 	ADJ	2	6		POS	E	asarot,asarot	unswept; paved in mosaic to imitate refuse from the table (of a room)	
-	gen. 	ADJ	2	8		POS	E	asarot,asarot	unswept; paved in mosaic to imitate refuse from the table (of a room)	
+asarotos		ADJ	2	6		POS	E	asarot,asarot	unswept; paved in mosaic to imitate refuse from the table (of a room)	
+asaroton		ADJ	2	8		POS	E	asarot,asarot	unswept; paved in mosaic to imitate refuse from the table (of a room)	
 asbestos	asbesti	N	2	6	M	T	N	asbest,asbest	mineral or gem; iron-gray stoner from Arcadia (not common asbestos) (L+S)	
 asbestinon	asbestini	N	2	8	N	T	F	asbestin,asbestin	noncombustible material/cloth; (asbestos?)	
 ascalabotes	ascalabotae	N	1	7	M	T	N	ascalabot,ascalabot	lizard (stellio in pure Latin) (Lacerta gecko)	ascalabōtes
@@ -5272,8 +5272,8 @@ atate		INTERJ	0	0			F	atate	ah! oh! alas! (expression of sudden enlightenment/su
 atattae		INTERJ	0	0			F	atattae	ah! oh! alas! (expression of sudden enlightenment/surprise/fear/warning)	
 atavus	atavi	N	2	1	M	P	C	atav,atav	great-great-great grandfather; (father of abavus/abavia); ancestor, forefather	
 atavia	ataviae	N	1	1	F	P	E	atavi,atavi	great-great-great grandmother; (mother of abavus/abavia); female ancestor	
-	gen. 	ADJ	2	6		POS	F	atechn,atechn	inartistic	
-	gen. 	ADJ	2	8		POS	F	atechn,atechn	inartistic	
+atechnos		ADJ	2	6		POS	F	atechn,atechn	inartistic	
+atechnon		ADJ	2	8		POS	F	atechn,atechn	inartistic	
 ategro	ategrare, ategravi, ategratus	V	1	1		TRANS	E	ategr,ategr,ategrav,ategrat	pour out wine in sacrifices	ategrō
 atenim		CONJ	0	0			E	atenim	but/yet in spite of what has been said; but/yet nevertheless/all the same	
 ater	atra, atrum	ADJ	1	2		X	A	ater,atr,atri,aterri	black, dark; dark-colored (hair/skin); gloomy/murky; unlucky; sordid/squalid; deadly, terrible, grisly (esp. connected with underworld); poisonous; spiteful	āter
@@ -5554,9 +5554,9 @@ aulaea	aulaeae	N	1	1	F	T	F	aulae,aulae	canopy/covering; theater curtain; hanging
 aulaeum	aulaei	N	2	2	N	T	C	aulae,aulae	canopy/covering; theater curtain; hangings/folds (pl.), tapestries/drapery	
 aulax	aulacis	N	3	1	F	T	E	aulax,aulac	furrow	
 auleticus	auletica, auleticum	ADJ	1	1		POS	N	auletic,auletic	used for making reed pipes/flutes	
-	gen. 	ADJ	2	1		POS	N	auletic,auletic	used for making reed pipes/flutes	
-	gen. 	ADJ	2	7		POS	N	auletic,auletic	used for making reed pipes/flutes	
-	gen. 	ADJ	2	8		POS	N	auletic,auletic	used for making reed pipes/flutes	
+auletice		ADJ	2	1		POS	N	auletic,auletic	used for making reed pipes/flutes	
+auletice		ADJ	2	7		POS	N	auletic,auletic	used for making reed pipes/flutes	
+auleticon		ADJ	2	8		POS	N	auletic,auletic	used for making reed pipes/flutes	
 aulicus	aulici	N	2	1	M	P	E	aulic,aulic	courtier (of the imperial/a prince's household)	
 aulicus	aulica, aulicum	ADJ	1	1		POS	E	aulic,aulic	of/belonging to the imperial/prince's household; princely	
 aulicus	aulica, aulicum	ADJ	1	1		POS	F	aulic,aulic	of/pertaining to the pipe/flute	
@@ -5743,8 +5743,8 @@ autopsia	autopsiae	N	1	1	F	T	E	autopsi,autopsi	autopsy
 autopyrus	autopyri	N	2	1	M	T	E	autopyr,autopyr	coarse bread made of unbolted/unsifted wheaten meal, whole-wheat bread	
 autopyros	autopyri	N	2	6	M	T	E	autopyr,autopyr	coarse bread made of unbolted/unsifted wheaten meal, whole-wheat bread	
 autopyrus	autopyra, autopyrum	ADJ	1	1		POS	E	autopyr,autopyr	made of unbolted/unsifted wheat meal, whole-wheat	
-	gen. 	ADJ	2	6		POS	E	autopyr,autopyr	made of unbolted/unsifted wheat meal, whole-wheat	
-	gen. 	ADJ	2	8		POS	E	autopyr,autopyr	made of unbolted/unsifted wheat meal, whole-wheat	
+autopyros		ADJ	2	6		POS	E	autopyr,autopyr	made of unbolted/unsifted wheat meal, whole-wheat	
+autopyron		ADJ	2	8		POS	E	autopyr,autopyr	made of unbolted/unsifted wheat meal, whole-wheat	
 autoraeda	autoraedae	N	1	1	F	T	E	autoraed,autoraed	car	
 autoraedarius	autoraedarii	N	2	1	M	P	E	autoraedari,autoraedari	driver	
 autumo	autumare, autumavi, autumatus	V	1	1		TRANS	C	autum,autum,autumav,autumat	say, assert; say yes; affirm; mention, speak of; name, call; reckon, judge	autumō
@@ -6121,8 +6121,8 @@ barycus	baryca, barycum	ADJ	1	1		POS	F	baryc,baryc	top-heavy; with low walls and
 barycephalus	barycephala, barycephalum	ADJ	1	1		POS	F	barycephal,barycephal	top-heavy; with low walls and broad roofs (L+S)	
 barypicron	barypicri	N	2	8	N	T	F	barypicr,barypicr	Greek epithet for wormwood (very bitter)	
 barython	barythonis	N	3	1	M	T	F	barython,barython	plant; (also called Sabina)	
-	gen. 	ADJ	2	6		POS	F	barython,barython	not accented on the last syllable	
-	gen. 	ADJ	2	8		POS	F	barython,barython	not accented on the last syllable	
+barythonos		ADJ	2	6		POS	F	barython,barython	not accented on the last syllable	
+barythonon		ADJ	2	8		POS	F	barython,barython	not accented on the last syllable	
 barytonista	barytonistae	N	1	1	M	P	E	barytonist,barytonist	baritone	
 basis	baseos	N	3	9	F	T	B	bas,base	pedestal; base, point of attachment; foundation, support; chord (of an arc)	
 basaltes	basaltis	N	3	3	M	T	E	basaltes,basalt	dark and very hard species of marble in Ethiopia; (M, contrary to rule L+S)	basaltēs
@@ -6414,8 +6414,8 @@ bicallis	bicallis	N	3	3	M	T	E	bicallis,bicall	foot-path, path
 bicameratum	bicamerati	N	2	2	N	T	E	bicamerat,bicamerat	receptacle with two compartments	
 bicameratus	bicamerata, bicameratum	ADJ	1	1		POS	E	bicamerat,bicamerat	double vaulted/arched	bicamerātus
 bicaps	gen. bicapitis	ADJ	3	1		POS	I	bicaps,bicapit	two-headed; with two summits; having two parts, two-fold	
-	gen. 	ADJ	2	6		POS	F	biceps,biceps	two-headed; with two summits; having two parts, two-fold	
-	gen. 	ADJ	2	8		POS	F	biceps,biceps	two-headed; with two summits; having two parts, two-fold	
+bicepsos		ADJ	2	6		POS	F	biceps,biceps	two-headed; with two summits; having two parts, two-fold	
+bicepson		ADJ	2	8		POS	F	biceps,biceps	two-headed; with two summits; having two parts, two-fold	
 biceps	gen. bicipitis	ADJ	3	1		POS	C	biceps,bicipit	two-headed; with two summits; having two parts, two-fold	
 bicessis	bicessis	N	3	3	M	T	E	bicessis,bicess	twenty asses (money)	
 bicinium	bicinii	N	2	2	N	T	F	bicini,bicini	duet	
@@ -7010,9 +7010,9 @@ bucinator	bucinatoris	N	3	1	M	P	C	bucinator,bucinator	trumpeter; proclaimer	būc
 bucitum	buciti	N	2	2	N	T	E	bucit,bucit	pasture for cattle	
 bucolicum	bucolici	N	2	2	N	T	N	bucolic,bucolic	plant (all-heal/mistletoe); Bucolic poems (pl.) of Virgil or Theocritus	
 bucolicus	bucolica, bucolicum	ADJ	1	1		POS	E	bucolic,bucolic	pastoral (poetry), bucolic; pertaining to shepherds; pastoral	
-	gen. 	ADJ	2	1		POS	E	bucolic,bucolic	pastoral (poetry), bucolic; pertaining to shepherds; pastoral	
-	gen. 	ADJ	2	7		POS	E	bucolic,bucolic	pastoral (poetry), bucolic; pertaining to shepherds; pastoral	
-	gen. 	ADJ	2	8		POS	E	bucolic,bucolic	pastoral (poetry), bucolic; pertaining to shepherds; pastoral	
+bucolice		ADJ	2	1		POS	E	bucolic,bucolic	pastoral (poetry), bucolic; pertaining to shepherds; pastoral	
+bucolice		ADJ	2	7		POS	E	bucolic,bucolic	pastoral (poetry), bucolic; pertaining to shepherds; pastoral	
+bucolicon		ADJ	2	8		POS	E	bucolic,bucolic	pastoral (poetry), bucolic; pertaining to shepherds; pastoral	
 buconiates	buconiatae	N	1	7	F	T	N	buconiat,buconiat	species of vine	
 bucranium	bucrani	N	2	4	N	T	I	bucrani,bucrani	ox-head, representation of one on alter; plant so shaped; place of sacrifice	
 bucula	buculae	N	1	1	F	T	C	bucul,bucul	heifer, young cow	
@@ -7183,8 +7183,8 @@ cacophaton	cacophati	N	2	8	N	T	F	cacophat,cacophat	cacophony; union of ugly/disa
 cacophonia	cacophoniae	N	1	1	F	T	F	cacophoni,cacophoni	ugly/disagreeable sound formed by meeting of syllables/words; cacophony	cacophōnia
 cacosyntheton	cacosyntheti	N	2	8	N	T	E	cacosynthet,cacosynthet	ugly-sounding group of letters/words; incorrect connection of words (L+S)	
 cacozelus	cacozela, cacozelum	ADJ	1	1		POS	E	cacozel,cacozel	stylistically affected; bad imitator/imitation of; in bad taste	
-	gen. 	ADJ	2	6		POS	E	cacozel,cacozel	stylistically affected; in bad taste	
-	gen. 	ADJ	2	8		POS	E	cacozel,cacozel	stylistically affected; in bad taste	
+cacozelos		ADJ	2	6		POS	E	cacozel,cacozel	stylistically affected; in bad taste	
+cacozelon		ADJ	2	8		POS	E	cacozel,cacozel	stylistically affected; in bad taste	
 cacozelia	cacozeliae	N	1	1	F	T	E	cacozeli,cacozeli	bad taste; affection of style; bad/faulty/awkward imitation (L+S)	
 cacozelos		ADV	0	0		POS	F	cacozelos	with stylistically affection; in bad taste	
 cactus	cacti	N	2	1	M	T	E	cact,cact	cardoon (Cynara cardunculus), Spanish artichoke; anything thorny/unpleasant	
@@ -7548,12 +7548,12 @@ callim		PREP	0	0		ACC	B	callim	without knowledge of, unknown to; concealed/secre
 callimus	callimi	N	2	1	M	T	N	callim,callim	stone said to be found inside a type of eagle-stone; kind of eagle-stone (L+S)	
 callionymus	callionymi	N	2	1	M	T	N	callionym,callionym	fish (Uranoscopus scaber?)	
 callipetalon	callipetali	N	2	8	N	T	F	callipetal,callipetal	plant; (pure Latin quinquefolium)	
-	gen. 	ADJ	2	6		POS	F	calliplocam,calliplocam	having/with beautiful tresses	
-	gen. 	ADJ	2	8		POS	F	calliplocam,calliplocam	having/with beautiful tresses	
+calliplocamos		ADJ	2	6		POS	F	calliplocam,calliplocam	having/with beautiful tresses	
+calliplocamon		ADJ	2	8		POS	F	calliplocam,calliplocam	having/with beautiful tresses	
 callis	callis	N	3	3	M	T	C	callis,call	rough/stony track, path; moorland/mountain pasture; mountain pass/defile (L+S)	
 callisco	calliscere, callisci	V	3	1		INTRANS	F	callisc,callisc,callisc	grow insensitive; become dull/insensible (L+S)	calliscō
-	gen. 	ADJ	2	6		POS	F	callisphyr,callisphyr	having/with beautiful ankles	
-	gen. 	ADJ	2	8		POS	F	callisphyr,callisphyr	having/with beautiful ankles	
+callisphyros		ADJ	2	6		POS	F	callisphyr,callisphyr	having/with beautiful ankles	
+callisphyron		ADJ	2	8		POS	F	callisphyr,callisphyr	having/with beautiful ankles	
 callistruthia	callistruthiae	N	1	1	F	T	E	callistruthi,callistruthi	very delicate fig sparrows were fond of (L+S);  (pure Latin ficus passerariae)	
 callistruthis	callistruthidis	N	3	1	F	T	F	callistruthis,callistruthid	very delicate fig sparrows were fond of (L+S);  (pure Latin ficus passerariae)	
 callithrix	callithrichos	N	3	7	F	T	N	callithrix,callithrich	waterwort (Asplenium trichomanes) (for hair coloring); an Ethiopian monkey	
@@ -7972,8 +7972,8 @@ capnos	capni	N	2	6	F	T	N	capn,capn	plant, funitory, pes gallinaceus; (Fumaria of
 capnias	capniae	N	1	8	M	T	N	capni,capni	smoky specimen/variety of some precious stone; smoky topaz (L+S); kind of wine	
 capnios	capnii	N	2	6	F	T	N	capni,capni	kind of wine from grapes of smoky appearance	
 capnion	capnii	N	2	8	N	T	N	capni,capni	plant, funitory, pes gallinaceus; (Fumaria officinalis/Corydaltis digitalia)	
-	gen. 	ADJ	2	6		POS	N	capni,capni	(vine) with grapes of smoky appearance	
-	gen. 	ADJ	2	8		POS	N	capni,capni	(vine) with grapes of smoky appearance	
+capnios		ADJ	2	6		POS	N	capni,capni	(vine) with grapes of smoky appearance	
+capnion		ADJ	2	8		POS	N	capni,capni	(vine) with grapes of smoky appearance	
 capnites	capnitae	N	1	7	M	T	N	capnit,capnit	smoky specimen/variety of some precious stone; smoky topaz (L+S); kind of wine	
 capnitis	capnitidis	N	3	1	F	T	N	capnitis,capnitid	substance deposited by copper furnace smoke, ZnO/tutty; smoky precious stone	
 capo	caponis	N	3	1	M	T	E	capo,capon	capon; young cockerel?	capō
@@ -8118,7 +8118,7 @@ Carchedonius	Carchedonia, Carchedonium	ADJ	1	1		POS	F	Carchedoni,Carchedoni	Cart
 carchesium	carchesi	N	2	4	N	T	C	carchesi,carchesi	type of drinking-cup/beaker; mast-head of ship; kind of derrick, crane	
 carcinethron	carcinethri	N	2	8	N	T	N	carcinethr,carcinethr	plant, knotgrass; (pure Latin geniculata; also called polygonon)	
 carcinias	carciniae	N	1	8	M	T	N	carcini,carcini	crab-colored precious stone	
-	gen. 	ADJ	2	3		POS	E	carcinod,carcinod	cancerous, polypous	
+carcinodes		ADJ	2	3		POS	E	carcinod,carcinod	cancerous, polypous	
 carcinodes	carcinodis	N	3	2	N	T	N	carcinodes,carcinod	cancerous disease; cancer	carcinodēs
 carcinogenesis	carcinogenesis	N	3	3	F	T	E	carcinogenesis,carcinogenes	carcinogenesis	
 carcinoma	carcinomatis	N	3	2	N	T	D	carcinoma,carcinomat	ulcer or tumor (malignant?); (term of reproach by Augustus for Julia/Agrippa)	
@@ -8284,8 +8284,8 @@ carucata	carucatae	N	1	1	F	T	F	carucat,carucat	carucate of land; 120-180 acres (
 caruncula	carunculae	N	1	1	F	T	C	caruncul,caruncul	little piece of flesh; piece of tissue (medical), fleshy growth	
 caryon	caryi	N	2	8	N	T	N	cary,cary	walnut; nut (L+S)	
 caryinus	caryina, caryinum	ADJ	1	1		POS	N	caryin,caryin	made of walnuts, walnut-; made of nuts (L+S)	
-	gen. 	ADJ	2	6		POS	N	caryin,caryin	made of walnuts, walnut-; made of nuts (L+S)	
-	gen. 	ADJ	2	8		POS	N	caryin,caryin	made of walnuts, walnut-; made of nuts (L+S)	
+caryinos		ADJ	2	6		POS	N	caryin,caryin	made of walnuts, walnut-; made of nuts (L+S)	
+caryinon		ADJ	2	8		POS	N	caryin,caryin	made of walnuts, walnut-; made of nuts (L+S)	
 caryites	caryitae	N	1	7	M	T	N	caryit,caryit	variety of spurge; species of tithymalus (L+S)	
 caryophyllum	caryophylli	N	2	2	N	T	E	caryophyll,caryophyll	clove	
 caryophyllon	caryophylli	N	2	8	N	T	N	caryophyll,caryophyll	dried flower-buds of clove; cloves	
@@ -8427,8 +8427,8 @@ catagraphus	catagrapha, catagraphum	ADJ	1	1		POS	E	catagraph,catagraph	painted, 
 catagusa	catagusae	N	1	1	F	T	N	catagus,catagus	name of a statue; (Ceres bring Prosperine to Pluto L+S)	
 catalectus	catalecta, catalectum	ADJ	1	1		POS	F	catalect,catalect	having incomplete final foot (of meter); forming such a foot (of syllable)	
 catalecticus	catalectica, catalecticum	ADJ	1	1		POS	F	catalectic,catalectic	having incomplete final foot (of meter); forming such a foot (of syllable)	
-	gen. 	ADJ	2	6		POS	F	catalectic,catalectic	having incomplete final foot (of meter); forming such a foot (of syllable)	
-	gen. 	ADJ	2	8		POS	F	catalectic,catalectic	having incomplete final foot (of meter); forming such a foot (of syllable)	
+catalecticos		ADJ	2	6		POS	F	catalectic,catalectic	having incomplete final foot (of meter); forming such a foot (of syllable)	
+catalecticon		ADJ	2	8		POS	F	catalectic,catalectic	having incomplete final foot (of meter); forming such a foot (of syllable)	
 catalepsis	catalepsis	N	3	3	F	T	F	catalepsis,cataleps	catalepsy, seizure, sudden attack of sickness	
 catalepticus	cataleptica, catalepticum	ADJ	1	1		POS	F	cataleptic,cataleptic	cataleptic; subject to seizures/sudden attacks of sickness	
 catalexis	catalexis	N	3	3	F	T	F	catalexis,catalex	loss of a syllable in a final metrical foot	
@@ -8519,8 +8519,8 @@ cathedratus	cathedrata, cathedratum	ADJ	1	1		POS	F	cathedrat,cathedrat	fitted wi
 cathedraticum	cathedratici	N	2	2	N	T	F	cathedratic,cathedratic	bishop's tax, cathedraticum, annual tax paid to bishop	
 cathetus	catheti	N	2	1	F	T	E	cathet,cathet	perpendicular line	
 cathetus	catheta, cathetum	ADJ	1	1		POS	E	cathet,cathet	perpendicular	
-	gen. 	ADJ	2	6		POS	E	cathet,cathet	perpendicular	
-	gen. 	ADJ	2	8		POS	E	cathet,cathet	perpendicular	
+cathetos		ADJ	2	6		POS	E	cathet,cathet	perpendicular	
+catheton		ADJ	2	8		POS	E	cathet,cathet	perpendicular	
 catheter	catheteris	N	3	1	M	T	F	catheter,catheter	catheter, instrument for drawing urine	
 catheterismus	catheterismi	N	2	1	M	T	F	catheterism,catheterism	application of a catheter, drawing urine, relieving pressure on bladder	
 catholicus	catholici	N	2	1	C	P	C	catholic,catholic	Catholic, one baptized and fully in communion with Catholic Church	
@@ -8551,7 +8551,7 @@ catomidio	catomidiare, catomidiavi, catomidiatus	V	1	1		TRANS	E	catomidi,catomid
 catomun		ADV	0	0		POS	F	catomun	over shoulders (for flogging)	
 catonium	catonii	N	2	2	N	T	C	catoni,catoni	Lower World	
 catoptritis	catoptritidis	N	3	1	F	T	N	catoptritis,catoptritid	unknown precious stone; (found in Cappadocia L+S)	
-	gen. 	ADJ	2	3		POS	N	catorchit,catorchit	fig (wine); [catorchites vinum => wine made of figs]	
+catorchites		ADJ	2	3		POS	N	catorchit,catorchit	fig (wine); [catorchites vinum => wine made of figs]	
 catta	cattae	N	1	1	F	T	F	catt,catt	edible species of bird; unknown species of animal (L+S)	
 cattus	catti	N	2	1	M	T	C	catt,catt	cat; wild cat; kind of trout; siege engine	
 catula	catulae	N	1	1	F	T	E	catul,catul	young/small bitch	
@@ -8586,7 +8586,7 @@ cauliculatus	cauliculata, cauliculatum	ADJ	1	1		POS	F	cauliculat,cauliculat	havi
 cauliflorus	cauliflora, cauliflorum	ADJ	1	1		POS	E	cauliflor,cauliflor	cauliflower-like	
 caulis	caulis	N	3	3	M	T	C	caulis,caul	stalk/stem; stem of a cabbage/lettuce/etc; cabbage/lettuce; quill; penis	
 caulla	caullae	N	1	1	F	T	F	caull,caull	railing (pl.), lattice barrier; holes, pores, apertures	
-	gen. 	ADJ	2	3		POS	N	caulod,caulod	stalk-like; [~ brassica => kind of cabbage with large leaves]	
+caulodes		ADJ	2	3		POS	N	caulod,caulod	stalk-like; [~ brassica => kind of cabbage with large leaves]	
 cauma	caumatis	N	3	2	N	T	F	cauma,caumat	heat	
 caupo	cauponis	N	3	1	M	P	C	caupo,caupon	shopkeeper, salesman, huckster; innkeeper, keeper of a tavern	caupō
 caupona	cauponae	N	1	1	F	P	C	caupon,caupon	landlady; (female) shopkeeper, innkeeper; inn, tavern, lodging-house	caupōna
@@ -8624,7 +8624,7 @@ causidicatus	causidicati	N	2	1	M	T	F	causidicat,causidicat	forensic oratory, ple
 causidicatio	causidicationis	N	3	1	F	T	F	causidicatio,causidication	pleading of a case; speech of an advocate/lawyer/barrister	causidicātiō
 causificor	causificari, causificatus sum	V	1	1		DEP	E	causific,causific,-,causificat	allege/offer a reason, put forward a pretext; pretend	
 causimus	causima, causimum	ADJ	1	1		POS	F	causim,causim	used for burning	
-	gen. 	ADJ	2	3		POS	F	causod,causod	characterized by high temperature; burning	
+causodes		ADJ	2	3		POS	F	causod,causod	characterized by high temperature; burning	
 caussa	caussae	N	1	1	F	T	A	causs,causs	cause/reason/motive; origin, source, derivation; responsibility/blame; symptom; occasion, subject; plea, position; lawsuit, case, trial; proviso/stipulation	
 caussor	caussari, caussatus sum	V	1	1		DEP	C	causs,causs,-,caussat	allege an excuse/reason, object; excuse oneself; plead a cause, bring action	
 caussa		PREP	0	0		GEN	A	caussa	for the sake/purpose of (preceded by GEN), on account/behalf of, with view to	
@@ -8927,9 +8927,9 @@ cephalargicus	cephalargica, cephalargicum	ADJ	1	1		POS	F	cephalargic,cephalargic
 cephalicus	cephalici	N	2	1	M	T	F	cephalic,cephalic	musical note in Gregorian chant	
 cephalicus	cephalica, cephalicum	ADJ	1	1		POS	F	cephalic,cephalic	for the head, of/relating to head, head-	
 cephalo	cephalonis	N	3	1	M	T	F	cephalo,cephalon	palm tree	cephalō
-	gen. 	ADJ	2	1		POS	F	cephalot,cephalot	having a head	
-	gen. 	ADJ	2	7		POS	F	cephalot,cephalot	having a head	
-	gen. 	ADJ	2	8		POS	F	cephalot,cephalot	having a head	
+cephalote		ADJ	2	1		POS	F	cephalot,cephalot	having a head	cephalōtē
+cephalote		ADJ	2	7		POS	F	cephalot,cephalot	having a head	cephalōtē
+cephaloton		ADJ	2	8		POS	F	cephalot,cephalot	having a head	
 Cephas	indecl.	N	9	9	M	N	F	Cephas	rock (Aramaic), surname of Simon Peter	
 cephen	cephenis	N	3	1	M	T	N	cephen,cephen	drones (pl.) (in a swarm/hive of bees)	
 cepina	cepinae	N	1	1	F	T	F	cepin,cepin	onion bed/field	cēpīna
@@ -8970,7 +8970,7 @@ ceratium	ceratii	N	2	2	N	T	F	cerati,cerati	carob tree
 ceratium	ceratii	N	2	2	N	T	F	cerati,cerati	Greek weight corresponding to Latin siliqua/2 calculi	
 ceratina	ceratinae	N	1	1	F	T	E	ceratin,ceratin	horn fallacy; (you have not lost your horns, therefore you have horns)	
 ceratitis	ceratitidis	N	3	1	F	T	N	ceratitis,ceratitid	horned poppy (Glaucium flavum)	
-	gen. 	ADJ	2	3		POS	F	ceratoid,ceratoid	horn-like; (of outer coat of eye/sclerotic/white)	
+ceratoides		ADJ	2	3		POS	F	ceratoid,ceratoid	horn-like; (of outer coat of eye/sclerotic/white)	
 ceratorium	ceratorii	N	2	2	N	T	E	ceratori,ceratori	ointment made with oil and wax, wax-salve, wax-plaster, cerate	
 ceratura	ceraturae	N	1	1	F	T	F	ceratur,ceratur	coating with wax; smearing over/covering with wax	cērātūra
 ceraules	ceraulae	N	1	7	M	P	E	ceraul,ceraul	horn-blower	
@@ -9343,8 +9343,8 @@ chirographon	chirographi	N	2	8	N	T	C	chirograph,chirograph	own handwriting; hand
 chirographarius	chirographaria, chirographarium	ADJ	1	1		POS	F	chirographari,chirographari	holding a written bond; in/pertaining to handwriting/manuscript	
 chiromantis	chiromantis	N	3	3	M	P	E	chiromantis,chiromant	palmist	
 chironomos	chironomi	N	2	6	C	T	F	chironom,chironom	pantomime; one who gestures according to the rules of art	
-	gen. 	ADJ	2	6		POS	F	chironom,chironom	pantomimic, of/like a pantomime, with gestures	
-	gen. 	ADJ	2	8		POS	F	chironom,chironom	pantomimic, of/like a pantomime, with gestures	
+chironomos		ADJ	2	6		POS	F	chironom,chironom	pantomimic, of/like a pantomime, with gestures	
+chironomon		ADJ	2	8		POS	F	chironom,chironom	pantomimic, of/like a pantomime, with gestures	
 chironomia	chironomiae	N	1	1	F	T	F	chironomi,chironomi	rules of gesticulation; art of gesturing (L+S); gesticulation; pantomine	
 chironomon	chironomontos	N	3	7	M	T	F	chironomon,chironomont	pantomime; one who gestures according to the rules of art	
 chironomon	chironomuntos	N	3	7	M	T	F	chironomon,chironomunt	pantomime; one who gestures according to the rules of art	
@@ -9456,9 +9456,9 @@ Christipotens	gen. Christipotentis	ADJ	3	1		POS	F	Christipotens,Christipotent	st
 chroma	chromatos	N	3	7	N	T	F	chroma,chromat	chromatic scale (divided tetrachord into 2 intervals of 1 semitone and 1 of 3)	
 chromatice	chromatices	N	1	6	F	T	F	chromatic,chromatic	note in chromatic scale; science of chromatic harmony (L+S)	
 chromaticus	chromatica, chromaticum	ADJ	1	1		POS	F	chromatic,chromatic	chromatic; (divided tetrachord into 2 intervals of 1 semitone and 1 of 3)	
-	gen. 	ADJ	2	1		POS	F	chromatic,chromatic	chromatic; (divided tetrachord into 2 intervals of 1 semitone and 1 of 3)	
-	gen. 	ADJ	2	7		POS	F	chromatic,chromatic	chromatic; (divided tetrachord into 2 intervals of 1 semitone and 1 of 3)	
-	gen. 	ADJ	2	8		POS	F	chromatic,chromatic	chromatic; (divided tetrachord into 2 intervals of 1 semitone and 1 of 3)	
+chromatice		ADJ	2	1		POS	F	chromatic,chromatic	chromatic; (divided tetrachord into 2 intervals of 1 semitone and 1 of 3)	
+chromatice		ADJ	2	7		POS	F	chromatic,chromatic	chromatic; (divided tetrachord into 2 intervals of 1 semitone and 1 of 3)	
+chromaticon		ADJ	2	8		POS	F	chromatic,chromatic	chromatic; (divided tetrachord into 2 intervals of 1 semitone and 1 of 3)	
 chromium	chromii	N	2	2	N	T	E	chromi,chromi	chromium	
 chromis	chromis	N	3	3	C	T	E	chromis,chrom	sea fish; (Umbrina cirrosa?)	
 chromosoma	chromosomatis	N	3	2	N	T	E	chromosoma,chromosomat	chromosome	
@@ -9491,14 +9491,14 @@ chrysites	chrysitae	N	1	7	M	T	N	chrysit,chrysit	kind of precious stone; phlogino
 chrysitis	chrysitidis	N	3	1	F	T	N	chrysitis,chrysitid	plant (Chrysocoma linosyris?); unidentified precious stone; a native lead oxide	
 chrysitis	gen. chrysitidis	ADJ	3	1		POS	N	chrysitis,chrysitid	gold-colored, golden; of golden color	
 chrysizon	gen. chrysizontos	ADJ	3	6		POS	N	chrysizon,chrysizont	gold-colored, golden; of golden color	
-	gen. 	ADJ	2	3		POS	F	chrysoaspid,chrysoaspid	bearing golden shields (kind of soldier serving under Alexander Severus)	
+chrysoaspides		ADJ	2	3		POS	F	chrysoaspid,chrysoaspid	bearing golden shields (kind of soldier serving under Alexander Severus)	
 chrysoberullus	chrysoberulli	N	2	1	M	T	N	chrysoberull,chrysoberull	gold-colored beryl; chrysoberyl (L+S)	
 chrysoberyllus	chrysoberylli	N	2	1	M	T	N	chrysoberyll,chrysoberyll	gold-colored beryl; chrysoberyl (L+S)	
 chrysocalis	chrysocalis	N	3	3	F	T	F	chrysocalis,chrysocal	plant; (also called parthenium)	
 chrysocanthos	chrysocanthi	N	2	6	F	T	F	chrysocanth,chrysocanth	kind of ivy having golden berries	
 chrysocarpus	chrysocarpa, chrysocarpum	ADJ	1	1		POS	N	chrysocarp,chrysocarp	having golden berries	
-	gen. 	ADJ	2	6		POS	N	chrysocarp,chrysocarp	having golden berries	
-	gen. 	ADJ	2	8		POS	N	chrysocarp,chrysocarp	having golden berries	
+chrysocarpos		ADJ	2	6		POS	N	chrysocarp,chrysocarp	having golden berries	
+chrysocarpon		ADJ	2	8		POS	N	chrysocarp,chrysocarp	having golden berries	
 chrysocephalos	chrysocephali	N	2	6	M	T	F	chrysocephal,chrysocephal	golden basilisk	
 chrysococcus	chrysococca, chrysococcum	ADJ	1	1		POS	F	chrysococc,chrysococc	having golden grains	chrȳsococcus
 chrysocolla	chrysocollae	N	1	1	F	T	C	chrysocoll,chrysocoll	green copper carbonate/malachite (pigment/medicine); stone (magnetic pyrite?)	
@@ -9521,8 +9521,8 @@ chrysoprasos	chrysoprasi	N	2	6	F	T	C	chrysopras,chrysopras	precious stone, chrys
 chrysoprasius	chrysoprasia, chrysoprasium	ADJ	1	1		POS	N	chrysoprasi,chrysoprasi	variety of precious stone (chrysoprase/golden-green beryl and like)	
 chrysoprassus	chrysoprassi	N	2	1	F	T	C	chrysoprass,chrysoprass	precious stone, chrysoprase; (golden-green beryl and like)	
 chrysoprassos	chrysoprassi	N	2	6	F	T	C	chrysoprass,chrysoprass	precious stone, chrysoprase; (golden-green beryl and like)	
-	gen. 	ADJ	2	6		POS	N	chrysopter,chrysopter	golden-winged; (of a kind of jasper)	
-	gen. 	ADJ	2	8		POS	N	chrysopter,chrysopter	golden-winged; (of a kind of jasper)	
+chrysopteros		ADJ	2	6		POS	N	chrysopter,chrysopter	golden-winged; (of a kind of jasper)	
+chrysopteron		ADJ	2	8		POS	N	chrysopter,chrysopter	golden-winged; (of a kind of jasper)	
 chrysothales	chrysothalis	N	3	3	F	T	N	chrysothales,chrysothal	kind of aizoon/houseleek, wall-pepper	chrysothalēs
 chus	choos	N	3	7	M	T	F	chus,cho	liquid measure; (equal to congius/3 quarts)	
 Chuthenus	Chutheni	N	2	1	M	G	F	Chuthen,Chuthen	Chuthite, inhabitant of Chutha; (ancient tribe in Near East)	
@@ -10287,9 +10287,9 @@ clingo	clingere, clinxi, clinctus	V	3	1		TRANS	F	cling,cling,clinx,clinct	surrou
 clinice	clinices	N	1	6	F	T	F	clinic,clinic	clinical medicine; practice at sick-bed (L+S)	
 clinicus	clinici	N	2	1	M	P	E	clinic,clinic	physician attending patient in bed; bedridden patient; one baptized when sick	
 clinicum	clinici	N	2	2	N	T	E	clinic,clinic	clinic	
-	gen. 	ADJ	2	1		POS	N	clinic,clinic	clinical, sick-bed	
-	gen. 	ADJ	2	7		POS	N	clinic,clinic	clinical, sick-bed	
-	gen. 	ADJ	2	8		POS	N	clinic,clinic	clinical, sick-bed	
+clinice		ADJ	2	1		POS	N	clinic,clinic	clinical, sick-bed	
+clinice		ADJ	2	7		POS	N	clinic,clinic	clinical, sick-bed	
+clinicon		ADJ	2	8		POS	N	clinic,clinic	clinical, sick-bed	
 clinodium	clinodii	N	2	2	N	T	F	clinodi,clinodi	jewel	
 clinopale	clinopales	N	1	6	F	T	F	clinopal,clinopal	intercourse, wrestling in bed, active sexual exercise	
 clinopodium	clinopodi	N	2	4	N	T	N	clinopodi,clinopodi	wild basil (Calamintha clinopodium)	
@@ -10970,8 +10970,8 @@ collyrida	collyridae	N	1	1	F	T	D	collyrid,collyrid	roll/cake; head-dress of wome
 collyriolum	collyrioli	N	2	2	N	T	F	collyriol,collyriol	small suppository; packing; pessary/tent	collȳriolum
 collyris	collyridis	N	3	1	F	T	D	collyris,collyrid	roll/cake; head-dress of women; plant (also called malva erratica)	
 colobum	colobi	N	2	2	N	T	E	colob,colob	undergarment with short sleeves	
-	gen. 	ADJ	2	6		POS	E	colob,colob	mutilated, curtailed, cut off; in which one syllable is missing (verse)	
-	gen. 	ADJ	2	8		POS	E	colob,colob	mutilated, curtailed, cut off; in which one syllable is missing (verse)	
+colobos		ADJ	2	6		POS	E	colob,colob	mutilated, curtailed, cut off; in which one syllable is missing (verse)	
+colobon		ADJ	2	8		POS	E	colob,colob	mutilated, curtailed, cut off; in which one syllable is missing (verse)	
 colobathrarius	colobathrarii	N	2	1	M	P	F	colobathrari,colobathrari	stilt-walker, one who walks on stilts	cōlobathrārius
 colobium	colobii	N	2	2	N	T	E	colobi,colobi	undershirt, undergarment with short sleeves; vest (British)	
 colobicus	colobica, colobicum	ADJ	1	1		POS	F	colobic,colobic	mutilated	
@@ -11013,7 +11013,7 @@ Colossos	Colossi	N	2	6	M	T	C	Coloss,Coloss	Colossus of Rhodes (colossal statue i
 colossaeus	colossaea, colossaeum	ADJ	1	1		POS	E	colossae,colossae	colossal, huge, gigantic; much larger than life (statue)	
 colosseus	colossea, colosseum	ADJ	1	1		POS	E	colosse,colosse	colossal, huge, gigantic; much larger than life (statue)	
 colossicus	colossica, colossicum	ADJ	1	1		POS	E	colossic,colossic	colossal, huge, gigantic; much larger than life (statue)	
-	gen. 	ADJ	2	8		POS	D	colossic,colossic	colossal, huge, gigantic; much larger than life (statue)	
+colossicon		ADJ	2	8		POS	D	colossic,colossic	colossal, huge, gigantic; much larger than life (statue)	
 colostra	colostrae	N	1	1	F	T	C	colostr,colostr	colustrum/beestings (first milk from a cow after calving); (term of endearment)	
 colostrum	colostri	N	2	2	N	T	C	colostr,colostr	colustrum/beestings (first milk from a cow after calving); (term of endearment)	
 colostratus	colostrati	N	2	1	M	P	N	colostrat,colostrat	one/those afflicted with disease (colostration) from first milk/beestings	
@@ -14095,9 +14095,9 @@ cosmeticus	cosmetica, cosmeticum	ADJ	1	1		POS	E	cosmetic,cosmetic	cosmetic
 cosmicum	cosmici	N	2	2	N	T	F	cosmic,cosmic	worldly things (pl.)	
 cosmicos	cosmici	N	2	6	M	P	F	cosmic,cosmic	citizen of the world	
 cosmicus	cosmica, cosmicum	ADJ	1	1		POS	E	cosmic,cosmic	of the world; fashionable; cosmopolitan	
-	gen. 	ADJ	2	1		POS	E	cosmic,cosmic	of the world; fashionable; cosmopolitan	
-	gen. 	ADJ	2	7		POS	E	cosmic,cosmic	of the world; fashionable; cosmopolitan	
-	gen. 	ADJ	2	8		POS	E	cosmic,cosmic	of the world; fashionable; cosmopolitan	
+cosmice		ADJ	2	1		POS	E	cosmic,cosmic	of the world; fashionable; cosmopolitan	
+cosmice		ADJ	2	7		POS	E	cosmic,cosmic	of the world; fashionable; cosmopolitan	
+cosmicon		ADJ	2	8		POS	E	cosmic,cosmic	of the world; fashionable; cosmopolitan	
 cosmitto	cosmittere, cosmisi, cosmissus	V	3	1		X	C	cosmitt,cosmitt,cosmis,cosmiss	bring together, unite/join, connect/attach; put together, construct; entrust; engage (battle), set against; begin/start; bring about; commit; incur; forfeit	cosmittō
 cosmogonia	cosmogoniae	N	1	1	F	T	E	cosmogoni,cosmogoni	cosmogony; (subject of) generation/creation of existing universe	
 cosmographus	cosmographi	N	2	1	M	P	F	cosmograph,cosmograph	cosmologist, one who describes the universe	
@@ -14523,7 +14523,7 @@ crystallinum	crystallini	N	2	2	N	T	D	crystallin,crystallin	vessel made of crysta
 crystallinus	crystallina, crystallinum	ADJ	1	1		POS	C	crystallin,crystallin	made of crystal; resembling crystal in appearance/quality	
 crystallisatio	crystallisationis	N	3	1	F	A	E	crystallisatio,crystallisation	crystallization	crystallisatiō
 crystallizo	crystallizare, crystallizavi, crystallizatus	V	1	1		X	E	crystalliz,crystalliz,crystallizav,crystallizat	crystallize	crystallizō
-	gen. 	ADJ	2	3		POS	F	crystalloid,crystalloid	crystalline; crystal-like (L+S)	
+crystalloides		ADJ	2	3		POS	F	crystalloid,crystalloid	crystalline; crystal-like (L+S)	
 cubus	cubi	N	2	1	M	T	D	cub,cub	cube (geometric figure), die/dice; lump; cubic number	
 cubo	cubare, cubui, cubitus	V	1	1		INTRANS	B	cub,cub,cubu,cubit	lie (down/asleep); recline, incline; lie/be in bed, rest/sleep; be sick/dead	cubō
 cubans	gen. cubantis	ADJ	3	1		POS	D	cubans,cubant	lying, resting on the ground; low lying; sagging, sloping, liable to subside	cubāns
@@ -14841,7 +14841,7 @@ curiositas	curiositatis	N	3	1	F	T	D	curiositas,curiositat	curiosity, inquisitive
 curiosulus	curiosula, curiosulum	ADJ	1	1		POS	F	curiosul,curiosul	somewhat inquisitive/curious/nosy	cūriōsulus
 curis	curis	N	3	3	F	T	E	curis,cur	spear; (Sabine word)	
 curito	curitare, curitavi, curitatus	V	1	1		TRANS	F	curit,curit,curitav,curitat	give frequent/abundant attention to; take care of, cherish (L+S)	cūritō
-	gen. 	ADJ	2	1		POS	F	curotropho,curotropho	nourishing children	
+curotrophoe		ADJ	2	1		POS	F	curotropho,curotropho	nourishing children	
 currus	currus	N	4	1	M	T	B	curr,curr	chariot, light horse vehicle; triumphal chariot; triumph; wheels on plow; cart	
 curro	currere, cucurri, cursus	V	3	1		INTRANS	A	curr,curr,cucurr,curs	run/trot/gallop, hurry/hasten/speed, move/travel/proceed/flow swiftly/quickly	currō
 currax	gen. curracis	ADJ	3	1		POS	E	currax,currac	agile, quick, swift, lively; running fast (L+S); [laqueus ~ => running noose]	
@@ -15150,7 +15150,7 @@ daphne	daphnes	N	1	6	F	T	E	daphn,daphn	laurel-tree; bay-tree; daughter of river-
 daphnea	daphneae	N	1	8	F	T	N	daphne,daphne	precious stone (unidentified)	
 daphnia	daphniae	N	1	8	F	T	N	daphni,daphni	precious stone (unidentified)	
 daphnitis	daphnitidis	N	3	1	F	T	F	daphnitis,daphnitid	kind of casia/cinnamon resembling bay	
-	gen. 	ADJ	2	3		POS	N	daphnoid,daphnoid	epithet of spurge laurel Daphne laureola; kind of clematis (or cassia L+S)	
+daphnoides		ADJ	2	3		POS	N	daphnoid,daphnoid	epithet of spurge laurel Daphne laureola; kind of clematis (or cassia L+S)	
 daphnonis	daphnonos	N	3	9	M	T	E	daphnon,daphnon	grove of laurels	
 dapifer	dapiferi	N	2	3	M	P	I	dapifer,dapifer	servant who waited at tables	
 dapifex	dapificis	N	3	1	M	P	I	dapifex,dapific	servant who prepared food	
@@ -15161,8 +15161,8 @@ dapsilis	dapsile	ADJ	3	2		X	C	dapsil,dapsil,dapsili,dapsilissi	sumptuous, plenti
 dapsile		ADV	0	0		X	E	dapsile,dapsilius,dapsilissime	plentifully, copiously, abundantly; sumptuously, bountifully (L+S)	
 dapsiliter		ADV	0	0		POS	F	dapsiliter	plentifully, copiously, abundantly; sumptuously, bountifully (L+S)	
 dardanarius	dardanari	N	2	4	M	P	E	dardanari,dardanari	speculator; (in grain); forestaller (buys up goods before they reach market)	dardanārius
-	gen. 	ADJ	2	6		POS	F	dart,dart	name of membrane enclosing the testicles	
-	gen. 	ADJ	2	8		POS	F	dart,dart	name of membrane enclosing the testicles	
+dartos		ADJ	2	6		POS	F	dart,dart	name of membrane enclosing the testicles	
+darton		ADJ	2	8		POS	F	dart,dart	name of membrane enclosing the testicles	
 dasea	daseae	N	1	1	F	T	E	dase,dase	rough-breathing	dasēa
 dasia	dasiae	N	1	1	F	T	E	dasi,dasi	rough-breathing	
 dasypus	dasypodis	N	3	1	M	T	N	dasypus,dasypod	kind of hare; sort of rabbit (L+S)	
@@ -15277,8 +15277,8 @@ decarmino	decarminare, decarminavi, decarminatus	V	1	1		TRANS	F	decarmin,decarmi
 decarno	decarnare, decarnavi, decarnatus	V	1	1		TRANS	D	decarn,decarn,decarnav,decarnat	take off the flesh	dēcarnō
 decarpo	decarpere, decarpsi, decarptus	V	3	1		TRANS	E	decarp,decarp,decarps,decarpt	pluck, pull/tear/snip off, pick; cull; reap/procure/gather; catch/snatch; remove	decarpō
 decas	decadis	N	3	1	F	T	E	decas,decad	decade	
-	gen. 	ADJ	2	6		POS	F	decastyl,decastyl	decastyle, having ten columns	
-	gen. 	ADJ	2	8		POS	F	decastyl,decastyl	decastyle, having ten columns	
+decastylos		ADJ	2	6		POS	F	decastyl,decastyl	decastyle, having ten columns	
+decastylon		ADJ	2	8		POS	F	decastyl,decastyl	decastyle, having ten columns	
 decatressis	decatressis	N	3	3	M	P	I	decatressis,decatress	members (pl.) of collegium at Puteoli which held reunions on 13th of the month	
 decaulesco	decaulescere	V	3	1		INTRANS	N	decaulesc,decaulesc	form a stem; run to stalk	dēcaulescō
 dececro	dececrare, dececravi, dececratus	V	1	1		TRANS	E	dececr,dececr,dececrav,dececrat	consecrate, dedicate; assign/devote (to purpose/function); deify (person) (L+S)	dececrō
@@ -16043,7 +16043,7 @@ dendrachates	dendrachatae	N	1	7	F	T	N	dendrachat,dendrachat	kind of agate
 dendritis	dendritidis	N	3	1	F	T	N	dendritis,dendritid	precious stone (unidentified)	
 dendroforus	dendrofori	N	2	1	M	P	I	dendrofor,dendrofor	tree-bearer; (timber workers associated with Cybele/Attis); Silvanus; carpenter	
 dendroides	dendroidae	N	1	7	M	T	N	dendroid,dendroid	spurge (tithymalus); sea-spurge (tithymalis)	
-	gen. 	ADJ	2	3		POS	N	dendroid,dendroid	tree-like; (defining a botanical species)	
+dendroides		ADJ	2	3		POS	N	dendroid,dendroid	tree-like; (defining a botanical species)	
 dendrophorus	dendrophori	N	2	1	M	P	I	dendrophor,dendrophor	tree-bearer; (timber workers associated with Cybele/Attis); Silvanus; carpenter	
 denecalis	denecale	ADJ	3	2		POS	E	denecal,denecal	releasing from death; (days set aside for purification of family of deceased)	
 denego	denegare, denegavi, denegatus	V	1	1		TRANS	C	deneg,deneg,denegav,denegat	deny (fact/allegation); say that ... not; deny/refuse (favor/request)	dēnegō
@@ -16788,8 +16788,8 @@ diadochus	diadochi	N	2	1	M	T	I	diadoch,diadoch	successor, one who holds office b
 diadochos	diadochi	N	2	6	M	T	N	diadoch,diadoch	precious stone (kind of); jewel resembling beryl (L+S)	
 diadochos	diadochi	N	2	6	M	T	I	diadoch,diadoch	successor, one who holds office by right of succession	
 diadumenus	diadumena, diadumenum	ADJ	1	1		POS	E	diadumen,diadumen	engaged in tying one's hair in a band; wearing a diadem (L+S)	
-	gen. 	ADJ	2	6		POS	E	diadumen,diadumen	engaged in tying one's hair in a band	
-	gen. 	ADJ	2	8		POS	E	diadumen,diadumen	engaged in tying one's hair in a band	
+diadumenos		ADJ	2	6		POS	E	diadumen,diadumen	engaged in tying one's hair in a band	
+diadumenon		ADJ	2	8		POS	E	diadumen,diadumen	engaged in tying one's hair in a band	
 diaeresis	diaeresis	N	3	3	F	T	F	diaeresis,diaeres	distribution, separating diphthong/syllable in two pronounced connectively	
 diaeta	diaetae	N	1	1	F	T	C	diaet,diaet	room (house); cabin (ship); compartment (train); out building, annex; out house; diet, regimen; course of treatment, way/mode of living prescribed by physician	
 diaetarcha	diaetarchae	N	1	1	F	P	I	diaetarch,diaetarch	servant (female) in charge of the rooms in a house; maid	
@@ -16807,8 +16807,8 @@ diagonus	diagoni	N	2	1	M	T	E	diagon,diagon	diagonal line, line from one angle to
 diagon	diagonis	N	3	1	M	T	E	diagon,diagon	diagonal line, line from one angle to an opposite; (geometry)	
 diagonalis	diagonale	ADJ	3	2		POS	F	diagonal,diagonal	diagonal, from one angle to an opposite; (geometry)	diagōnālis
 diagonium	diagonii	N	2	2	N	T	F	diagoni,diagoni	diagonal line, line from one angle to an opposite; (geometry)	
-	gen. 	ADJ	2	6		POS	F	diagoni,diagoni	diagonal, from one angle to an opposite; (geometry)	
-	gen. 	ADJ	2	8		POS	F	diagoni,diagoni	diagonal, from one angle to an opposite; (geometry)	
+diagonios		ADJ	2	6		POS	F	diagoni,diagoni	diagonal, from one angle to an opposite; (geometry)	
+diagonion		ADJ	2	8		POS	F	diagoni,diagoni	diagonal, from one angle to an opposite; (geometry)	
 diagramma	diagrammatis	N	3	2	N	T	F	diagramma,diagrammat	diagram, figure; D:scale, gamut, range (music L+S)	
 diagrydium	diagrydii	N	2	2	N	T	F	diagrydi,diagrydi	juice of the plant scammones (Convolvulus Scammonia); (used as purgative)	
 diaiteon	diaitei	N	2	8	N	T	F	diaite,diaite	salve made of juice of willow	
@@ -16820,13 +16820,13 @@ dialectice	dialectices	N	1	6	F	T	C	dialectic,dialectic	dialectics, logic; art of
 dialecticus	dialectici	N	2	1	M	P	C	dialectic,dialectic	dialectician, logician; Academic philosopher; one who studies logic	
 dialecticum	dialectici	N	2	2	N	T	C	dialectic,dialectic	dialectics (pl.), logic; art of logic/reasoning; logic questions (L+S)	
 dialecticus	dialectica, dialecticum	ADJ	1	1		POS	C	dialectic,dialectic	dialectical, logical; reasoning (creatures); (dialectical method of Academy)	
-	gen. 	ADJ	2	1		POS	C	dialectic,dialectic	dialectical, logical; reasoning (creatures); (dialectical method of Academy)	
-	gen. 	ADJ	2	7		POS	C	dialectic,dialectic	dialectical, logical; reasoning (creatures); (dialectical method of Academy)	
-	gen. 	ADJ	2	8		POS	C	dialectic,dialectic	dialectical, logical; reasoning (creatures); (dialectical method of Academy)	
+dialectice		ADJ	2	1		POS	C	dialectic,dialectic	dialectical, logical; reasoning (creatures); (dialectical method of Academy)	dialecticē
+dialectice		ADJ	2	7		POS	C	dialectic,dialectic	dialectical, logical; reasoning (creatures); (dialectical method of Academy)	dialecticē
+dialecticon		ADJ	2	8		POS	C	dialectic,dialectic	dialectical, logical; reasoning (creatures); (dialectical method of Academy)	
 dialectice		ADV	0	0		POS	E	dialectice	dialectically; logically; according to the dialectical method	dialecticē
 dialepidos	dialepidi	N	2	6	F	T	F	dialepid,dialepid	unguent made with scales that fly from metal in hammering	
-	gen. 	ADJ	2	6		POS	N	dialeuc,dialeuc	partially white; intermixed with white (L+S); whitish	
-	gen. 	ADJ	2	8		POS	N	dialeuc,dialeuc	partially white; intermixed with white (L+S); whitish	
+dialeucos		ADJ	2	6		POS	N	dialeuc,dialeuc	partially white; intermixed with white (L+S); whitish	
+dialeucon		ADJ	2	8		POS	N	dialeuc,dialeuc	partially white; intermixed with white (L+S); whitish	
 dialion	dialii	N	2	8	N	T	F	diali,diali	heliotrope (plant)	
 dialibanum	dialibani	N	2	2	N	T	F	dialiban,dialiban	salve made with frankincense	
 dialogus	dialogi	N	2	1	M	T	D	dialog,dialog	discussion, philosophical conversation; dispute; composition in dialog form	
@@ -16841,8 +16841,8 @@ diameliton	diameliti	N	2	8	N	T	F	diamelit,diamelit	salve made of honey
 diameter	diametri	N	2	3	M	T	E	diameter,diametr	diameter; (geometry)	
 diametrum	diametri	N	2	2	N	T	E	diametr,diametr	loss; want of; that is wanting to the measure	
 diametros	diametri	N	2	6	F	T	E	diametr,diametr	diameter	
-	gen. 	ADJ	2	6		POS	F	diametr,diametr	diametral, of/related to diameter; diametric, diametrical (Whitaker)	
-	gen. 	ADJ	2	8		POS	F	diametr,diametr	diametral, of/related to diameter; diametric, diametrical (Whitaker)	
+diametros		ADJ	2	6		POS	F	diametr,diametr	diametral, of/related to diameter; diametric, diametrical (Whitaker)	
+diametron		ADJ	2	8		POS	F	diametr,diametr	diametral, of/related to diameter; diametric, diametrical (Whitaker)	
 diametralis	diametrale	ADJ	3	2		POS	E	diametral,diametral	diametrical, diametric; (geometry)	
 diametricalis	diametricale	ADJ	3	2		POS	F	diametrical,diametrical	diametrical, diametric; (geometry)	
 diamisyos	diamisyi	N	2	6	F	T	F	diamisy,diamisy	salve made of misy (copper ore/pyrite)	
@@ -16876,8 +16876,8 @@ diastema	diastematis	N	3	2	N	T	E	diastema,diastemat	space; distance; interval (L
 diastematicus	diastematica, diastematicum	ADJ	1	1		POS	E	diastematic,diastematic	having pauses/spaces/intervals	
 diastole	diastoles	N	1	6	F	T	E	diastol,diastol	distole, mark indicating separation or words; comma	
 diastoleus	diastolei	N	2	1	M	P	F	diastole,diastole	auditor of accounts	
-	gen. 	ADJ	2	6		POS	F	diastyl,diastyl	diastyle, having columns at wide intervals; (intervals of 3-4 diameters OED)	
-	gen. 	ADJ	2	8		POS	F	diastyl,diastyl	diastyle, having columns at wide intervals; (intervals of 3-4 diameters OED)	
+diastylos		ADJ	2	6		POS	F	diastyl,diastyl	diastyle, having columns at wide intervals; (intervals of 3-4 diameters OED)	
+diastylon		ADJ	2	8		POS	F	diastyl,diastyl	diastyle, having columns at wide intervals; (intervals of 3-4 diameters OED)	
 diasyrmos	diasyrmi	N	2	6	M	T	F	diasyrm,diasyrm	mocking; reviling; disparagement,  ridicule (as rhetorical ploy)	
 diasyrticus	diasyrtica, diasyrticum	ADJ	1	1		POS	F	diasyrtic,diasyrtic	mocking; reviling; disparaging,  ridiculing	
 diasyrtice		ADV	0	0		POS	F	diasyrtice	mockingly; disparagingly	
@@ -16889,8 +16889,8 @@ diatoichum	diatoichi	N	2	2	N	T	F	diatoich,diatoich	brick-work (sort of)
 diatonum	diatoni	N	2	2	N	T	E	diaton,diaton	diatonic scale; natural/diatonic series of notes without break (L+S)	
 diatonon	diatoni	N	2	8	N	T	E	diaton,diaton	diatonic scale; natural/diatonic series of notes without break (L+S)	
 diatonus	diatona, diatonum	ADJ	1	1		POS	E	diaton,diaton	band-stones (w/lateres, stones/bricks which run through to bind wall)	
-	gen. 	ADJ	2	6		POS	F	diaton,diaton	diatonic; (music scale)	
-	gen. 	ADJ	2	8		POS	F	diaton,diaton	diatonic; (music scale)	
+diatonos		ADJ	2	6		POS	F	diaton,diaton	diatonic; (music scale)	
+diatonon		ADJ	2	8		POS	F	diaton,diaton	diatonic; (music scale)	
 diatonicon	diatonici	N	2	8	N	T	N	diatonic,diatonic	masonry filled in with rubble; (band-stone wall binding)	
 diatonicus	diatonica, diatonicum	ADJ	1	1		POS	N	diatonic,diatonic	banding/stretching through; (w/lateres, band-stone wall binding)	
 diatonicus	diatonica, diatonicum	ADJ	1	1		POS	F	diatonic,diatonic	diatonic; (music)	
@@ -16930,8 +16930,8 @@ dichalcum	dichalci	N	2	2	N	T	F	dichalc,dichalc	coin; (1/4 or 1/5 obolus)
 dichomenion	dichomenii	N	2	8	N	T	F	dichomeni,dichomeni	plant (of some kind)	
 dichoneutus	dichoneuta, dichoneutum	ADJ	1	1		POS	F	dichoneut,dichoneut	adulterated; recast	
 dichoreus	dichorei	N	2	1	M	P	F	dichore,dichore	double trochee/choree, metrical foot of two chorees/trochees (_U_U)	
-	gen. 	ADJ	2	6		POS	E	dichotom,dichotom	halved; cut in two	
-	gen. 	ADJ	2	8		POS	E	dichotom,dichotom	halved; cut in two	
+dichotomos		ADJ	2	6		POS	E	dichotom,dichotom	halved; cut in two	
+dichotomon		ADJ	2	8		POS	E	dichotom,dichotom	halved; cut in two	
 dichotomia	dichotomiae	N	1	1	F	T	E	dichotomi,dichotomi	dichotomy	
 dichronus	dichrona, dichronum	ADJ	1	1		POS	F	dichron,dichron	common in quantity; common (of two quantities L+S)	
 dicibulum	dicibuli	N	2	2	N	T	E	dicibul,dicibul	chatter (pl.); idle talk	
@@ -16957,8 +16957,8 @@ dictatorius	dictatoria, dictatorium	ADJ	1	1		POS	E	dictatori,dictatori	dictatori
 dictatrix	dictatricis	N	3	1	F	P	C	dictatrix,dictatric	dictatress, dictatrix, female dictator; (facetious); mistress (Cas)	dictātrix
 dictatura	dictaturae	N	1	1	F	T	D	dictatur,dictatur	dictatorship, office of dictator	dictātūra
 dicterium	dicterii	N	2	2	N	T	E	dicteri,dicteri	joke, witticism; witty saying (L+S); bon mot	
-	gen. 	ADJ	2	6		POS	E	dictic,dictic	pointing; demonstrative	
-	gen. 	ADJ	2	8		POS	E	dictic,dictic	pointing; demonstrative	
+dicticos		ADJ	2	6		POS	E	dictic,dictic	pointing; demonstrative	
+dicticon		ADJ	2	8		POS	E	dictic,dictic	pointing; demonstrative	
 dictio	dictionis	N	3	1	F	T	B	dictio,diction	speaking/saying/uttering (action); declaration of judgment/penalty; prediction; public speaking; method/style/form of speaking; inflection; delivery/speech	dictiō
 dictionarium	dictionarii	N	2	2	N	T	E	dictionari,dictionari	dictionary	
 dictiosus	dictiosa, dictiosum	ADJ	1	1		POS	F	dictios,dictios	witty; facetious (L+S); satirical	dictiōsus
@@ -16989,9 +16989,9 @@ diesis	diesis	N	3	3	F	T	E	diesis,dies	quarter tone; first audible note of instru
 dieteris	dieteridis	N	3	1	F	T	F	dieteris,dieterid	period of two years	dietēris
 dietim		ADV	0	0		POS	D	dietim	daily; day-by-day	
 diezeugmenon	diezeugmeni	N	2	8	N	T	E	diezeugmen,diezeugmen	separation of equals/equal circumstances; two tetrachords (pl.) forming a scale	
-	gen. 	ADJ	2	1		POS	F	diezeugmen,diezeugmen	disjunct; separate	
-	gen. 	ADJ	2	7		POS	F	diezeugmen,diezeugmen	disjunct; separate	
-	gen. 	ADJ	2	8		POS	F	diezeugmen,diezeugmen	disjunct; separate	
+diezeugmene		ADJ	2	1		POS	F	diezeugmen,diezeugmen	disjunct; separate	
+diezeugmene		ADJ	2	7		POS	F	diezeugmen,diezeugmen	disjunct; separate	
+diezeugmenon		ADJ	2	8		POS	F	diezeugmen,diezeugmen	disjunct; separate	
 diezeuxisis	diezeuxos	N	3	9	F	T	F	diezeuxis,diezeux	diezeuxis note; note equal to nete-diezeugmenon	
 diffamo	diffamare, diffamavi, diffamatus	V	1	1		TRANS	D	diffam,diffam,diffamav,diffamat	defame, slander; spread news of, publish abroad/widely, publish/divulge (L+S)	diffāmō
 diffamatus	diffamata, diffamatum	ADJ	1	1		X	E	diffamat,diffamat,diffamati,diffamatissi	notorious; widely known; defamed/maligned (Bee), given a bad name; spread about	
@@ -17250,7 +17250,7 @@ dionymus	dionyma, dionymum	ADJ	1	1		POS	F	dionym,dionym	with/having a double nam
 Dionysus	Dionysi	N	2	1	M	N	D	Dionys,Dionys	Dionysus (Greek long y); Bacchus (Roman); god of wine	Dionȳsus
 Dionysius	Dionysi	N	2	4	M	N	D	Dionysi,Dionysi	Dionysius (long y); (of Syracuse); Dennis (Ecc); St Dennis of Paris	Dionȳsius
 dionysonymphas	dionysonymphados	N	3	7	F	T	N	dionysonymphas,dionysonymphad	plant (unknown); (first y long); (also called casignete)	dionȳsonymphas
-	gen. 	ADJ	2	3		POS	N	diopet,diopet	fallen from the sky/heaven; [~ rana => rain-frog]	
+diopetes		ADJ	2	3		POS	N	diopet,diopet	fallen from the sky/heaven; [~ rana => rain-frog]	
 diopetes	diopetis	N	3	3	M	T	N	diopetes,diopet	something fallen from the sky/heaven	diopetēs
 dioptra	dioptrae	N	1	1	F	T	E	dioptr,dioptr	surveying/optical instrument (used for measuring levels/heights)	
 dioptrica	dioptricae	N	1	1	F	T	E	dioptric,dioptric	dioptric; diopter; (lens) focal length one meter; (2 ~ -> half meter)	
@@ -17260,7 +17260,7 @@ dioryz	diorygis	N	3	6	F	T	F	dioryz,dioryg	channel; trench; canal
 diota	diotae	N	1	1	F	T	F	diot,diot	two-handled (wine) jar/vessel; wine-jar (L+S)	
 Diovis	Diovis	N	3	3	M	N	E	Diovis,Diov	Jupiter/Jove; (Italian sky god); (supreme being); heavens/sky (poetic)	
 diox	diocis	N	3	1	M	T	F	diox,dioc	fish; (from Black Sea)	
-	gen. 	ADJ	2	3		POS	N	diphryg,diphryg	designation of a slag formed in copper smelting	
+diphryges		ADJ	2	3		POS	N	diphryg,diphryg	designation of a slag formed in copper smelting	
 diphryges	diphrygis	N	3	3	F	T	E	diphryges,diphryg	copper-smelting furnace slag	diphrygēs
 diphthongus	diphthongi	N	2	1	F	T	F	diphthong,diphthong	diphthong	
 diphyes	diphyis	N	3	3	F	T	N	diphyes,diphy	precious stone (unknown)	diphyēs
@@ -17280,8 +17280,8 @@ dipondiarius	dipondiaria, dipondiarium	ADJ	1	1		POS	E	dipondiari,dipondiari	wort
 dipsacos	dipsaci	N	2	6	F	T	N	dipsac,dipsac	plant of teasel family; (of genus Dipsacus)	
 dipsas	dipsadis	N	3	1	F	T	D	dipsas,dipsad	snake (whose bite provokes thirst); (as name "thirsty woman")	
 dipteros	dipteri	N	2	6	F	T	F	dipter,dipter	having double row of columns all around; with two wings (L+S)	
-	gen. 	ADJ	2	6		POS	F	dipter,dipter	having double row of columns all around; with two wings (L+S)	
-	gen. 	ADJ	2	8		POS	F	dipter,dipter	having double row of columns all around; with two wings (L+S)	
+dipteros		ADJ	2	6		POS	F	dipter,dipter	having double row of columns all around; with two wings (L+S)	
+dipteron		ADJ	2	8		POS	F	dipter,dipter	having double row of columns all around; with two wings (L+S)	
 diptherias	diptheriae	N	1	8	M	T	F	diptheri,diptheri	tough skin, goatskin; old man	
 dipthongus	dipthongi	N	2	1	F	T	F	dipthong,dipthong	diphthong	
 diptotum	diptoti	N	2	2	N	T	E	diptot,diptot	nouns (usu. pl.) having only two cases	
@@ -17551,8 +17551,8 @@ distentio	distentionis	N	3	1	F	T	E	distentio,distention	spasm; distortion	disten
 distermino	disterminare, disterminavi, disterminatus	V	1	1		TRANS	C	distermin,distermin,disterminav,disterminat	divide from, serve as boundary; divide up; mark off w/boundary; separate from	disterminō
 distichon	distichi	N	2	8	N	T	E	distich,distich	couplet, two line poem/verse	
 distichus	disticha, distichum	ADJ	1	1		POS	F	distich,distich	consisting of two lines (verse); having two longitudinal rows of grain	
-	gen. 	ADJ	2	6		POS	E	distich,distich	consisting of two lines (verse); having two longitudinal rows of grain	
-	gen. 	ADJ	2	8		POS	E	distich,distich	consisting of two lines (verse); having two longitudinal rows of grain	
+distichos		ADJ	2	6		POS	E	distich,distich	consisting of two lines (verse); having two longitudinal rows of grain	
+distichon		ADJ	2	8		POS	E	distich,distich	consisting of two lines (verse); having two longitudinal rows of grain	
 distillo	distillare, distillavi, distillatus	V	1	1		X	C	distill,distill,distillav,distillat	drip/trickle down; wet/sprinkle; distill; have dripping off; fall bit by bit	distillō
 distillatio	distillationis	N	3	1	F	T	D	distillatio,distillation	cold/rheum/catarrh; runny nose/eyes; bodily fluid; abcess; distillation (Cal)	distillatiō
 distimulo	distimulare, distimulavi, distimulatus	V	1	1		TRANS	F	distimul,distimul,distimulav,distimulat	goad hard/on; stimulate (L+S)	distimulō
@@ -18543,13 +18543,13 @@ epitonium	epitonii	N	2	2	N	T	E	epitoni,epitoni	faucet
 epitrachelion	epitrachelii	N	2	8	N	T	F	epitracheli,epitracheli	stole	
 epitritos	epitriti	N	2	6	M	T	E	epitrit,epitrit	epitrite, metrical foot with one short and three longs	
 epitritus	epitrita, epitritum	ADJ	1	1		POS	E	epitrit,epitrit	four-thirds, having ratio 4:3	
-	gen. 	ADJ	2	6		POS	E	epitrit,epitrit	four-thirds, having ratio 4:3	
-	gen. 	ADJ	2	8		POS	E	epitrit,epitrit	four-thirds, having ratio 4:3	
+epitritos		ADJ	2	6		POS	E	epitrit,epitrit	four-thirds, having ratio 4:3	
+epitriton		ADJ	2	8		POS	E	epitrit,epitrit	four-thirds, having ratio 4:3	
 epitropous	epitropoi	N	2	1	M	P	E	epitropo,epitropo	factor; steward	
 epizootia	epizootiae	N	1	1	F	T	E	epizooti,epizooti	epizootic disease, one temporarily prevalent among animals; (cattle plague)	
 epogdous	epogdoa, epogdoum	ADJ	1	1		POS	E	epogdo,epogdo	nine-eighths; (music); whole and eighth	
-	gen. 	ADJ	2	6		POS	E	epogdo,epogdo	nine-eighths; (music); whole and eighth	
-	gen. 	ADJ	2	8		POS	E	epogdo,epogdo	nine-eighths; (music); whole and eighth	
+epogdoos		ADJ	2	6		POS	E	epogdo,epogdo	nine-eighths; (music); whole and eighth	
+epogdoon		ADJ	2	8		POS	E	epogdo,epogdo	nine-eighths; (music); whole and eighth	
 epops	epopis	N	3	1	M	T	E	epops,epop	hoopoe, bird of family Upupidae	
 Eporedorix	Eporedorigis	N	3	1	M	N	D	Eporedorix,Eporedorig	Eporedorix; (Aedui Gaul)	
 epos		N	3	2	N	T	D	epos	epic poem (only in NOM and ACC S)	
@@ -21065,9 +21065,9 @@ haereticus	haeretici	N	2	1	M	P	D	haeretic,haeretic	heretic; teacher of false doc
 haereticus	haeretica, haereticum	ADJ	1	1		POS	D	haeretic,haeretic	heretical, of/belonging to heretical religious doctrines	
 haesito	haesitare, haesitavi, haesitatus	V	1	1		X	D	haesit,haesit,haesitav,haesitat	stick hesitate, be undecided; be stuck	haesitō
 haesitatio	haesitationis	N	3	1	F	T	F	haesitatio,haesitation	hesitation, hesitating; stammering; resolution	haesitātiō
-	gen. hagiae	ADJ	2	2		POS	F	hagi,hagi	holy (Greek)	
-	gen. 	ADJ	2	7		POS	F	hagi,hagi	holy (Greek)	
-	gen. 	ADJ	2	8		POS	F	hagi,hagi	holy (Greek)	
+hagia		ADJ	2	2		POS	F	hagi,hagi	holy (Greek)	
+hagie		ADJ	2	7		POS	F	hagi,hagi	holy (Greek)	
+hagion		ADJ	2	8		POS	F	hagi,hagi	holy (Greek)	
 hagiographus	hagiographi	N	2	1	M	P	F	hagiograph,hagiograph	sacred/holy writer; hagiographer (Cal); author of lives of Saints	
 hagiographus	hagiographa, hagiographum	ADJ	1	1		POS	E	hagiograph,hagiograph	of/concerning sacred/holy writings	
 hagiographia	hagiographiae	N	1	1	F	T	F	hagiographi,hagiographi	hagiography, lives of saints; sacred/holy writing	
@@ -21227,8 +21227,8 @@ hemicyclium	hemicyclii	N	2	2	N	T	E	hemicycli,hemicycli	semicircle (of seats)
 hemiditonus	hemiditoni	N	2	1	M	T	E	hemiditon,hemiditon	hemiditone, half ditone; minor third	
 hemina	heminae	N	1	1	F	T	E	hemin,hemin	measure of capacity; (about half a pint)	Hēmīna
 heminarium	heminarii	N	2	2	N	T	F	heminari,heminari	quarter pint, half hemina, quarter sextarius; vessel/present of that measure	
-	gen. 	ADJ	2	6		POS	F	hemioli,hemioli	one-and-a-half; consisting of three halves as much	
-	gen. 	ADJ	2	8		POS	F	hemioli,hemioli	one-and-a-half; consisting of three halves as much	
+hemiolios		ADJ	2	6		POS	F	hemioli,hemioli	one-and-a-half; consisting of three halves as much	
+hemiolion		ADJ	2	8		POS	F	hemioli,hemioli	one-and-a-half; consisting of three halves as much	
 hemisphaerium	hemisphaerii	N	2	2	N	T	C	hemisphaeri,hemisphaeri	hemisphere; half globe; hemispherical sundial	
 hemisphaerion	hemisphaerii	N	2	8	N	T	C	hemisphaeri,hemisphaeri	hemisphere; half globe; hemispherical sundial	
 hemitonium	hemitonii	N	2	2	N	T	E	hemitoni,hemitoni	semi-tone; interval of halftone; [foramina ~iorum => holes for catapult ropes]	
@@ -21344,9 +21344,9 @@ hiemps	hiemis	N	3	1	F	T	D	hiemps,hiem	winter, winter time; rainy season; cold, f
 hiems	hiemis	N	3	1	F	T	A	hiems,hiem	winter, winter time; rainy season; cold, frost; storm, stormy weather	
 hiera	hierae	N	1	1	F	T	F	hier,hier	drawn contest; (the prize being awarded to a god)	
 hierus	hiera, hierum	ADJ	1	1		POS	E	hier,hier	sacred/supernatural; [hiera botane => vervain, medicinal/sacred plant]	
-	gen. hierae	ADJ	2	2		POS	E	hier,hier	sacred/supernatural; (Greek)	
-	gen. 	ADJ	2	7		POS	E	hier,hier	sacred/supernatural; (Greek)	
-	gen. 	ADJ	2	8		POS	E	hier,hier	sacred/supernatural; (Greek)	
+hiera		ADJ	2	2		POS	E	hier,hier	sacred/supernatural; (Greek)	
+hiere		ADJ	2	7		POS	E	hier,hier	sacred/supernatural; (Greek)	
+hieron		ADJ	2	8		POS	E	hier,hier	sacred/supernatural; (Greek)	
 hierarcha	hierarchae	N	1	1	M	P	E	hierarch,hierarch	bishop; hierarch, member of hierarchy	
 hierarchia	hierarchiae	N	1	1	F	T	E	hierarchi,hierarchi	hierarchy; governing body of Church	
 hierarchicus	hierarchica, hierarchicum	ADJ	1	1		POS	C	hierarchic,hierarchic	hierarchal; concerning/belonging to/coming from holy authority/hierarchy	
@@ -23946,11 +23946,11 @@ ischiadicus	ischiadica, ischiadicum	ADJ	1	1		POS	F	ischiadic,ischiadic	of hip-go
 isicium	isicii	N	2	2	N	T	F	isici,isici	stuffing; minced meat	
 Islamicus	Islamica, Islamicum	ADJ	1	1		POS	E	Islamic,Islamic	Islamic	
 Islamismus	Islamismi	N	2	1	M	T	E	Islamism,Islamism	Islam	
-	gen. 	ADJ	2	3		POS	E	isochel,isochel	isosceles (triangle); having two equal sides	
+isocheles		ADJ	2	3		POS	E	isochel,isochel	isosceles (triangle); having two equal sides	
 isochronus	isochrona, isochronum	ADJ	1	1		POS	E	isochron,isochron	isochronous; of equal duration; taking place at the same time	
 isochronismus	isochronismi	N	2	1	M	T	E	isochronism,isochronism	isochronism; taking place in equal time; P:w/equal time between stresses	
-	gen. 	ADJ	2	3		POS	E	isoscel,isoscel	isosceles (triangle); having two equal sides	
-	gen. 	ADJ	2	3		POS	E	isoscell,isoscell	isosceles (triangle); having two equal sides	
+isosceles		ADJ	2	3		POS	E	isoscel,isoscel	isosceles (triangle); having two equal sides	
+isoscelles		ADJ	2	3		POS	E	isoscell,isoscell	isosceles (triangle); having two equal sides	
 Israel	Israelis	N	3	1	M	N	E	Israel,Israel	Israel/Jacob; Israelites, decedents of Israel; people of God	Isrāel
 Israelita	Israelitae	N	1	1	M	G	E	Israelit,Israelit	Israelite	
 Israelitis	Israelitidis	N	3	1	F	P	E	Israelitis,Israelitid	Israelite woman	
@@ -26282,8 +26282,8 @@ monogenesis	monogenesis	N	3	3	F	T	E	monogenesis,monogenes	monogenesis; origin fr
 monogenesis	monogenesos	N	3	7	F	T	E	monogenesis,monogenes	monogenesis; origin from one pair	
 monogerminalis	monogerminale	ADJ	3	2		POS	E	monogerminal,monogerminal	monogerminal; monovular; of identical twins (from same egg)	
 monogrammus	monogramma, monogrammum	ADJ	1	1		POS	E	monogramm,monogramm	sketched in outline; insubstantial, shadowy; jasper marked w/single line	
-	gen. 	ADJ	2	6		POS	E	monogramm,monogramm	sketched in outline; insubstantial, shadowy; jasper marked w/single line	
-	gen. 	ADJ	2	8		POS	E	monogramm,monogramm	sketched in outline; insubstantial, shadowy; jasper marked w/single line	
+monogrammos		ADJ	2	6		POS	E	monogramm,monogramm	sketched in outline; insubstantial, shadowy; jasper marked w/single line	
+monogrammon		ADJ	2	8		POS	E	monogramm,monogramm	sketched in outline; insubstantial, shadowy; jasper marked w/single line	
 monographia	monographiae	N	1	1	F	T	E	monographi,monographi	monograph	
 monomachia	monomachiae	N	1	1	F	T	E	monomachi,monomachi	duel	
 monometer	monometra, monometrum	ADJ	1	2		POS	F	monometer,monometr	monometric; of one meter	
@@ -26613,9 +26613,9 @@ mysticus	mystica, mysticum	ADJ	1	1		POS	D	mystic,mystic	of/belonging to/used in 
 mystice		ADV	0	0		POS	F	mystice	mystically	mysticē
 mythus	mythi	N	2	1	M	T	E	myth,myth	myth; fable	
 mythos	mythi	N	2	6	M	T	E	myth,myth	myth; fable	
-	gen. 	ADJ	2	1		POS	F	mythic,mythic	mythic; of myth or fable; fabulous (L+S); mythical	
-	gen. 	ADJ	2	7		POS	F	mythic,mythic	mythic; of myth or fable; fabulous (L+S); mythical	
-	gen. 	ADJ	2	8		POS	F	mythic,mythic	mythic; of myth or fable; fabulous (L+S); mythical	
+mythice		ADJ	2	1		POS	F	mythic,mythic	mythic; of myth or fable; fabulous (L+S); mythical	
+mythice		ADJ	2	7		POS	F	mythic,mythic	mythic; of myth or fable; fabulous (L+S); mythical	
+mythicon		ADJ	2	8		POS	F	mythic,mythic	mythic; of myth or fable; fabulous (L+S); mythical	
 mythistoria	mythistoriae	N	1	1	F	T	F	mythistori,mythistori	fabulous narrative; tall tale	
 mythistoricus	mythistorica, mythistoricum	ADJ	1	1		POS	F	mythistoric,mythistoric	fabulous; mixed with fable	
 mythologia	mythologiae	N	1	1	F	T	F	mythologi,mythologi	mythological; of/belonging to mythology	
@@ -27533,8 +27533,8 @@ ocissimus	ocissima, ocissimum	ADJ	0	0		SUPER	D	ocissi	swiftest, most speedy/rapi
 ocrea	ocreae	N	1	1	F	T	D	ocre,ocre	greave, armor for leg below the knee; leg-covering	ōcrea
 ocreatus	ocreata, ocreatum	ADJ	1	1		POS	E	ocreat,ocreat	wearing greaves (armor for leg below the knee)	ōcreātus
 Oct	indecl.	ADJ	9	8		POS	D	Oct	October (month/mensis understood); abb. Oct.	
-	gen. 	ADJ	2	6		POS	F	octachord,octachord	octachord; 8-stringed	
-	gen. 	ADJ	2	8		POS	F	octachord,octachord	octachord; 8-stringed	
+octachordos		ADJ	2	6		POS	F	octachord,octachord	octachord; 8-stringed	
+octachordon		ADJ	2	8		POS	F	octachord,octachord	octachord; 8-stringed	
 octaedros	octaedri	N	2	6	C	T	F	octaedr,octaedr	octahedron	
 Octavius	Octavii	N	2	1	M	N	D	Octavi,Octavi	Octavius; name of Roman gens	Octāvius
 octavodecem		NUM	2	0		X	E	octavodecem,octavodecim,octavoden,octavidec	eighteen	
@@ -27553,8 +27553,8 @@ octoginta		NUM	2	0		X	B	octoginta,octogesim,octogen,octog	eighty	octōginta
 octoiugis	octoiuge	ADJ	3	2		POS	E	octoiug,octoiug	yoked eight together	
 octonarius	octonaria, octonarium	ADJ	1	1		POS	E	octonari,octonari	consisting of eight together	octōnārius
 octophoron	octophori	N	2	8	N	T	E	octophor,octophor	litter carried	
-	gen. 	ADJ	2	6		POS	E	octophor,octophor	borne by eight	
-	gen. 	ADJ	2	8		POS	E	octophor,octophor	borne by eight	
+octophoros		ADJ	2	6		POS	E	octophor,octophor	borne by eight	
+octophoron		ADJ	2	8		POS	E	octophor,octophor	borne by eight	
 octuplum	octupli	N	2	2	N	T	E	octupl,octupl	eightfold penalty	
 octuplus	octupla, octuplum	ADJ	1	1		POS	E	octupl,octupl	eightfold	
 octuplicatus	octuplicata, octuplicatum	ADJ	1	1		POS	E	octuplicat,octuplicat	increased eightfold	octuplicātus
@@ -27759,8 +27759,8 @@ opinitas	opinitatis	N	3	1	F	T	D	opinitas,opinitat	abundance	opinitās
 opiparus	opipara, opiparum	ADJ	1	1		POS	E	opipar,opipar	splendid, rich, sumptuous	
 opipare		ADV	0	0		POS	E	opipare	splendidly, richly, sumptuously	opiparē
 opisthotonos	opisthotoni	N	2	6	F	T	E	opisthoton,opisthoton	opisthotonos, body-curving disease; (spasms arch body backward); ~ tetanus	
-	gen. 	ADJ	2	6		POS	E	opisthoton,opisthoton	curved backwards; drawn backwards	
-	gen. 	ADJ	2	8		POS	E	opisthoton,opisthoton	curved backwards; drawn backwards	
+opisthotonos		ADJ	2	6		POS	E	opisthoton,opisthoton	curved backwards; drawn backwards	
+opisthotonon		ADJ	2	8		POS	E	opisthoton,opisthoton	curved backwards; drawn backwards	
 opitulor	opitulari, opitulatus sum	V	1	1		DEP	D	opitul,opitul,-,opitulat	bring aid to; help; bring relief to	
 opitulatrix	opitulatricis	N	3	1	F	P	F	opitulatrix,opitulatric	female-helper(JFW)	
 opopanax	opopanacis	N	3	1	M	T	E	opopanax,opopanac	Opopanax plant, supposed to heal all diseases; panacea, heal-all	
@@ -27918,9 +27918,9 @@ organalis	organale	ADJ	3	2		POS	F	organal,organal	organ-; of/pertaining to organ
 organarius	organarii	N	2	1	M	P	E	organari,organari	organist	organārius
 organicus	organici	N	2	1	M	P	E	organic,organic	musician, who plays musical instrument	
 organicus	organica, organicum	ADJ	1	1		POS	D	organic,organic	instrumental; concerned with or employing mechanical device or instrument; organic	
-	gen. organicae	ADJ	2	2		POS	F	organic,organic	instrumental; concerned with or employing mechanical device or instrument	
-	gen. 	ADJ	2	7		POS	F	organic,organic	instrumental; concerned with or employing mechanical device or instrument	
-	gen. 	ADJ	2	8		POS	F	organic,organic	instrumental; concerned with or employing mechanical device or instrument	
+organica		ADJ	2	2		POS	F	organic,organic	instrumental; concerned with or employing mechanical device or instrument	
+organice		ADJ	2	7		POS	F	organic,organic	instrumental; concerned with or employing mechanical device or instrument	
+organicon		ADJ	2	8		POS	F	organic,organic	instrumental; concerned with or employing mechanical device or instrument	
 organismus	organismi	N	2	1	M	T	E	organism,organism	organism	
 organista	organistae	N	1	1	M	P	E	organist,organist	organist	
 organizo	organizare, organizavi, organizatus	V	1	1		X	E	organiz,organiz,organizav,organizat	organize	organizō
@@ -28291,10 +28291,10 @@ paragauda	paragaudae	N	1	1	F	T	F	paragaud,paragaud	lace-border; laced garment
 paragoge	paragoges	N	1	6	F	T	F	paragog,paragog	word-lengthening; paragoge, addition of letter/syllable to word (for emphasis)	
 paragraphus	paragraphi	N	2	1	M	T	F	paragraph,paragraph	paragraph; paragraph-mark	
 paragraphum	paragraphi	N	2	2	N	T	F	paragraph,paragraph	paragraph; paragraph-mark	
-	gen. paraliae	ADJ	2	2		POS	N	parali,parali	seaside-growing (Pliny); that grows by the sea	
-	gen. 	ADJ	2	6		POS	N	parali,parali	seaside-growing (Pliny); that grows by the sea	
-	gen. 	ADJ	2	7		POS	N	parali,parali	seaside-growing (Pliny); that grows by the sea	
-	gen. 	ADJ	2	8		POS	N	parali,parali	seaside-growing (Pliny); that grows by the sea	
+paralia		ADJ	2	2		POS	N	parali,parali	seaside-growing (Pliny); that grows by the sea	
+paralios		ADJ	2	6		POS	N	parali,parali	seaside-growing (Pliny); that grows by the sea	
+paralie		ADJ	2	7		POS	N	parali,parali	seaside-growing (Pliny); that grows by the sea	
+paralion		ADJ	2	8		POS	N	parali,parali	seaside-growing (Pliny); that grows by the sea	
 parallaxis	parallaxis	N	3	3	F	T	E	parallaxis,parallax	parallax	
 parallelus	paralleli	N	2	1	M	T	E	parallel,parallel	parallel (geography)	
 parallelus	parallela, parallelum	ADJ	1	1		POS	F	parallel,parallel	parallel (lines)	
@@ -28975,8 +28975,8 @@ peripneumonicus	peripneumonici	N	2	1	M	P	F	peripneumonic,peripneumonic	consumpti
 peripneumonicus	peripneumonica, peripneumonicum	ADJ	1	1		POS	F	peripneumonic,peripneumonic	consumptive	
 peripsema	peripsematis	N	3	2	N	T	E	peripsema,peripsemat	refuse; filth; offscouring (that which comes off in cleaning)	
 peripsima	peripsimatis	N	3	2	N	T	E	peripsima,peripsimat	refuse; filth; offscouring (that which comes off in cleaning)	
-	gen. 	ADJ	2	6		POS	D	peripter,peripter	having single row of columns all around	
-	gen. 	ADJ	2	8		POS	D	peripter,peripter	having single row of columns all around	
+peripteros		ADJ	2	6		POS	D	peripter,peripter	having single row of columns all around	
+peripteron		ADJ	2	8		POS	D	peripter,peripter	having single row of columns all around	
 periratus	perirata, periratum	ADJ	1	1		POS	E	perirat,perirat	very angry	perīrātus
 periscelis	periscelidos	N	3	7	F	T	E	periscelis,periscelid	garter, anklet, leg-band	
 peristasis	peristasis	N	3	3	F	T	D	peristasis,peristas	subject; theme	
@@ -29365,8 +29365,8 @@ phasma	phasmatis	N	3	2	N	T	E	phasma,phasmat	ghost, specter
 pherecratus	pherecrata, pherecratum	ADJ	1	1		POS	F	pherecrat,pherecrat	Pherecratian; kind of Greek verse	
 phiala	phialae	N	1	1	F	T	E	phial,phial	drinking vessel; a bowl, saucer	
 phiditium	phiditii	N	2	2	N	T	F	phiditi,phiditi	Spartan public meal	
-	gen. 	ADJ	2	6		POS	F	philargyr,philargyr	fond of money	
-	gen. 	ADJ	2	8		POS	F	philargyr,philargyr	fond of money	
+philargyros		ADJ	2	6		POS	F	philargyr,philargyr	fond of money	
+philargyron		ADJ	2	8		POS	F	philargyr,philargyr	fond of money	
 philargyria	philargyriae	N	1	1	F	T	E	philargyri,philargyri	love of money; (Erasmus)	
 philatelia	philateliae	N	1	1	F	T	E	philateli,philateli	philately	
 philatelista	philatelistae	N	1	1	M	P	E	philatelist,philatelist	philatelist	
@@ -29441,9 +29441,9 @@ physice	physices	N	1	6	F	T	D	physic,physic	physics	physicē
 physicus	physici	N	2	1	M	P	C	physic,physic	physicist, natural philosopher; natural scientist	
 physicum	physici	N	2	2	N	T	C	physic,physic	physics (pl.), natural science	
 physicus	physica, physicum	ADJ	1	1		POS	C	physic,physic	pertaining/relating to physics/natural science/physical nature; natural, inborn	
-	gen. 	ADJ	2	1		POS	D	physic,physic	pertaining/relating to physics/natural science/physical nature; natural, inborn	
-	gen. 	ADJ	2	7		POS	D	physic,physic	pertaining/relating to physics/natural science/physical nature; natural, inborn	
-	gen. 	ADJ	2	8		POS	D	physic,physic	pertaining/relating to physics/natural science/physical nature; natural, inborn	
+physice		ADJ	2	1		POS	D	physic,physic	pertaining/relating to physics/natural science/physical nature; natural, inborn	physicē
+physice		ADJ	2	7		POS	D	physic,physic	pertaining/relating to physics/natural science/physical nature; natural, inborn	physicē
+physicon		ADJ	2	8		POS	D	physic,physic	pertaining/relating to physics/natural science/physical nature; natural, inborn	
 physice		ADV	0	0		POS	D	physice	from the scientific/natural science point of view	physicē
 physiculo	physiculare, physiculavi, physiculatus	V	1	1		TRANS	E	physicul,physicul,physiculav,physiculat	prophesy, foresee, divine	physiculō
 physiognomon	physiognomonis	N	3	1	M	P	E	physiognomon,physiognomon	physiognomist, one who reads character/foretells destiny from the face	
@@ -31024,7 +31024,7 @@ prothoplastus	prothoplasti	N	2	1	M	P	D	prothoplast,prothoplast	first created man
 prothyrum	prothyri	N	2	2	N	T	E	prothyr,prothyr	foyer; screen across door of Roman house; (Greek) diathyra; space-before-door; door wicket	
 protinam		ADV	0	0		POS	E	protinam	immediately, at once	prōtinam
 protinus		ADV	0	0		POS	A	protinus	straight on, forward; immediately; without pause; at once	prōtinus
-	gen. 	ADJ	2	3		POS	F	protogen,protogen	first-of-kind	
+protogenes		ADJ	2	3		POS	F	protogen,protogen	first-of-kind	Prōtogenes
 protollo	protollere	V	3	1		TRANS	D	protoll,protoll	stretch out; put off; raise up	prōtollō
 protomartyr	protomartyris	N	3	1	M	P	F	protomartyr,protomartyr	first martyr; (St Stephen or St Alban)	
 protraho	protrahere, protraxi, protractus	V	3	1		X	D	protrah,protrah,protrax,protract	drag forward, produce; bring to light, reveal; prolong, protract	protrahō
@@ -31332,8 +31332,8 @@ putrefio	putrefieri, putrefactus sum	V	3	3		SEMIDEP	C	putrefi,putref,-,putrefact
 putresco	putrescere	V	3	1		INTRANS	F	putresc,putresc	rot, putrefy, be in a state of decay	pūtrescō
 putridus	putrida, putridum	ADJ	1	1		POS	E	putrid,putrid	rotten, decayed	pūtridus
 puxis	puxidos	N	3	7	F	T	C	puxis,puxid	small box/casket (originally boxwood) for medicine; iron heel on pestle (L+S)	
-	gen. 	ADJ	2	6		POS	F	pycnostyl,pycnostyl	close-columned	
-	gen. 	ADJ	2	8		POS	F	pycnostyl,pycnostyl	close-columned	
+pycnostylos		ADJ	2	6		POS	F	pycnostyl,pycnostyl	close-columned	
+pycnostylon		ADJ	2	8		POS	F	pycnostyl,pycnostyl	close-columned	
 pycta	pyctae	N	1	1	M	P	D	pyct,pyct	boxer	
 pyctes	pyctae	N	1	7	M	P	D	pyct,pyct	boxer	
 pyelus	pyeli	N	2	1	M	T	E	pyel,pyel	tub	
@@ -32570,7 +32570,7 @@ rhododendron	rhododendri	N	2	8	N	T	N	rhododendr,rhododendr	rose-bay; oleander (P
 rhombus	rhombi	N	2	1	M	T	D	rhomb,rhomb	turbot (fish), flatfish; magician's circle	
 rhomium	rhomii	N	2	2	N	T	E	rhomi,rhomi	rum	
 rhomphaea	rhomphaeae	N	1	1	F	T	C	rhomphae,rhomphae	long spear/javelin; (Thracian origin)	
-	gen. 	ADJ	2	3		POS	F	rhypod,rhypod	dirty; smeared; (name of a plaster)	
+rhypodes		ADJ	2	3		POS	F	rhypod,rhypod	dirty; smeared; (name of a plaster)	
 rhythmus	rhythmi	N	2	1	M	T	E	rhythm,rhythm	rhythm	
 rhythmos	rhythmi	N	2	6	M	T	E	rhythm,rhythm	rhythm	
 rhythmicus	rhythmici	N	2	1	M	P	E	rhythmic,rhythmic	expert on (prose) rhythm; one who teaches rhythm	
@@ -34142,7 +34142,7 @@ smaragdus	smaragdi	N	2	1	M	T	C	smaragd,smaragd	green precious stone; emerald; be
 smaragdos	smaragdi	N	2	6	M	T	C	smaragd,smaragd	green precious stone, emerald; beryl, jasper	
 smaragdachates	smaragdachatae	N	1	7	F	T	N	smaragdachat,smaragdachat	precious stone (described as a variety of agate)	
 smaragdinus	smaragdina, smaragdinum	ADJ	1	1		POS	F	smaragdin,smaragdin	emerald-green	
-	gen. 	ADJ	2	3		POS	N	smaragdit,smaragdit	emerald-like, having the nature of emeralds	
+smaragdites		ADJ	2	3		POS	N	smaragdit,smaragdit	emerald-like, having the nature of emeralds	
 smegma	smegmatis	N	3	2	N	T	N	smegma,smegmat	ointment; cleansing preparation; fine slag from copper melting	
 smyrna	smyrnae	N	1	1	F	T	C	smyrn,smyrn	myrrh; Smyrna (city on the coast of Ionia)	
 soboles	sobolis	N	3	3	F	T	D	soboles,sobol	shoot, sucker; race; offspring; progeny	sobolēs
@@ -35977,11 +35977,11 @@ teter	tetra, tetrum	ADJ	1	2		X	D	teter,tetr,tetri,teterri	foul, offensive; ugly;
 teth	indecl.	N	9	9	N	T	E	teth	tet; (9th letter of Hebrew alphabet); (transliterate as T)	
 tetrachmum	tetrachmi	N	2	2	N	T	E	tetrachm,tetrachm	Greek coin of four drachmae	tētrachmum
 tetrachordos	tetrachordi	N	2	6	N	T	F	tetrachord,tetrachord	tetrachord; set of 4 strings (in instrument); scale of 4 notes	
-	gen. 	ADJ	2	6		POS	F	tetrachord,tetrachord	four-stringed; having a scale of four notes	
-	gen. 	ADJ	2	8		POS	F	tetrachord,tetrachord	four-stringed; having a scale of four notes	
+tetrachordos		ADJ	2	6		POS	F	tetrachord,tetrachord	four-stringed; having a scale of four notes	
+tetrachordon		ADJ	2	8		POS	F	tetrachord,tetrachord	four-stringed; having a scale of four notes	
 tetracordos	tetracordi	N	2	6	N	T	F	tetracord,tetracord	tetrachord; set of 4 strings (in instrument); scale of 4 notes	
-	gen. 	ADJ	2	6		POS	F	tetracord,tetracord	four-stringed; having a scale of four notes	
-	gen. 	ADJ	2	8		POS	F	tetracord,tetracord	four-stringed; having a scale of four notes	
+tetracordos		ADJ	2	6		POS	F	tetracord,tetracord	four-stringed; having a scale of four notes	
+tetracordon		ADJ	2	8		POS	F	tetracord,tetracord	four-stringed; having a scale of four notes	
 tetradrachmum	tetradrachmi	N	2	2	N	T	D	tetradrachm,tetradrachm	four drachmae; Greek coin of four drachmae	
 tetragonum	tetragoni	N	2	2	N	T	E	tetragon,tetragon	quadrangle; tetragon	
 tetragonus	tetragona, tetragonum	ADJ	1	1		POS	F	tetragon,tetragon	square; four-sided; quadrature (Latham)	
@@ -35995,8 +35995,8 @@ tetrardus	tetrardi	N	2	1	M	T	E	tetrard,tetrard	interval of four notes; fourth no
 Tetrardus	Tetrardi	N	2	1	M	T	E	Tetrard,Tetrard	Tetrardus; fourth-voice antiphon; fourth note(?)	
 tetrardos	tetrardi	N	2	6	M	T	E	tetrard,tetrard	interval of four notes; fourth note in plain-song	
 tetrastylon	tetrastyli	N	2	8	N	T	F	tetrastyl,tetrastyl	tetrastyle; building with four columns	
-	gen. 	ADJ	2	6		POS	F	tetrastyl,tetrastyl	four-columned	
-	gen. 	ADJ	2	8		POS	F	tetrastyl,tetrastyl	four-columned	
+tetrastylos		ADJ	2	6		POS	F	tetrastyl,tetrastyl	four-columned	
+tetrastylon		ADJ	2	8		POS	F	tetrastyl,tetrastyl	four-columned	
 tetricus	tetrica, tetricum	ADJ	1	1		POS	E	tetric,tetric	harsh, gloomy, severe	tētricus
 Teucer	Teucri	N	2	3	M	G	E	Teucer,Teucr	Trojan; originally brother of Ajax	
 Teucria	Teucriae	N	1	1	F	L	E	Teucri,Teucri	Troy; ancient city taken by the Greeks	
@@ -36021,7 +36021,7 @@ theatrum	theatri	N	2	2	N	T	B	theatr,theatr	theater
 theatralis	theatrale	ADJ	3	2		POS	D	theatral,theatral	theatrical, of the_stage	theātrālis
 theatricus	theatrica, theatricum	ADJ	1	1		POS	F	theatric,theatric	theatrical, theatric; of/belonging to theater	
 theca	thecae	N	1	1	F	T	C	thec,thec	case, box; that which encloses, envelope/cover/hull/sheath (L+S); vagina; suitcase	
-	gen. 	ADJ	2	3		POS	F	Thecuit,Thecuit	of/from Thecua; (2 Samuel 14)	
+Thecuites		ADJ	2	3		POS	F	Thecuit,Thecuit	of/from Thecua; (2 Samuel 14)	
 thema	thematis	N	3	2	N	T	D	thema,themat	theme	
 thematicus	thematica, thematicum	ADJ	1	1		POS	E	thematic,thematic	thematic	
 thensaurus	thensauri	N	2	1	M	T	B	thensaur,thensaur	treasure chamber/vault/repository; treasure; hoard; collected precious objects	thēnsaurus
@@ -38061,7 +38061,7 @@ zmaragdus	zmaragdi	N	2	1	M	T	C	zmaragd,zmaragd	green precious stone; emerald; be
 zmaragdos	zmaragdi	N	2	6	M	T	C	zmaragd,zmaragd	green precious stone, emerald; beryl, jasper	
 zmaragdachates	zmaragdachatae	N	1	7	F	T	N	zmaragdachat,zmaragdachat	precious stone (described as a variety of agate)	
 zmaragdinus	zmaragdina, zmaragdinum	ADJ	1	1		POS	F	zmaragdin,zmaragdin	emerald-green	
-	gen. 	ADJ	2	3		POS	N	zmaragdit,zmaragdit	emerald-like, having the nature of emeralds	
+zmaragdites		ADJ	2	3		POS	N	zmaragdit,zmaragdit	emerald-like, having the nature of emeralds	
 zmegma	zmegmatis	N	3	2	N	T	N	zmegma,zmegmat	ointment; cleansing preparation; fine slag from copper melting	
 zmyrna	zmyrnae	N	1	1	F	T	C	zmyrn,zmyrn	myrrh; Smyrna (city on the coast of Ionia)	
 zodiacus	zodiaci	N	2	1	M	T	D	zodiac,zodiac	zodiac	
@@ -38076,27 +38076,27 @@ zoophorus	zoophori	N	2	1	M	T	F	zoophor,zoophor	column-frieze
 zotheca	zothecae	N	1	1	F	T	E	zothec,zothec	private room	
 zothecula	zotheculae	N	1	1	F	T	D	zothecul,zothecul	small closet; cubicle	zōthēcula
 zythum	zythi	N	2	2	N	T	N	zyth,zyth	malt-liquor (Pliny)	
-null	Adae	N	1	1	M	P	C	-,Ad	Adam; (Hebrew); (NOM S => Adam, not Ada, otherwise 1 DECL Ad...?)	
-null		ADV	0	0		X	D	-,deterius,deterrime	worse, less; unfavorably; in less desirable manner; less favorably	
-null		ADV	0	0		X	E	-,ditius,ditissime	richly; in a sumptuous manner	
-null	multae	N	1	1	F	P	D	-,mult	many women (pl.)	
-null	multi	N	2	1	M	P	D	-,mult	many men/people (pl.); the common/ordinary people; the many; common herd	
+Adam		N	1	1	M	P	C	-,Ad	Adam; (Hebrew); (NOM S => Adam, not Ada, otherwise 1 DECL Ad...?)	Ādam
+deterius		ADV	0	0		X	D	-,deterius,deterrime	worse, less; unfavorably; in less desirable manner; less favorably	dēterius
+ditius		ADV	0	0		X	E	-,ditius,ditissime	richly; in a sumptuous manner	dītius
+multae		N	1	1	F	P	D	-,mult	many women (pl.)	
+multi		N	2	1	M	P	D	-,mult	many men/people (pl.); the common/ordinary people; the many; common herd	
 sui		PRON	5	4		REFLEX	A	-,s	him/her/it/ones-self; him/her/it; them (selves) (pl.); each other, one another	
-null		ADV	0	0		X	D	-,uberius,uberrime	in/with greater/est abundance/exuberance; more prolifically/fully/copiously	
+uberius		ADV	0	0		X	D	-,uberius,uberrime	in/with greater/est abundance/exuberance; more prolifically/fully/copiously	ūberius
 collibuit		V	2	1		IMPERS	C	-,-,collibu,collibit	it pleases/is very agreeable; (IMPERS PERFDEF perfect form has present sense)	
 collubuit		V	2	1		IMPERS	C	-,-,collubu,collubit	it pleases/is very agreeable; (IMPERS PERFDEF perfect form has present sense)	
 commemini		V	2	1		PERFDEF	C	-,-,commemin	remember, recollect; remember (to do something w/INF); mention, cite, recall	
 conlibuit		V	2	1		IMPERS	C	-,-,conlibu,conlibit	it pleases/is very agreeable; (IMPERS PERFDEF perfect form has present sense)	
 conlubuit		V	2	1		IMPERS	C	-,-,conlubu,conlubit	it pleases/is very agreeable; (IMPERS PERFDEF perfect form has present sense)	
 conmemini		V	2	1		PERFDEF	C	-,-,conmemin	remember, recollect; remember (to do something w/INF); mention, cite, recall	
-	gen. 	ADJ	1	1		X	B	-,-,deteri,deterri	low/bad/inferior; poor/mean; unfavorable; weak; degenerate/wicked	
+deterior		ADJ	1	1		X	B	-,-,deteri,deterri	low/bad/inferior; poor/mean; unfavorable; weak; degenerate/wicked	dēterior
 gnovi	gnotus	V	3	1		PERFDEF	D	-,-,gnov,gnot	know, know of; know how, be able (to); experience;  (PERF form, PRES force); know; be familiar/acquainted/conversant with/aware of; accept, recognize	
 memini		V	2	1		PERFDEF	A	-,-,memin	remember  (PERF form, PRES force); keep in mind, pay heed to; be sure; recall	
 memordi		V	2	1		X	F	-,-,memord	bite; sting; hurt, pain; vex; (archaic perf. form of mordeo)	
 novi	notus	V	3	1		PERFDEF	D	-,-,nov,not	know, know of; know how, be able (to); experience;  (PERF form, PRES force); know; be familiar/acquainted/conversant with/aware of; accept, recognize	nōvi
 odi	osus	V	3	1		PERFDEF	B	-,-,od,os	hate (PERF form, PRES force), dislike; be disinclined/reluctant/adverse to	ōdi
 perodi	perosus	V	3	1		PERFDEF	D	-,-,perod,peros	hate greatly (PERF form, PRES force), loathe, detest	perōdi
-	gen. 	ADJ	3	1		X	D	-,-,ulteri,ulti	far; farther; farthest, latest; last; highest, greatest	
+ulterior		ADJ	3	1		X	D	-,-,ulteri,ulti	far; farther; farthest, latest; last; highest, greatest	
 sum	esse, fui, futus	V	5	1		TO_BEING	A	s,,fu,fut	be; exist; (also used to form verb perfect passive tenses)	
 agantur		V	0	0		UNIQUE	C	-	let them be treated; let it be a matter or question of	
 agatur		V	0	0		UNIQUE	C	-	let it be treated; let it be a matter or question of	

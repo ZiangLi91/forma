@@ -1,6 +1,6 @@
 // Builds dist/data/dictionary.txt and grammar.json from Whitaker's Words.
 // Usage: node tools/build-dictionary.mjs <path to a whitakers-words checkout>
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { fold } from "../dist/js/analyze.js";
 
@@ -167,6 +167,18 @@ for (let i = 0; i + 2 < lines.length; i += 3) {
   uniques.push([fold(lemma), id]);
 }
 
+// The source gives no first stem for these: Greek adjectives, and words that
+// exist only as comparatives or in the plural.
+for (const e of entries) {
+  if (e.lemma && e.lemma !== "null") continue;
+  const stem = e.st.find((x) => x);
+  if (!stem) continue;
+  if (e.pos === "ADJ" && e.which === 2) e.lemma = stem + ({ 2: "a", 3: "es", 6: "os", 8: "on" }[e.vari] ?? "e");
+  else if (e.pos === "ADJ") e.lemma = `${stem}or`;
+  else if (e.pos === "N") e.lemma = stem === "Ad" ? "Adam" : e.parts;
+  else e.lemma = stem;
+  e.parts = "";
+}
 // Common words that the source leaves to other code or spells differently.
 const EXTRA = [
   ["necesse", "indecl.", "ADJ", "necessary; inevitable (necesse est: it is necessary)", "necesse"],
@@ -185,6 +197,14 @@ const EXTRA = [
 ];
 for (const [lemma, parts, pos, gloss, forms] of EXTRA) {
   entries.push({ lemma, parts, pos, which: 0, vari: 0, gender: "", kind: "UNIQUE", freq: "A", st: [null], gloss });
+  for (const f of forms.split(" ")) uniques.push([fold(f), entries.length - 1]);
+}
+
+const extraFile = new URL("extra-words.tsv", import.meta.url);
+if (existsSync(extraFile)) for (const line of readFileSync(extraFile, "utf8").split("\n").slice(1)) {
+  const [lemma, parts, pos, gloss, , forms] = line.split("\t");
+  if (!forms) continue;
+  entries.push({ lemma, parts, pos, which: 0, vari: 0, gender: "", kind: "UNIQUE", freq: "C", st: [null], gloss });
   for (const f of forms.split(" ")) uniques.push([fold(f), entries.length - 1]);
 }
 

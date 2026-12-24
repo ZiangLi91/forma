@@ -39,3 +39,17 @@ export function pages(paragraphs, size = 350) {
     if (out[i].length > 1 && out[i].at(-1).startsWith("# ")) out[i + 1].unshift(out[i].pop());
   return out.filter((p) => p.length);
 }
+/** The sentences of a page's paragraph, without its verse number. */
+export const numbered = /^\[(\d+[a-z]?)\]\s*/;
+export const bodySentences = (paragraph) => (paragraph.startsWith("# ") ? [] : sentences(paragraph.replace(numbered, "")));
+/** A short name for a sentence, by its letters alone. */
+export function sentenceId(text) {
+  let a = 2166136261, b = 5381;
+  for (const c of text.toLowerCase().normalize("NFD")) {
+    if (!/\p{L}/u.test(c)) continue;
+    const n = c.codePointAt(0);
+    a = Math.imul(a ^ n, 16777619);
+    b = (Math.imul(b, 33) + n) | 0;
+  }
+  return (a >>> 0).toString(36) + (b >>> 0).toString(36);
+}

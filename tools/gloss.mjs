@@ -31,8 +31,12 @@ function missing(forms) {
   const use = new Map();
   for (const [f, { n }] of forms) for (const g of analyze(f).groups.slice(0, 3)) use.set(g.entry, (use.get(g.entry) ?? 0) + n);
   const seen = new Set();
+  // Two words can share lemma and part of speech: show the English of both.
+  const same = new Map();
+  for (const e of entries) same.set(`${e.lemma}|${e.pos}`, [...(same.get(`${e.lemma}|${e.pos}`) ?? []), e.gloss]);
   return entries.filter((e) => e.lemma && !zh.has(`${e.lemma}|${e.pos}`)).sort((x, y) => (use.get(y) ?? 0) - (use.get(x) ?? 0))
-    .filter((e) => { const k = `${e.lemma}|${e.pos}`; return !seen.has(k) && seen.add(k); });
+    .filter((e) => { const k = `${e.lemma}|${e.pos}`; return !seen.has(k) && seen.add(k); })
+    .map((e) => ({ ...e, gloss: [...new Set(same.get(`${e.lemma}|${e.pos}`))].join(" // ") }));
 }
 const unknown = (forms) => {
   const learned = new Set(extra.flatMap((r) => (r[5] ?? "").split(" ").map(fold)));

@@ -6,6 +6,7 @@ import { ROLES } from "../dist/js/roles.js";
 import { tokenize } from "../dist/js/analyze.js";
 import { phonemes, breaths, soundKey } from "../dist/js/pronounce.js";
 import { setLengths, withLengths } from "../dist/js/lengths.js";
+import { sentences } from "../dist/js/text.js";
 import { readFileSync } from "node:fs";
 
 test("every guided sentence is cut into groups that follow its words", () => {
@@ -30,4 +31,7 @@ test("sound strings carry stress, both pronunciations and pauses", () => {
   const long = Array(80).fill("rˈoːma").join(" ");
   assert.equal(breaths(long).join(" "), long);
   assert.ok(breaths(long).every((x) => x.length <= 180));
+});
+test("initials do not end a sentence, also inside brackets", () => {
+  assert.equal(sentences("Is M. Messala, [et P.] M. Pisone consulibus vixit. Deinde obiit.").length, 2);
 });

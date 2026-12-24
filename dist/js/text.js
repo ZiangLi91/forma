@@ -6,7 +6,8 @@ export function sentences(paragraph) {
   let start = 0;
   for (const m of paragraph.matchAll(/[.!?]+[”’"»)\]]*(?=\s)/gu)) {
     const end = m.index + m[0].length;
-    if (m[0] === "." && ABBREVIATION.test(paragraph.slice(Math.max(start, end - 12), end))) continue;
+    // "M. Messala", also inside brackets: "[et P.] M. Pisone".
+    if (/^\.[)\]]*$/.test(m[0]) && ABBREVIATION.test(paragraph.slice(Math.max(start, m.index - 12), m.index + 1))) continue;
     out.push(paragraph.slice(start, end).trim());
     start = end;
   }

@@ -1,7 +1,7 @@
 // Offline use: pages come from the network when there is one, and dictionary
 // and text files from the cache once they have been opened.
 // Raise VERSION whenever files in data/ change.
-const VERSION = "forma-2.3.5";
+const VERSION = "forma-2.3.6";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil((async () => {
   for (const key of await caches.keys()) if (key.startsWith("forma-") && key !== VERSION) await caches.delete(key);

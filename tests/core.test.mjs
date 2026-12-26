@@ -8,10 +8,10 @@ import {
   grade,
   addAttempt,
   statistics,
-  weaknesses,
+  reviewState,
   chooseQuestion,
-  validateBackup,
-} from "../dist/core.js";
+  readRecords,
+} from "../dist/js/exercises.js";
 const question = (id) => QUESTION_MAP.get(id);
 const event = (id, qid, answer, assisted = false) => ({
   id,
@@ -84,8 +84,7 @@ const paradigms = {
     "diebus",
   ],
 };
-test("all 50 standard noun forms match independent textbook fixtures and grade correctly", () => {
-  assert.equal(FORMS.length, 50);
+test("the standard noun forms match independent textbook fixtures and grade correctly", () => {
   for (const [noun, forms] of Object.entries(paradigms)) {
     const actual = FORMS.filter((f) => f.noun === noun);
     assert.deepEqual(
@@ -132,7 +131,7 @@ test("ambiguous forms require every valid pair and reject extras", () => {
     new Set(question("r:dies:dies").targets),
     new Set(["nom-sg", "nom-pl", "acc-pl"]),
   );
-  for (const q of QUESTIONS.filter((q) => q.type === "recognize"))
+  for (const q of QUESTIONS.filter((q) => q.kind === "pairs"))
     assert.equal(grade(q, [...q.targets].reverse()).correct, true);
 });
 test("blank and duplicate submissions do not create attempts", () => {
@@ -176,105 +175,59 @@ test("recognition counts once per category even when several pairs share a case"
 test("review requires two consecutive independent correct answers and can reopen", () => {
   const id = "p:dies:gen-pl";
   let events = record([], "a", id, "dieorum");
-  assert.equal(weaknesses(events).find((x) => x.q.id === id).unresolved, true);
+  assert.equal(reviewState(events).find((x) => x.q.id === id).unresolved, true);
   events = record(events, "b", id, "dierum");
   events = record(events, "c", id, "dierum", true);
-  assert.equal(weaknesses(events).find((x) => x.q.id === id).recovery, 0);
+  assert.equal(reviewState(events).find((x) => x.q.id === id).recovery, 0);
   events = record(events, "d", id, "dierum");
-  assert.equal(weaknesses(events).find((x) => x.q.id === id).unresolved, true);
+  assert.equal(reviewState(events).find((x) => x.q.id === id).unresolved, true);
   events = record(events, "e", id, "dierum");
-  assert.equal(weaknesses(events).find((x) => x.q.id === id).unresolved, false);
+  assert.equal(reviewState(events).find((x) => x.q.id === id).unresolved, false);
   events = record(events, "f", id, "dieorum");
-  assert.equal(weaknesses(events).find((x) => x.q.id === id).unresolved, true);
+  assert.equal(reviewState(events).find((x) => x.q.id === id).unresolved, true);
 });
-test("mixed practice covers every production form before repeats", () => {
-  let events = [],
-    previous = null;
+test("mixed practice covers every written form of a declension before repeats", () => {
+  let events = [], previous = null;
   const ids = new Set();
-  for (let i = 0; i < 50; i++) {
-    const q = chooseQuestion(
-      events,
-      { mode: "mixed", type: "produce", previous },
-      () => 0.29,
-    );
-    assert.ok(q);
-    assert.ok(!ids.has(q.id));
+  for (let i = 0; i < 20; i++) {
+    const q = chooseQuestion(events, { topic: "noun", scope: "d1", kind: "write", previous }, () => 0.29);
+    assert.ok(q && !ids.has(q.id));
     ids.add(q.id);
     events = record(events, String(i), q.id, q.form);
     previous = q.id;
   }
-  assert.equal(ids.size, 50);
+  assert.equal(ids.size, 20);
+});
+test("mixed practice over everything visits every topic", () => {
+  const seen = new Set();
+  for (let turn = 0; turn < 10; turn++) seen.add(chooseQuestion([], { topic: "all", turn }).topic);
+  assert.deepEqual([...seen].sort(), ["clause", "noun", "pronoun", "verb", "voice"]);
 });
 test("weak focus targets known weaknesses; review respects filters and empty state", () => {
-  const id = "p:dies:gen-pl",
-    events = record([], "x", id, "dieorum");
-  for (let i = 0; i < 10; i++)
-    assert.equal(
-      chooseQuestion(events, { mode: "weak", type: "produce" }, () => i / 10)
-        .id,
-      id,
-    );
-  assert.equal(chooseQuestion([], { mode: "review" }), null);
-  assert.equal(
-    chooseQuestion(events, { mode: "review", noun: "puella" }),
-    null,
-  );
-  assert.equal(
-    chooseQuestion(events, { mode: "review", type: "recognize" }),
-    null,
-  );
-  assert.equal(
-    chooseQuestion(events, { mode: "review", type: "both" }, () => 0).id,
-    id,
-  );
-  assert.ok(
-    chooseQuestion(
-      [],
-      { mode: "weak", noun: "puella", type: "produce" },
-      () => 0,
-    ).id.startsWith("p:puella:"),
-  );
-  assert.equal(
-    chooseQuestion(events, { mode: "weak", type: "recognize" }, () => 0).type,
-    "recognize",
-  );
+  const id = "p:dies:gen-pl", events = record([], "x", id, "dieorum");
+  for (let i = 0; i < 10; i++) assert.equal(chooseQuestion(events, { mode: "weak" }, () => i / 10).id, id);
+  assert.equal(chooseQuestion([], { mode: "review", topic: "all" }), null);
+  assert.equal(chooseQuestion(events, { mode: "review", scope: "d1" }), null);
+  assert.equal(chooseQuestion(events, { mode: "review", kind: "choice" }), null);
+  assert.equal(chooseQuestion(events, { mode: "review", topic: "all" }, () => 0).id, id);
 });
+const backup = (events) => JSON.parse(JSON.stringify({ app: "forma-latina", version: 1, events }));
 test("backup round-trip preserves history and recalculates claimed correctness", () => {
   let events = record([], "a", "p:puella:acc-sg", "puellam");
   events = record(events, "b", "p:dies:gen-pl", "dieorum");
-  const data = JSON.parse(
-    JSON.stringify({ app: "forma-latina", version: 1, events }),
-  );
-  assert.deepEqual(validateBackup(data), events);
+  const data = backup(events);
+  assert.deepEqual(readRecords(data), { events, kept: [] });
   data.events[1].correct = true;
-  assert.equal(validateBackup(data)[1].correct, false);
-  assert.throws(() => validateBackup({ app: "wrong", version: 1, events }));
-  assert.throws(() =>
-    validateBackup({
-      app: "forma-latina",
-      version: 1,
-      events: [...events, events[0]],
-    }),
-  );
-  assert.throws(() =>
-    validateBackup({
-      app: "forma-latina",
-      version: 1,
-      events: [{ ...events[0], qid: "unknown" }],
-    }),
-  );
-  assert.throws(() =>
-    validateBackup({
-      app: "forma-latina",
-      version: 1,
-      events: [{ ...events[0], at: "invalid" }],
-    }),
-  );
-  assert.throws(() =>
-    validateBackup({
-      app: "forma-latina",
-      version: 1,
-      events: [{ ...events[0], answer: "" }],
-    }),
-  );
+  assert.equal(readRecords(data).events[1].correct, false);
+  assert.throws(() => readRecords({ ...data, app: "wrong" }));
+  assert.throws(() => readRecords(null));
+});
+test("one bad record never costs the others, and is kept", () => {
+  const [good] = record([], "a", "p:puella:acc-sg", "puellam");
+  const bad = [{ ...good, id: "b", qid: "unknown" }, { ...good, id: "c", at: "invalid" }, { ...good, id: "d", answer: "" }, { ...good, id: "e", answer: [1] }];
+  const read = readRecords(backup([...bad, good, good, null, 7]));
+  assert.deepEqual(read.events, [good]);
+  assert.deepEqual(read.kept, bad);
+  // Kept records come back when a later version knows the question.
+  assert.deepEqual(readRecords({ ...backup([]), kept: [good] }).events, [good]);
 });

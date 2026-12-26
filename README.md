@@ -1,37 +1,48 @@
-# Forma · 拉丁语变格练习
+# Forma · 拉丁语学习
 
-一个免费、开源、适合手机使用的拉丁语名词变格练习器。无需注册，也不用安装依赖。
+免费、开源的拉丁语网站：练习、阅读、查词。界面有中文、English、中英双语三种，适合 Mac、Windows 和手机。无需注册。
 
-用 *puella、servus、rex、manus、dies* 练习五类变格，覆盖主格、宾格、属格、与格和夺格的单复数，共 50 个组合。
+*A free, open-source site for learning Latin: practice, reading and a dictionary, in Chinese, English or both. [English below](#english).*
 
-- **写出词形**　根据格和数填写答案，长音符号可省略。提交后立即查看解释。
-- **辨认词形**　遇到 *puellae* 这样的形式，选出所有可能的格和数。
-- **复习错题**　可混合练习或专攻弱项。连续两次独立答对即可巩固一道错题。
-- **查看进度**　按格、数和变格分类统计。可单独重置本次正确率，保留今天和累计记录。答题前查表的练习单独计数。
+- **练习**　1,760 多道题：名词变格、动词时态与语气、主动与被动、代词、从句引导词。提交后立即看到讲解和完整变化表。
+- **阅读**　20 篇标长音的精读选段，每句都有整句译文、句子结构和语法说明；另有 43 部公版原著，约 179 万词，包括恺撒、西塞罗、维吉尔、笛卡尔、牛顿《原理》全本和拉丁文圣经全本。
+- **逐字、逐句**　点一个词，看原形、变化、释义、古典与教会发音、词源和衍生词；切换到逐句，听整句、自己先想、看句子怎么搭起来，再对照整句译文。圣经全本配有和合本与 Douay-Rheims 译文；其他原著约 5.4 万句都有机器翻译，其中最常读的约 5,000 句已由 AI 逐句审校，其余是没有逐句审校的初稿，可能有错，页面会注明。
+- **词典**　输入任何变化后的词形、词的开头、英文或中文意思。数据来自 Whitaker's Words 和 Lewis & Short，另有约 1.8 万词的词源来自英文维基词典。
+- **复习**　错题连续独立答对两次才移出；收藏的生词按间隔复习。
+
+朗读不依赖设备自带的语音：常用词和精读句子是预先录好的，其余词句由浏览器里的语音引擎（Kokoro，首次使用时下载约 105 MB）按音标合成。
 
 ## 本地运行
-
-在仓库根目录使用 Python 3 启动静态服务器。
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
-打开 [localhost:8000](http://127.0.0.1:8000/)。也可以把 `dist/` 里的文件直接部署到静态网站托管服务。
+打开 [localhost:8000](http://127.0.0.1:8000/)。`dist/` 是普通静态文件，可以直接部署到任何静态网站托管服务。
 
 ## 数据与隐私
 
-练习记录保存在当前浏览器，应用没有后台、分析脚本或云同步。更换域名、浏览器或设备前，请先导出 JSON 备份，再到新页面导入。导入时按答题记录 ID 去重。
+记录只保存在当前浏览器，没有后台、统计脚本或云同步。换设备前请在“进度”页导出备份。1.0 的记录和备份可以继续使用。不认识的记录会原样保留，不影响其他记录。
 
 ## 开发
 
-使用 Node.js 22 或更新版本运行 `npm test`，无需先安装依赖。
+需要 Node.js 22 或更新版本。运行 `npm test`，不用安装依赖。
 
-- `dist/core.js` 管理词形、判题与复习逻辑。辨认题使用省略长音符号的常用形式，填写题也接受 manus 的单数与格异体 manū。
-- `dist/session.js` 管理本次练习的独立计分。
-- `dist/app.js` 处理页面交互和浏览器存储。
-- `tests/` 包含判题、进度和本次练习的自动化测试。
+- `dist/js/exercises.js`　题库、判题、统计和选题；`items.js` 是句子题，`morph.js` 是变化表
+- `dist/js/analyze.js`　词形分析；`dictionary.js` 按需载入词典
+- `dist/js/readings.js`　精读选段；`roots.js` 是词源；`pronounce.js` 是发音
+- `dist/js/pages/`　各个页面
+- `tools/`　从原始资料生成 `dist/data/` 的脚本，每个文件开头写有用法
+- 修改 `dist/data/` 后，请提高 `dist/sw.js` 里的 `VERSION`
 
-## 许可
+## English
 
-采用 [MIT 许可证](LICENSE)，允许免费使用、修改和分发。分发时请保留版权和许可声明。
+Forma has more than 1,760 questions on noun cases, verb tenses and moods, active and passive, pronouns and clause words; 20 guided passages with translations and sentence structure; 43 works in the public domain, among them the complete Clementine Vulgate and Newton’s Principia; and a dictionary that understands inflected forms. Tap a word for its meaning, forms, pronunciation, origin and English derivatives. Everything runs in the browser and your records stay there.
+
+Serve `dist/` with any static server. Run `npm test` with Node.js 22 or later.
+
+## 许可 · Licence
+
+代码、练习和译文采用 [MIT 许可证](LICENSE)。词典和文本各有自己的条款，见 [SOURCES.md](dist/data/SOURCES.md)。
+
+The code, exercises and translations are under the [MIT licence](LICENSE). The dictionaries and texts keep their own terms: see [SOURCES.md](dist/data/SOURCES.md).

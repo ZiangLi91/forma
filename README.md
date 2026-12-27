@@ -1,5 +1,7 @@
 # Forma · 拉丁语学习
 
+**直接使用 · Open the site: <https://ziangli91.github.io/forma/>**
+
 免费、开源的拉丁语网站：练习、阅读、查词。界面有中文、English、中英双语三种，适合 Mac、Windows 和手机。无需注册。
 
 *A free, open-source site for learning Latin: practice, reading and a dictionary, in Chinese, English or both. [English below](#english).*
@@ -14,11 +16,13 @@
 
 ## 本地运行
 
+只想使用的话，打开上面的网址就行。下载后双击 `index.html` 打不开，要在本项目的文件夹里运行（需要 Python 3）：
+
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
-打开 [localhost:8000](http://127.0.0.1:8000/)。`dist/` 是普通静态文件，可以直接部署到任何静态网站托管服务。
+打开 [localhost:8000](http://127.0.0.1:8000/)。`dist/` 是普通静态文件，可以直接部署到任何静态网站托管服务。`main` 分支更新后，GitHub Actions 会先跑测试，再自动发布到上面的网址。
 
 ## 数据与隐私
 
@@ -39,7 +43,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 Forma has more than 1,760 questions on noun cases, verb tenses and moods, active and passive, pronouns and clause words; 20 guided passages with translations and sentence structure; 43 works in the public domain, among them the complete Clementine Vulgate and Newton’s Principia; and a dictionary that understands inflected forms. Tap a word for its meaning, forms, pronunciation, origin and English derivatives. Everything runs in the browser and your records stay there.
 
-Serve `dist/` with any static server. Run `npm test` with Node.js 22 or later.
+To run it yourself, serve `dist/` with any static server; opening `index.html` straight from the folder does not work. Run `npm test` with Node.js 22 or later.
 
 ## 许可 · Licence
 

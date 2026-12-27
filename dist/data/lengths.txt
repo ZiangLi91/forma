@@ -1511,6 +1511,7 @@ accolens 5
 accolere 5/
 accolis 5/
 accolo 5
+accoluere 6
 accolui 6
 accommoda 8/
 accommodabant 8
@@ -3780,7 +3781,9 @@ adlisi 35
 adlisio 36
 adlisionis 36
 adlisus 3
+adlocuta 5
 adlocutio 58
+adlocutione 58
 adlocutionis 58
 adlocutus 5
 adloquebatur 68
@@ -3794,6 +3797,7 @@ adluceo 36
 adlucere 35
 adluctari 68
 adluctatus 6
+adludebant 35
 adludens 35
 adludentibus 3
 adludentium 3
@@ -4555,6 +4559,7 @@ adpertinui 9
 adpetas 5
 adpetebat 5
 adpetens 5
+adpetenti 8
 adpetentia /9
 adpetentis /8
 adpetentissimique 5d
@@ -4676,6 +4681,7 @@ adprobari 68
 adprobaris 6
 adprobate 6
 adprobatio 69
+adprobationem 69
 adprobationis 69
 adprobator 6
 adprobatus 6
@@ -4734,6 +4740,7 @@ adquiescat 5
 adquiescebam 58
 adquiescebat 58
 adquiescere 5
+adquiescimus 5
 adquiescit 5
 adquiesco 58
 adquietare 7
@@ -5022,6 +5029,7 @@ adsiduitate 8
 adsiduitatis 8
 adsiduo 6
 adsiduoque 6
+adsiduos 6
 adsignare 6
 adsignari 68
 adsignate 6
@@ -5099,6 +5107,7 @@ adspectus /7
 adspergens 7
 adspergere 7/
 adspergo 7
+adspernata 7
 adspersi 7
 adspersorii a
 adspexere 6
@@ -5975,6 +5984,7 @@ aeduos 4
 aeera 4
 aeeta 2
 aeetae 2
+aeeteos 245
 aegaeas 5
 aegaeo 5
 aegaeos 5
@@ -12144,6 +12154,7 @@ arabant 2
 arabarchia 8
 arabarchiae 8
 arabas 24/
+arabasue 4
 arabat 2
 arabes /4
 arabesue 0
@@ -12875,6 +12886,7 @@ argyri 5
 ari 2
 aria 2
 ariadna /6
+ariadneis 67
 ariae 2
 ariani 35
 arianidis 3
@@ -14156,6 +14168,7 @@ assugo 35
 assui 4
 assula /5
 assulatim 5
+assulis 5
 assulose 57
 assultare 6
 assultatus 6
@@ -15390,6 +15403,7 @@ auferres 6
 auferretur 6
 auferri 6
 aufidio 6
+aufilenum 5
 aufugerat 3
 aufugere /35
 aufugi 5/35
@@ -17064,6 +17078,7 @@ berbecis 4
 berbex 4
 bere 1
 berenice 57
+bereniceo 578
 bergomagisteri d
 beri 13
 berilli 16
@@ -17511,6 +17526,7 @@ bithalassa 9
 bithynia 14/147
 bithyniae 14
 bithyniam 14
+bithynos 146
 bito 13
 bituito 46
 bituitus 4
@@ -19827,6 +19843,7 @@ canonizatus 37
 canonizaui 379
 canonizo 37
 canonos 5
+canopiis 36
 canopo 35
 canopum 3
 canopus 3
@@ -32561,6 +32578,7 @@ conlocari 68
 conlocasse 6
 conlocata 6/68
 conlocatam 6
+conlocate 6
 conlocati 68
 conlocatio 9
 conlocationis 9
@@ -39710,6 +39728,8 @@ cyathos 5
 cyati 4
 cybaea 5/
 cybele 5
+cybelle 6
+cybelles 6
 cybernetica a
 cybi 3
 cybiarii 7
@@ -51957,6 +51977,7 @@ eclogarii 58
 eclogarius 5
 econtra 0
 ecqua /4
+ecquonam 4
 ecquos 4
 ecstasis /6
 ecstatica 8
@@ -54523,6 +54544,7 @@ erciscere 3/36
 ercisco 36
 erebi 4
 erebo 4
+erechthei 8
 erechtheo 8
 erecta 02/025
 erectae 02
@@ -55608,6 +55630,7 @@ euita 024
 euitabile 024
 euitabilis 024/0248
 euitabimus 024
+euitamus 024
 euitanda 02/027
 euitandam 02
 euitandi 027
@@ -58447,8 +58470,10 @@ exstaret 4
 exstasos 6
 exstatica 8
 exsternare 7
+exsternata 7
 exsternatus 7
 exsternaui 79
+exsternauit 7
 exsterno 7
 exstillaret 47
 exstimulare 8
@@ -62926,6 +62951,7 @@ fuero 4
 fuerunt 2
 fufeti 135
 fufetium 13
+fuficio 16
 fufii 14
 fufio 14
 fufium 1
@@ -68489,6 +68515,7 @@ immensurabile 368
 immensurabilis 368/368c
 immensus 3
 immerens 5
+immerenti 8
 immerentis /8
 immergere 6/
 immergeretur 8
@@ -79338,6 +79365,8 @@ laneum 1
 laneus 1
 langobardorum 9
 langobardos 9
+langore 4
+langoribus 4
 languebant 5
 languebat 5
 languefacio a
@@ -79641,6 +79670,7 @@ lasciuum 4
 lasciuus 4
 laser 1
 laseris 1
+laserpiciferis 16c
 laserpicii 169
 laserpicium 16
 lassa 4/
@@ -88271,6 +88301,7 @@ naiades 15
 naiados 15
 naiadum 1
 naias 1
+naiasin 1
 naidas 1
 naides 1
 naidis 1
@@ -90142,6 +90173,7 @@ notitus 1
 notius 1
 noto 13/3
 notorem 13
+notorum 13
 notos 13
 notuerunt 14
 notui 14
@@ -93672,6 +93704,7 @@ optabitur 3
 optabo 35
 optamus 3
 optanda 6
+optandas 6
 optandi 6
 optando 6
 optantes 6
@@ -96472,6 +96505,7 @@ pelea 1
 pelei 14
 peleus 1
 pelex 1
+peli 13
 pelicatus 15/157
 pelicis 1
 pelii 14
@@ -99657,6 +99691,7 @@ phrygiis 6
 phrygio 6
 phrygios 6
 phthiam 4
+phthiotica 5
 phthisis /6
 phthongi 7
 phur 2
@@ -99992,6 +100027,7 @@ pipilatus 15
 pipilaui 157
 pipilo 15
 pipio 14
+pipleum 14
 pipuli 5
 pirata 13/135
 piratae 13
@@ -100653,6 +100689,7 @@ plumescit 24
 plumesco 247
 plumeum 2
 plumeus 2
+plumipedes 28
 plumipedis 2/28
 plumipes 26
 plumis 24
@@ -105289,6 +105326,7 @@ progignit 2
 progignitus 27
 progigno 27
 progignui 28
+progignunt 2
 prognariter 25
 prognata 25/257
 prognatae 25
@@ -113724,6 +113762,7 @@ rhamnete 5
 rhamnetem 5
 rhamnetis 5
 rhamno 5
+rhamnusia 5
 rhea /3
 rhegium 2
 rheni 24
@@ -114284,6 +114323,7 @@ roseti 35
 rosetis 35
 rosetum 3
 rosi 13
+rosido 15
 rosis 3
 rosmarini 168
 rosmarinus 16
@@ -114730,6 +114770,7 @@ sabucus 3
 sabuli 5
 sabulo 5
 saburra /6
+sacas 3
 saccare 4
 saccati 46
 saccatum 4
@@ -115108,6 +115149,7 @@ salios 4
 salire 3
 salirent 3
 salis /3
+salisubsili a
 salita 3/35
 salitus 3
 saliua 3/35
@@ -115725,6 +115767,7 @@ sarabari 7
 saracenos 57
 sarae 1
 saram 1
+sarapim 3
 sarcasmi 7
 sarcasmos 7
 sarcina /6
@@ -115966,11 +116009,14 @@ saue /3
 saufeii 6
 saui 3/13
 sauia 1
+sauiabor 14
 sauiari 146
+sauiata 14
 sauiatio 7
 sauiationis 7
 sauiatus 14
 sauioli 6
+sauiolum 1
 sauior 1
 sauium 1
 saul 2
@@ -125602,6 +125648,7 @@ talus 1
 tamaricis 5
 tamarix 5
 tamdiu 5
+tamenetsi 8
 tametsi 6
 tamisii 6
 tamphilo 7
@@ -127091,6 +127138,7 @@ thymiamaterium 259
 thymiamatis 25
 thymii 5
 thymo 4
+thyniam 2
 thynnaria 5/58
 thynnarium 5
 thynnarius 5
@@ -129519,6 +129567,7 @@ tritici 26
 tritico 26
 triticum 2
 tritis 24
+tritius 2
 trito 24
 triton 24
 tritona 24
@@ -131186,6 +131235,7 @@ uelleio 6
 uellemus 4
 uellendis 7
 uellens 4
+uellentes 7
 uellenti 7
 uellere 4/
 uelleretur 6
@@ -133132,6 +133182,7 @@ uinetum 13
 uineum 1
 uineus 1
 uini 13/3
+uinia 1
 uinicio 16
 uinicium 1
 uinicius 1

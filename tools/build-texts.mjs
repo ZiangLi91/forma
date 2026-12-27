@@ -1,5 +1,6 @@
 // Builds the full-text library (dist/data/texts/*.json and library.json) from
 // the Latin Library corpus, and the Clementine Vulgate from open-bibles.
+// build-catullus.mjs and build-principia.mjs add their works afterwards.
 // Usage: node tools/build-texts.mjs <corpus folder> <lat-clementine.usfx.xml>
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
@@ -35,7 +36,6 @@ const WORKS = [
   ["vergil-ec", "Publius Vergilius Maro|维吉尔|Virgil", "Eclogae|牧歌|The Eclogues", "c. 38 BC", "classical", 3, 1, range(1, 10, (n) => [`vergil/ec${n}.txt`, `Ecloga ${roman(n)}`])],
   ["ovid-met", "Publius Ovidius Naso|奥维德|Ovid", "Metamorphoses|变形记|Metamorphoses", "AD 8", "classical", 3, 1, books(1, 15, (n) => `ovid/ovid.met${n}.txt`)],
   ["horace-carm", "Quintus Horatius Flaccus|贺拉斯|Horace", "Carmina|颂诗集|Odes", "23 BC", "classical", 3, 1, books(1, 4, (n) => `horace/carm${n}.txt`)],
-  ["catullus", "Gaius Valerius Catullus|卡图卢斯|Catullus", "Carmina|歌集|Poems", "c. 55 BC", "classical", 2, 1, [["catullus.txt", "Carmina"]]],
   ["lucretius", "Titus Lucretius Carus|卢克莱修|Lucretius", "De rerum natura|物性论|On the Nature of Things", "c. 55 BC", "classical", 3, 1, books(1, 6, (n) => `lucretius/lucretius${n}.txt`)],
   ["phaedrus", "Phaedrus|费德鲁斯|Phaedrus", "Fabulae|寓言集|Fables", "c. AD 40", "imperial", 1, 1, books(1, 5, (n) => `phaedr${n}.txt`)],
   ["seneca-brev", "Lucius Annaeus Seneca|塞涅卡|Seneca", "De brevitate vitae|论生命之短暂|On the Shortness of Life", "c. AD 49", "imperial", 2, 0, [["sen/sen.brevita.txt", "De brevitate vitae"]]],

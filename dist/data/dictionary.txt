@@ -41813,3 +41813,24 @@ Tychicus	Tychici	N	2	1	M	N	C	Tychic,Tychic	Tychicus, companion of Paul
 superscribo	superscribere, superscripsi, superscriptus	V	0	0		UNIQUE	C	-	write above, inscribe	superscrībō
 Philadelphia	Philadelphiae	N	1	1	C	N	C	Philadelphi,Philadelphi	Philadelphia, city of Asia Minor	Philadelphīa
 Nicolaitae	Nicolaitarum	N	0	0		UNIQUE	C	-	Nicolaitans, sect at Pergamum	
+phasellus	phaselli	N	2	1	M	N	C	phasell,phasell	light boat, pinnace (also phaselus)	
+laserpicifer	laserpicifera, laserpiciferum	ADJ	0	0		UNIQUE	C	-	producing silphium	
+ecquisnam	ecquaenam, ecquodnam	PRON	0	0		UNIQUE	C	-	any at all? is there any that?	
+Sarapis	Sarapis	N	3	1	C	N	C	Sarapis,Sarap	Serapis, an Egyptian god	
+Sacae	Sacarum	N	0	0		UNIQUE	C	-	Sacae, a Scythian people	
+Salisubsilus	Salisubsili	N	2	1	M	N	C	Salisubsil,Salisubsil	Salisubsilus, a leaping god or priest, known only from Catullus	
+auricilla	auricillae	N	1	1	C	N	C	auricill,auricill	lobe of the ear	
+Thynia	Thyniae	N	1	1	C	N	C	Thyni,Thyni	Thynia, land of the Thyni in Bithynia	
+Bithynus	Bithyna, Bithynum	ADJ	0	0		UNIQUE	C	-	Bithynian	
+Ipsithilla	Ipsithillae	N	1	1	C	N	C	Ipsithill,Ipsithill	Ipsithilla, a woman in Catullus	
+Fuficius	Fufici	N	2	5	M	N	C	Fufici,Fufici	Fuficius, a Roman name	
+rosidus	rosida, rosidum	ADJ	0	0		UNIQUE	C	-	dewy	
+Cybelle	Cybelles	N	0	0		UNIQUE	C	-	Cybele, Phrygian mother goddess	
+Aeeteus	Aeetea, Aeeteum	ADJ	0	0		UNIQUE	C	-	of Aeetes, king of Colchis	
+Phthioticus	Phthiotica, Phthioticum	ADJ	0	0		UNIQUE	C	-	of Phthia, in Thessaly	
+Erechtheus	Erechthei	N	2	1	M	N	C	Erechthe,Erechthe	Erechtheus, king of Athens	
+Bereniceus	Berenicea, Bereniceum	ADJ	0	0		UNIQUE	C	-	of Berenice, queen of Egypt	
+Canopius	Canopia, Canopium	ADJ	0	0		UNIQUE	C	-	of Canopus, in Egypt	
+Ariadneus	Ariadnea, Ariadneum	ADJ	0	0		UNIQUE	C	-	of Ariadne	
+tamenetsi	-	CONJ	0	0		UNIQUE	C	-	although, even though	
+Pipleus	Piplea, Pipleum	ADJ	0	0		UNIQUE	C	-	of Pipla, haunt of the Muses	
